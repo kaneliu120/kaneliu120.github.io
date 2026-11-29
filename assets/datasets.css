@@ -21,3 +21,18 @@
 .ds-mcp { margin: 8px 0 0; font-size: 0.88rem; color: var(--muted); }
 .ds-footer { margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
 @media (max-width: 720px) { .ds-card dl { grid-template-columns: 1fr; } .ds-table { font-size: 0.88rem; } }
+
+.ds-detail section { margin: 2rem 0; }
+.ds-detail h2 { margin-top: 2.2rem; }
+.ds-zh { font-size: 1.1rem; color: #555; margin: .2rem 0 .8rem; }
+.ds-facts dl { display: grid; grid-template-columns: 11rem 1fr; gap: .4rem 1rem; }
+.ds-facts dt { font-weight: 600; }
+.ds-params td, .ds-params th { vertical-align: top; font-size: .9rem; }
+.ds-params tr.ds-sec th { background: #f3efe8; text-align: left; }
+.ds-sample td { font-size: .82rem; max-width: 28rem; word-break: break-word; }
+.ds-detail pre { background: #f6f6f4; padding: .8rem 1rem; overflow-x: auto; border-radius: 6px; font-size: .85rem; white-space: pre-wrap; }
+.ds-zhblock { border-left: 3px solid #d8cbb7; padding-left: 1rem; margin-top: 1.5rem; }
+.ds-related { columns: 2; }
+.ds-cta { font-weight: 600; }
+.home-plist { columns: 2; font-size: .95rem; }
+@media (max-width: 720px) { .ds-facts dl { grid-template-columns: 1fr; } .ds-related, .home-plist { columns: 1; } }

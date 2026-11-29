@@ -20,4 +20,8 @@ sup.ref{font-size:.75em;line-height:0}
 .wiki-cats{border:1px solid #c8ccd1;background:#f8f9fa;padding:.4rem .8rem;font-size:.88rem;clear:both}
 .wiki-index li{margin:.4rem 0}
 .wiki-footer{font-size:.85rem;color:#666;border-top:1px solid #ddd;margin-top:2rem;padding-top:1rem}
+.wiki-cols{columns:2}
+.wiki-article pre{background:#f6f6f4;padding:.7rem 1rem;overflow-x:auto;border-radius:6px;font-size:.85rem;white-space:pre-wrap}
+.wikitable code{word-break:break-all}
+@media (max-width:720px){.wiki-cols{columns:1}}
 @media (max-width:720px){.infobox{float:none;width:100%;margin:0 0 1rem}}

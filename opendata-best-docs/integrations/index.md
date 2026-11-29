@@ -12,7 +12,8 @@ permalink: /opendata-best-docs/integrations/
 | GitHub Actions | Collect rows into JSON, JSONL or CSV inside a workflow | [`kaneliu120/opendata-best-action@v1`](https://github.com/kaneliu120/opendata-best-action) |
 | Hugging Face | MCP connection page and a Gradio MCP server you can run yourself | [Space](https://huggingface.co/spaces/kane120/opendata-best-mcp) · [Gradio source](https://github.com/kaneliu120/opendata-best-gradio-mcp) |
 | Activepieces | Piece with five actions | [Source](https://github.com/kaneliu120/activepieces-piece-opendata-best) |
-| Zapier | Catalog trigger and search, Collect Rows and Get Job Results actions | [Source](https://github.com/kaneliu120/zapier-opendata-best) |
+| Zapier | Catalog trigger and search, Collect Rows and Get Job Results actions | [Source (tar.gz)](../downloads/zapier-opendata-best.tar.gz) |
+| MiniMax | Plugin package (keyless catalog MCP) | [ZIP](../downloads/minimax-plugin-opendata-best.zip) |
 | Pipedream | App request (native app pending) | [Request](https://github.com/PipedreamHQ/pipedream/issues/22699) |
 | Any MCP client | Remote MCP over Streamable HTTP | [BYO guide](../byo/) |
 

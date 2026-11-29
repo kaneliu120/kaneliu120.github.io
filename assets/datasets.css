@@ -1,0 +1,23 @@
+.ds-crumb { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 0.9rem; color: var(--muted); margin: 18px 0 0; }
+.ds-channels, .ds-rules, .ds-verticals, .ds-all { padding: 24px 0; border-top: 1px solid var(--line); }
+.ds-channels h2, .ds-rules h2, .ds-verticals h2, .ds-all h2 { margin: 0 0 14px; font-size: clamp(1.4rem, 2.6vw, 2rem); letter-spacing: -0.03em; line-height: 1.1; }
+.ds-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.ds-table th, .ds-table td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.ds-table th { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 0.82rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.ds-scroll { overflow-x: auto; }
+.ds-vlist { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+.ds-vlist li { padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: rgba(251, 248, 242, 0.72); }
+.ds-vlist span, .ds-vlist small { color: var(--muted); font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+.ds-toc ul { columns: 3 220px; padding-left: 1.1rem; margin: 0 0 18px; font-size: 0.95rem; }
+.ds-grid { display: grid; gap: 18px; padding: 8px 0 24px; }
+.ds-card { padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; background: rgba(251, 248, 242, 0.8); scroll-margin-top: 16px; }
+.ds-card h3 { margin: 0; font-size: 1.3rem; line-height: 1.2; }
+.ds-meta { margin: 6px 0 0; color: var(--muted); font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 0.88rem; }
+.ds-card dl { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 6px 14px; margin: 14px 0 10px; }
+.ds-card dt { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 0.82rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; padding-top: 3px; }
+.ds-card dd { margin: 0; font-size: 0.98rem; }
+.ds-card code, .ds-channels code { padding: 0.05rem 0.3rem; background: rgba(32, 28, 24, 0.06); border-radius: 4px; font-size: 0.86em; word-break: break-all; }
+.ds-links { margin: 8px 0 0; font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 0.92rem; }
+.ds-mcp { margin: 8px 0 0; font-size: 0.88rem; color: var(--muted); }
+.ds-footer { margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+@media (max-width: 720px) { .ds-card dl { grid-template-columns: 1fr; } .ds-table { font-size: 0.88rem; } }

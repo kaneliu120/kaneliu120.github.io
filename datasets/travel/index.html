@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travel datasets and APIs (10 sources) · Kane Liu</title>
+<meta name="description" content="10 travel data sources: what one row contains, sample fields, inputs, and links to CSV orders, free samples, Apify Actors, MCP and x402 APIs.">
+<link rel="canonical" href="https://kaneliu120.github.io/datasets/travel/">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/datasets.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://kaneliu120.github.io/datasets/travel/","url":"https://kaneliu120.github.io/datasets/travel/","name":"Travel datasets and APIs","description":"10 travel data sources: what one row contains, sample fields, inputs, and links to CSV orders, free samples, Apify Actors, MCP and x402 APIs.","dateModified":"2026-11-29","isPartOf":{"@id":"https://kaneliu120.github.io/datasets/"},"mainEntity":{"@type":"ItemList","numberOfItems":10,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://shop.opendata.best/products/agoda-stays-list","name":"Agoda Stays & Travel Listings | Global Hotel Prices & Guest Ratings"},{"@type":"ListItem","position":2,"url":"https://shop.opendata.best/products/airbnb-stays-snapshot","name":"Airbnb stays"},{"@type":"ListItem","position":3,"url":"https://shop.opendata.best/products/booking-hotels-list","name":"Booking.com Hotels & Lodging | Global Destination Search & Nightly Rates"},{"@type":"ListItem","position":4,"url":"https://shop.opendata.best/products/despegar-travel","name":"Despegar Latin America Travel Data | Hotels, Flights & Packages"},{"@type":"ListItem","position":5,"url":"https://shop.opendata.best/products/expedia-travel-list","name":"Expedia Travel Listings | Hotels, Flight Routes & Car Rental Rates"},{"@type":"ListItem","position":6,"url":"https://shop.opendata.best/products/skyscanner-flights","name":"Skyscanner flight fares by route"},{"@type":"ListItem","position":7,"url":"https://shop.opendata.best/products/traveloka-stays","name":"Traveloka Southeast Asia Travel Data | Stays, Flights & Activities"},{"@type":"ListItem","position":8,"url":"https://shop.opendata.best/products/travelstart-flights","name":"Travelstart Flight Data | Africa & Middle East Route Fares & Airlines"},{"@type":"ListItem","position":9,"url":"https://shop.opendata.best/products/trip-com-travel","name":"Trip.com Travel Data | Hotels, Flight Routes & Train Schedules"},{"@type":"ListItem","position":10,"url":"https://shop.opendata.best/products/tripadvisor-places","name":"TripAdvisor Place Intelligence | Hotels, Restaurants & Attractions"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Data catalog","item":"https://kaneliu120.github.io/datasets/"},{"@type":"ListItem","position":2,"name":"Travel","item":"https://kaneliu120.github.io/datasets/travel/"}]}]}</script>
+</head>
+<body>
+<div class="page-shell">
+<header class="site-header">
+<div class="site-identity"><a class="brand" href="/">Kane Liu</a><p class="site-note">Public web data catalog</p></div>
+<nav class="site-nav" aria-label="Primary"><a href="/">Articles</a><a href="/datasets/">Data catalog</a><a href="/en/">English Industry Library</a><a href="/zh/">中文行业库</a><a href="/profile/">GitHub README</a><a href="https://github.com/kaneliu120">GitHub</a></nav>
+</header>
+<main>
+
+<p class="ds-crumb"><a href="/datasets/">Data catalog</a> › Travel</p>
+<section class="hero"><p class="eyebrow">10 sources</p><h1>Travel data</h1><p class="lede">Hotels, stays, flights and travel offers with prices and ratings.</p>
+<p class="lede small">Sources on this page: agoda.com, airbnb.com, booking.com, despegar.com.ar, expedia.com, skyscanner.net, traveloka.com, travelstart.co.za, trip.com, tripadvisor.com.</p>
+</section>
+<nav class="ds-toc" aria-label="Sources on this page"><ul><li><a href="#agoda-stays-list">Agoda Stays &amp; Travel Listings | Global Hotel Prices &amp; Guest Ratings</a></li><li><a href="#airbnb-stays-snapshot">Airbnb stays</a></li><li><a href="#booking-hotels-list">Booking.com Hotels &amp; Lodging | Global Destination Search &amp; Nightly Rates</a></li><li><a href="#despegar-travel">Despegar Latin America Travel Data | Hotels, Flights &amp; Packages</a></li><li><a href="#expedia-travel-list">Expedia Travel Listings | Hotels, Flight Routes &amp; Car Rental Rates</a></li><li><a href="#skyscanner-flights">Skyscanner flight fares by route</a></li><li><a href="#traveloka-stays">Traveloka Southeast Asia Travel Data | Stays, Flights &amp; Activities</a></li><li><a href="#travelstart-flights">Travelstart Flight Data | Africa &amp; Middle East Route Fares &amp; Airlines</a></li><li><a href="#trip-com-travel">Trip.com Travel Data | Hotels, Flight Routes &amp; Train Schedules</a></li><li><a href="#tripadvisor-places">TripAdvisor Place Intelligence | Hotels, Restaurants &amp; Attractions</a></li></ul></nav>
+<section class="ds-rules"><p>Every source below is collected from publicly visible pages. One row is one entity (a listing, product, company, job or event). Billing on every channel counts delivered rows; a confirmed empty result, an input error, a source failure or a timeout creates no billable rows. Apify runs can also carry a small start fee, shown on each Actor page.</p></section>
+<section class="ds-grid"><article class="ds-card" id="agoda-stays-list">
+<h3>Agoda Stays &amp; Travel Listings | Global Hotel Prices &amp; Guest Ratings</h3>
+<p class="ds-meta">Source: agoda.com · Agoda Hotels Prices Rooms and Reviews Data</p>
+<dl>
+<dt>Coverage</dt><dd>Agoda hotel listings, nightly prices, ratings, addresses, rooms and optional guest reviews worldwide, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one stay shown in public Agoda search results, with prices and guest ratings to compare.</dd>
+<dt>Fields</dt><dd><code>service</code>, <code>name</code>, <code>hotelId</code>, <code>area</code>, <code>price</code>, <code>priceDisplay</code>, <code>currency</code>, <code>rating</code>, <code>reviewCount</code>, <code>destination</code> — 10 columns in total.</dd>
+<dt>Inputs</dt><dd>Destination, Agoda city ID, City page URL, Hotel page URLs, Check-in date, Check-out date; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/agoda-stays-list">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/agoda-stays-list.csv">Free sample CSV (2 rows)</a> · <a href="https://apify.com/lentic_clockss/agoda-scraper">Apify Actor <code>agoda-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-travel-and-events-data/api/agoda-hotels-prices-rooms-and-reviews-data">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/agoda-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/agoda-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/agoda-com/mcp</code></p>
+</article>
+<article class="ds-card" id="airbnb-stays-snapshot">
+<h3>Airbnb stays</h3>
+<p class="ds-meta">Source: airbnb.com · Airbnb Stays Listings Prices and Reviews Data</p>
+<dl>
+<dt>Coverage</dt><dd>Airbnb vacation rentals, nightly prices, ratings, amenities, host profiles and photos across country storefronts, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one stay from public Airbnb search results, with prices and guest ratings for comparison.</dd>
+<dt>Fields</dt><dd><code>platform</code>, <code>name</code>, <code>url</code>, <code>price</code>, <code>priceIsTotal</code>, <code>priceQualifier</code>, <code>totalPrice</code>, <code>nights</code>, <code>currency</code>, <code>rating</code>, <code>ratingText</code>, <code>reviewCount</code>, <code>propertyType</code>, <code>location</code> — 52 columns in total; sample collected 2026-11-26.</dd>
+<dt>Inputs</dt><dd>Destination, Start URLs, Listing detail URLs, Listing IDs, Market / storefront, Check-in Date; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/airbnb-stays-snapshot">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/airbnb-stays-snapshot.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/airbnb-listings-scraper">Apify Actor <code>airbnb-listings-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-travel-and-events-data/api/airbnb-stays-listings-prices-and-reviews-data">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/airbnb-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/airbnb-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/airbnb-com/mcp</code></p>
+</article>
+<article class="ds-card" id="booking-hotels-list">
+<h3>Booking.com Hotels &amp; Lodging | Global Destination Search &amp; Nightly Rates</h3>
+<p class="ds-meta">Source: booking.com · Booking.com Hotels Prices and Availability Data</p>
+<dl>
+<dt>Coverage</dt><dd>Booking.com worldwide hotel and property listings with stay prices, review scores and property details, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one property from public Booking.com search results, with prices and guest ratings to compare.</dd>
+<dt>Fields</dt><dd><code>source</code>, <code>hotelId</code>, <code>hotelNumericId</code>, <code>name</code>, <code>url</code>, <code>price</code>, <code>totalPrice</code>, <code>originalTotalPrice</code>, <code>currency</code>, <code>nights</code>, <code>priceNote</code>, <code>rating</code>, <code>ratingText</code>, <code>reviewCount</code> — 52 columns in total; sample collected 2026-11-26.</dd>
+<dt>Inputs</dt><dd>Destination, Hotel detail URLs, Continue from cursor, Check-in Date, Check-out Date, Number of Adults; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/booking-hotels-list">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/booking-hotels-list.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/booking-hotels-scraper">Apify Actor <code>booking-hotels-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-travel-and-events-data/api/booking-com-hotels-prices-and-availability-data">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/booking-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/booking-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/booking-com/mcp</code></p>
+</article>
+<article class="ds-card" id="despegar-travel">
+<h3>Despegar Latin America Travel Data | Hotels, Flights &amp; Packages</h3>
+<p class="ds-meta">Source: despegar.com.ar · Despegar Latin America Hotels and Flights Data</p>
+<dl>
+<dt>Coverage</dt><dd>Despegar hotel listings, flights, destination suggestions, activities and reviews across Latin America, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one hotel from public Despegar search results, with displayed prices and guest scores to compare.</dd>
+<dt>Fields</dt><dd><code>type</code>, <code>mode</code>, <code>hotelId</code>, <code>name</code>, <code>priceText</code>, <code>score</code>, <code>reviewCount</code>, <code>destinationGid</code>, <code>checkin</code>, <code>checkout</code>, <code>currency</code>, <code>countrySite</code>, <code>productUrl</code>, <code>source</code> — 27 columns in total; sample collected 2026-11-25.</dd>
+<dt>Inputs</dt><dd>Mode, Place name, Hotel ID, Destination GID, Origin, Destination; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/despegar-travel">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/despegar-travel.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/despegar-scraper">Apify Actor <code>despegar-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-travel-and-events-data/api/despegar-latin-america-hotels-and-flights-data">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/despegar-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/despegar-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/despegar-com/mcp</code></p>
+</article>
+<article class="ds-card" id="expedia-travel-list">
+<h3>Expedia Travel Listings | Hotels, Flight Routes &amp; Car Rental Rates</h3>
+<p class="ds-meta">Source: expedia.com · Expedia Hotels Flights Cars and Activities Data</p>
+<dl>
+<dt>Coverage</dt><dd>Expedia hotel stays, flights, rental cars, vacation packages and activities across regional Expedia domains, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one hotel or rental car offer shown in Expedia search results.</dd>
+<dt>Fields</dt><dd><code>source</code>, <code>service</code>, <code>listingId</code>, <code>listingType</code>, <code>name</code>, <code>type</code>, <code>status</code>, <code>market</code>, <code>country</code>, <code>authority</code>, <code>domain</code>, <code>destination</code>, <code>origin</code>, <code>regionId</code> — 39 columns in total; sample collected 2026-11-26.</dd>
+<dt>Inputs</dt><dd>Destination, Region ID, Travel service, Origin, Expedia Domain, Check-in / Pickup Date; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/expedia-travel-list">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/expedia-travel-list.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/expedia-scraper">Apify Actor <code>expedia-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-travel-and-events-data/api/expedia-hotels-flights-cars-and-activities-data">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/expedia-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/expedia-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/expedia-com/mcp</code></p>
+</article>
+<article class="ds-card" id="skyscanner-flights">
+<h3>Skyscanner flight fares by route</h3>
+<p class="ds-meta">Source: skyscanner.net · Skyscanner Flights Hotels and Travel Deals Data</p>
+<dl>
+<dt>Coverage</dt><dd>Public Skyscanner flight fares, airlines, stops, destination route deals and hotel listings, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public Skyscanner flight offer, with fares and journey details to compare.</dd>
+<dt>Fields</dt><dd><code>name</code>, <code>origin</code>, <code>destination</code>, <code>departureDate</code>, <code>returnDate</code>, <code>cabinclass</code>, <code>carrierNames</code>, <code>price</code>, <code>currency</code>, <code>summary</code>, <code>url</code> — 11 columns in total.</dd>
+<dt>Inputs</dt><dd>Service, Origin place code, Destination place code, Destination code or city name, Hotel-search city identifier, Live hotel URL; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/skyscanner-flights">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/skyscanner-flights.csv">Free sample CSV (2 rows)</a> · <a href="https://apify.com/lentic_clockss/skyscanner-scraper">Apify Actor <code>skyscanner-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-travel-and-events-data/api/skyscanner-flights-hotels-and-travel-deals-data">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/skyscanner-net/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/skyscanner-net/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/skyscanner-net/mcp</code></p>
+</article>
+<article class="ds-card" id="traveloka-stays">
+<h3>Traveloka Southeast Asia Travel Data | Stays, Flights &amp; Activities</h3>
+<p class="ds-meta">Source: traveloka.com · Traveloka Hotels Flights and Reviews Data</p>
+<dl>
+<dt>Coverage</dt><dd>Traveloka hotel rates, rooms, guest reviews and flight offers across Southeast Asian markets, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one Traveloka hotel stay for your City or area, Check-in date and Check-out date.</dd>
+<dt>Fields</dt><dd><code>source</code>, <code>service</code>, <code>type</code>, <code>listingId</code>, <code>hotelId</code>, <code>name</code>, <code>url</code>, <code>accommodationType</code>, <code>starRating</code>, <code>rating</code>, <code>ratingScale</code>, <code>reviewCount</code>, <code>area</code>, <code>latitude</code> — 41 columns in total; sample collected 2026-11-26.</dd>
+<dt>Inputs</dt><dd>Service, Destination, Origin IATA (flights), Hotel list URL (optional), Hotel geo ID (optional), Check-in; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/traveloka-stays">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/traveloka-stays.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/traveloka-scraper">Apify Actor <code>traveloka-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-travel-and-events-data/api/traveloka-hotels-flights-and-reviews-data">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/traveloka-com/openapi.json">MCP gateway OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/traveloka-com/mcp</code></p>
+</article>
+<article class="ds-card" id="travelstart-flights">
+<h3>Travelstart Flight Data | Africa &amp; Middle East Route Fares &amp; Airlines</h3>
+<p class="ds-meta">Source: travelstart.co.za · Travelstart Flights Hotels and Buses Data</p>
+<dl>
+<dt>Coverage</dt><dd>Travelstart flight fares, airline segments, hotel offers, bus trips and airport suggestions, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one Travelstart flight offer for your Departure airport or city, Arrival airport or city and Departure date.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>priceText</code>, <code>departureDate</code>, <code>returnDate</code>, <code>airlineName</code>, <code>airlineCode</code>, <code>amount</code>, <code>cabin</code>, <code>countrySite</code>, <code>currencyCode</code> — 10 columns in total.</dd>
+<dt>Inputs</dt><dd>Mode, Query, Origin, Destination, Hotel ids, Hotel place id.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/travelstart-flights">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/travelstart-flights.csv">Free sample CSV (2 rows)</a> · <a href="https://apify.com/lentic_clockss/travelstart-scraper">Apify Actor <code>travelstart-scraper</code></a> · <a href="https://ai.opendata.best/s/travelstart-com/openapi.json">MCP gateway OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/travelstart-com/mcp</code></p>
+</article>
+<article class="ds-card" id="trip-com-travel">
+<h3>Trip.com Travel Data | Hotels, Flight Routes &amp; Train Schedules</h3>
+<p class="ds-meta">Source: trip.com · Trip.com Hotels Trains and Attractions Data</p>
+<dl>
+<dt>Coverage</dt><dd>Trip.com hotel listings, prices, ratings, train routes and attraction offers across regional storefronts, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one Trip.com hotel result for the City, Check-in date and Check-out date you enter, such as Shanghai or Tokyo.</dd>
+<dt>Fields</dt><dd><code>source</code>, <code>service</code>, <code>listingId</code>, <code>listingType</code>, <code>name</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>proxyCountry</code>, <code>authority</code>, <code>domain</code>, <code>destination</code>, <code>origin</code>, <code>regionId</code> — 48 columns in total; sample collected 2026-11-26.</dd>
+<dt>Inputs</dt><dd>Destination, City ID, Travel service, Check-in date, Check-out date, Adults; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/trip-com-travel">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/trip-com-travel.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/trip-com-scraper">Apify Actor <code>trip-com-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-travel-and-events-data/api/trip-com-hotels-trains-and-attractions-data">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/trip-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/trip-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/trip-com/mcp</code></p>
+</article>
+<article class="ds-card" id="tripadvisor-places">
+<h3>TripAdvisor Place Intelligence | Hotels, Restaurants &amp; Attractions</h3>
+<p class="ds-meta">Source: tripadvisor.com · Tripadvisor Hotels Restaurants and Attractions Data</p>
+<dl>
+<dt>Coverage</dt><dd>Tripadvisor hotel rates, restaurants, things to do and location lookups across global Tripadvisor domains, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public TripAdvisor venue for your Kind of place and City or region.</dd>
+<dt>Fields</dt><dd><code>source</code>, <code>service</code>, <code>listingId</code>, <code>listingType</code>, <code>name</code>, <code>type</code>, <code>status</code>, <code>listingStatus</code>, <code>quoteStatus</code>, <code>country</code>, <code>proxyCountry</code>, <code>authority</code>, <code>domain</code>, <code>destination</code> — 37 columns in total; sample collected 2026-11-26.</dd>
+<dt>Inputs</dt><dd>Destination, Geographic ID, Service, Check-in Date, Check-out Date, Adults; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/tripadvisor-places">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/tripadvisor-places.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/tripadvisor-scraper">Apify Actor <code>tripadvisor-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-travel-and-events-data/api/tripadvisor-hotels-restaurants-and-attractions-data">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/tripadvisor-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/tripadvisor-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/tripadvisor-com/mcp</code></p>
+</article></section>
+</main>
+<footer class="ds-footer"><p>Maintained by Kane Liu (<a href="https://github.com/kaneliu120">GitHub</a>, <a href="https://www.linkedin.com/in/boliu2024/">LinkedIn</a>). Catalog generated 2026-11-29 from the live shop catalog, the public Apify Store listing and the channel gateway configs; every link on this page returned HTTP 200 when it was generated.</p></footer>
+</div>
+</body>
+</html>

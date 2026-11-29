@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events &amp; tickets datasets and APIs (7 sources) · Kane Liu</title>
+<meta name="description" content="7 events &amp; tickets data sources: what one row contains, sample fields, inputs, and links to CSV orders, free samples, Apify Actors, MCP and x402 APIs.">
+<link rel="canonical" href="https://kaneliu120.github.io/datasets/events/">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/datasets.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://kaneliu120.github.io/datasets/events/","url":"https://kaneliu120.github.io/datasets/events/","name":"Events & tickets datasets and APIs","description":"7 events & tickets data sources: what one row contains, sample fields, inputs, and links to CSV orders, free samples, Apify Actors, MCP and x402 APIs.","dateModified":"2026-11-29","isPartOf":{"@id":"https://kaneliu120.github.io/datasets/"},"mainEntity":{"@type":"ItemList","numberOfItems":7,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://shop.opendata.best/products/axs-events","name":"AXS events | venues, on-sale dates and ticket status"},{"@type":"ListItem","position":2,"url":"https://shop.opendata.best/products/eventbrite-events","name":"Eventbrite Event Data | Public Events, Organizers, Schedules & Ticket Tiers"},{"@type":"ListItem","position":3,"url":"https://shop.opendata.best/products/eventim-events","name":"Eventim Event & Ticket Data | European Concerts, Venues & Ticket Prices"},{"@type":"ListItem","position":4,"url":"https://shop.opendata.best/products/polymarket-odds","name":"Polymarket Prediction Odds & Volume Data | Events, Probabilities & Market Status"},{"@type":"ListItem","position":5,"url":"https://shop.opendata.best/products/seatgeek-events","name":"SeatGeek Event & Listing Data | Performers, Ticket Prices & Deal Scores"},{"@type":"ListItem","position":6,"url":"https://shop.opendata.best/products/stubhub-tickets","name":"StubHub Ticket Resale Data | Secondary Market Prices, Venues & Events"},{"@type":"ListItem","position":7,"url":"https://shop.opendata.best/products/ticketmaster-events","name":"Ticketmaster Event Data | Concerts, Sports, Venues & Ticket Tiers"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Data catalog","item":"https://kaneliu120.github.io/datasets/"},{"@type":"ListItem","position":2,"name":"Events & tickets","item":"https://kaneliu120.github.io/datasets/events/"}]}]}</script>
+</head>
+<body>
+<div class="page-shell">
+<header class="site-header">
+<div class="site-identity"><a class="brand" href="/">Kane Liu</a><p class="site-note">Public web data catalog</p></div>
+<nav class="site-nav" aria-label="Primary"><a href="/">Articles</a><a href="/datasets/">Data catalog</a><a href="/en/">English Industry Library</a><a href="/zh/">中文行业库</a><a href="/profile/">GitHub README</a><a href="https://github.com/kaneliu120">GitHub</a></nav>
+</header>
+<main>
+
+<p class="ds-crumb"><a href="/datasets/">Data catalog</a> › Events &amp; tickets</p>
+<section class="hero"><p class="eyebrow">7 sources</p><h1>Events &amp; tickets data</h1><p class="lede">Events, venues, performers and ticket listings with prices.</p>
+<p class="lede small">Sources on this page: axs.com, eventbrite.com, eventim.de, polymarket.com, seatgeek.com, stubhub.com, ticketmaster.com.</p>
+</section>
+<nav class="ds-toc" aria-label="Sources on this page"><ul><li><a href="#axs-events">AXS events | venues, on-sale dates and ticket status</a></li><li><a href="#eventbrite-events">Eventbrite Event Data | Public Events, Organizers, Schedules &amp; Ticket Tiers</a></li><li><a href="#eventim-events">Eventim Event &amp; Ticket Data | European Concerts, Venues &amp; Ticket Prices</a></li><li><a href="#polymarket-odds">Polymarket Prediction Odds &amp; Volume Data | Events, Probabilities &amp; Market Status</a></li><li><a href="#seatgeek-events">SeatGeek Event &amp; Listing Data | Performers, Ticket Prices &amp; Deal Scores</a></li><li><a href="#stubhub-tickets">StubHub Ticket Resale Data | Secondary Market Prices, Venues &amp; Events</a></li><li><a href="#ticketmaster-events">Ticketmaster Event Data | Concerts, Sports, Venues &amp; Ticket Tiers</a></li></ul></nav>
+<section class="ds-rules"><p>Every source below is collected from publicly visible pages. One row is one entity (a listing, product, company, job or event). Billing on every channel counts delivered rows; a confirmed empty result, an input error, a source failure or a timeout creates no billable rows. Apify runs can also carry a small start fee, shown on each Actor page.</p></section>
+<section class="ds-grid"><article class="ds-card" id="axs-events">
+<h3>AXS events | venues, on-sale dates and ticket status</h3>
+<p class="ds-meta">Source: axs.com · AXS Live Events Venues and Tickets Data</p>
+<dl>
+<dt>Coverage</dt><dd>AXS live events, venues, performers, offers and ticketing status across 9 international markets, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public AXS event, with dates, venue details and ticket sale status to compare.</dd>
+<dt>Fields</dt><dd><code>source</code>, <code>eventId</code>, <code>title</code>, <code>name</code>, <code>url</code>, <code>market</code>, <code>venueCountryCode</code>, <code>category</code>, <code>statusLabel</code>, <code>statusId</code>, <code>currency</code>, <code>priceLow</code>, <code>priceHigh</code>, <code>priceBasis</code> — 114 columns in total; sample collected 2026-11-27.</dd>
+<dt>Inputs</dt><dd>Mode, Start URLs, Event IDs, FanSight purchase URLs, Venue IDs, Performer IDs.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/axs-events">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/axs-events.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/axs-scraper">Apify Actor <code>axs-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-travel-and-events-data/api/axs-live-events-venues-and-tickets-data">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/axs-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/axs-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/axs-com/mcp</code></p>
+</article>
+<article class="ds-card" id="eventbrite-events">
+<h3>Eventbrite Event Data | Public Events, Organizers, Schedules &amp; Ticket Tiers</h3>
+<p class="ds-meta">Source: eventbrite.com · Eventbrite Events Organizers and Tickets Data</p>
+<dl>
+<dt>Coverage</dt><dd>Public Eventbrite events, ticket availability, venues, categories and organizer profiles by city or keyword, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public Eventbrite event, with dates and details to help you plan.</dd>
+<dt>Fields</dt><dd><code>type</code>, <code>id</code>, <code>name</code>, <code>url</code>, <code>image</code>, <code>description</code>, <code>startDate</code>, <code>endDate</code>, <code>location</code>, <code>eventAttendanceMode</code>, <code>source</code>, <code>listUrl</code>, <code>geo</code>, <code>host</code> — 74 columns in total; sample collected 2026-11-27.</dd>
+<dt>Inputs</dt><dd>Collection mode, Start URLs, Event URLs, Event IDs, Organizer URLs, Organizer IDs; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/eventbrite-events">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/eventbrite-events.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/eventbrite-scraper">Apify Actor <code>eventbrite-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-travel-and-events-data/api/eventbrite-events-organizers-and-tickets-data">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/eventbrite-com/openapi.json">MCP gateway OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/eventbrite-com/mcp</code></p>
+</article>
+<article class="ds-card" id="eventim-events">
+<h3>Eventim Event &amp; Ticket Data | European Concerts, Venues &amp; Ticket Prices</h3>
+<p class="ds-meta">Source: eventim.de · Eventim Europe Events Venues and Tickets Data</p>
+<dl>
+<dt>Coverage</dt><dd>Public Eventim European events, tours, artists, venues, categories and ticket prices across regional storefronts, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public Eventim event, with its schedule and venue to help you compare shows.</dd>
+<dt>Fields</dt><dd><code>type</code>, <code>host</code>, <code>id</code>, <code>productId</code>, <code>linkedEventId</code>, <code>sourceProductType</code>, <code>productGroupId</code>, <code>name</code>, <code>url</code>, <code>listUrl</code>, <code>description</code>, <code>image</code>, <code>startDate</code>, <code>venueName</code> — 54 columns in total; sample collected 2026-11-26.</dd>
+<dt>Inputs</dt><dd>Collection mode, Search query, Start URLs, Event URLs, Event IDs, Artist.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/eventim-events">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/eventim-events.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/eventim-scraper">Apify Actor <code>eventim-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-travel-and-events-data/api/eventim-europe-events-venues-and-tickets-data">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/eventim-com/openapi.json">MCP gateway OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/eventim-com/mcp</code></p>
+</article>
+<article class="ds-card" id="polymarket-odds">
+<h3>Polymarket Prediction Odds &amp; Volume Data | Events, Probabilities &amp; Market Status</h3>
+<p class="ds-meta">Source: polymarket.com · Polymarket Events and Markets</p>
+<dl>
+<dt>Coverage</dt><dd>Search Polymarket prediction events and markets with outcome prices, volume and liquidity, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public Polymarket event, with dates and odds for its first market.</dd>
+<dt>Fields</dt><dd><code>type</code>, <code>id</code>, <code>ticker</code>, <code>slug</code>, <code>title</code>, <code>description</code>, <code>resolutionSource</code>, <code>startDate</code>, <code>creationDate</code>, <code>endDate</code>, <code>image</code>, <code>active</code>, <code>closed</code>, <code>archived</code> — 51 columns in total; sample collected 2026-11-27.</dd>
+<dt>Inputs</dt><dd>Collection mode, Locale, Tag / category slug, Multiple tag slugs, Series slug, Sport code.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/polymarket-odds">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/polymarket-odds.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/polymarket-scraper">Apify Actor <code>polymarket-scraper</code></a> · <a href="https://ai.opendata.best/s/polymarket-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/polymarket-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/polymarket-com/mcp</code></p>
+</article>
+<article class="ds-card" id="seatgeek-events">
+<h3>SeatGeek Event &amp; Listing Data | Performers, Ticket Prices &amp; Deal Scores</h3>
+<p class="ds-meta">Source: seatgeek.com · SeatGeek Events and Tickets</p>
+<dl>
+<dt>Coverage</dt><dd>SeatGeek events, performers, venues and individual ticket listings with prices and seat locations (US and Canada), one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one SeatGeek event for the US or Canadian City and optional Event type you choose.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>eventId</code>, <code>title</code>, <code>shortTitle</code>, <code>type</code>, <code>status</code>, <code>url</code>, <code>relativeUrl</code>, <code>datetimeLocal</code>, <code>datetimeUtc</code>, <code>datetimeTbd</code>, <code>dateTbd</code>, <code>timeTbd</code>, <code>isOpen</code> — 75 columns in total; sample collected 2026-11-27.</dd>
+<dt>Inputs</dt><dd>Mode, SeatGeek page URLs, City slug, Performer or team slug, Venue slug, Event URL.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/seatgeek-events">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/seatgeek-events.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/seatgeek-scraper">Apify Actor <code>seatgeek-scraper</code></a> · <a href="https://ai.opendata.best/s/seatgeek-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/seatgeek-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/seatgeek-com/mcp</code></p>
+</article>
+<article class="ds-card" id="stubhub-tickets">
+<h3>StubHub Ticket Resale Data | Secondary Market Prices, Venues &amp; Events</h3>
+<p class="ds-meta">Source: stubhub.com · StubHub Events Performers and Tickets Data</p>
+<dl>
+<dt>Coverage</dt><dd>StubHub event schedules, ticket listings, price ranges, venues and performer catalogs, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public StubHub event matching the Artist, team, show or city you enter.</dd>
+<dt>Fields</dt><dd><code>title</code>, <code>eventId</code>, <code>url</code>, <code>lowestPrice</code>, <code>venueName</code>, <code>venueCity</code>, <code>id</code>, <code>offerUrl</code>, <code>venueUrl</code>, <code>highestPrice</code> — 10 columns in total.</dd>
+<dt>Inputs</dt><dd>Mode, StubHub URLs, Search query, Event URL, Event ID, Detail URLs.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/stubhub-tickets">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/stubhub-tickets.csv">Free sample CSV (2 rows)</a> · <a href="https://apify.com/lentic_clockss/stubhub-scraper">Apify Actor <code>stubhub-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-travel-and-events-data/api/stubhub-events-performers-and-tickets-data">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/stubhub-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/stubhub-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/stubhub-com/mcp</code></p>
+</article>
+<article class="ds-card" id="ticketmaster-events">
+<h3>Ticketmaster Event Data | Concerts, Sports, Venues &amp; Ticket Tiers</h3>
+<p class="ds-meta">Source: ticketmaster.com · Ticketmaster Events Venues and Pricing Data</p>
+<dl>
+<dt>Coverage</dt><dd>Ticketmaster concerts, sports and theater events, venues, artist calendars and ticket prices across 23 markets, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public Ticketmaster event, with schedule and venue details to help you compare events.</dd>
+<dt>Fields</dt><dd><code>title</code>, <code>eventId</code>, <code>url</code>, <code>venueName</code>, <code>venueCity</code>, <code>discoveryId</code>, <code>genreId</code>, <code>id</code>, <code>segmentId</code>, <code>subGenreId</code> — 10 columns in total.</dd>
+<dt>Inputs</dt><dd>Mode, Search query, Event URL, Event ID, Artist ID, Artist slug; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/ticketmaster-events">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/ticketmaster-events.csv">Free sample CSV (2 rows)</a> · <a href="https://apify.com/lentic_clockss/ticketmaster-scraper">Apify Actor <code>ticketmaster-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-travel-and-events-data/api/ticketmaster-events-venues-and-pricing-data">RapidAPI listing</a> · <a href="https://api.market/store/opendata-best/ticketmaster-events">API.market listing</a> · <a href="https://ai.opendata.best/s/ticketmaster-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/ticketmaster-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/ticketmaster-com/mcp</code></p>
+</article></section>
+</main>
+<footer class="ds-footer"><p>Maintained by Kane Liu (<a href="https://github.com/kaneliu120">GitHub</a>, <a href="https://www.linkedin.com/in/boliu2024/">LinkedIn</a>). Catalog generated 2026-11-29 from the live shop catalog, the public Apify Store listing and the channel gateway configs; every link on this page returned HTTP 200 when it was generated.</p></footer>
+</div>
+</body>
+</html>

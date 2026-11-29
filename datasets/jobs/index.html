@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jobs &amp; talent datasets and APIs (8 sources) · Kane Liu</title>
+<meta name="description" content="8 jobs &amp; talent data sources: what one row contains, sample fields, inputs, and links to CSV orders, free samples, Apify Actors, MCP and x402 APIs.">
+<link rel="canonical" href="https://kaneliu120.github.io/datasets/jobs/">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/datasets.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://kaneliu120.github.io/datasets/jobs/","url":"https://kaneliu120.github.io/datasets/jobs/","name":"Jobs & talent datasets and APIs","description":"8 jobs & talent data sources: what one row contains, sample fields, inputs, and links to CSV orders, free samples, Apify Actors, MCP and x402 APIs.","dateModified":"2026-11-29","isPartOf":{"@id":"https://kaneliu120.github.io/datasets/"},"mainEntity":{"@type":"ItemList","numberOfItems":8,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://shop.opendata.best/products/bayt-jobs-list","name":"Bayt Middle East Jobs & Hiring Directory"},{"@type":"ListItem","position":2,"url":"https://shop.opendata.best/products/fiverr-gigs","name":"Fiverr Gigs & Service Pricing"},{"@type":"ListItem","position":3,"url":"https://shop.opendata.best/products/freelancer-jobs-list","name":"Freelancer.com Projects & Bid Activity"},{"@type":"ListItem","position":4,"url":"https://shop.opendata.best/products/glassdoor-jobs","name":"Glassdoor jobs | US UK DE IN"},{"@type":"ListItem","position":5,"url":"https://shop.opendata.best/products/indeed-jobs-list","name":"Indeed jobs"},{"@type":"ListItem","position":6,"url":"https://shop.opendata.best/products/linkedin-jobs-list","name":"LinkedIn jobs"},{"@type":"ListItem","position":7,"url":"https://shop.opendata.best/products/seek-jobs-list","name":"SEEK Jobs & Salary Research | AU NZ HK SG"},{"@type":"ListItem","position":8,"url":"https://shop.opendata.best/products/upwork-jobs-list","name":"Upwork Jobs & Freelance Demand"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Data catalog","item":"https://kaneliu120.github.io/datasets/"},{"@type":"ListItem","position":2,"name":"Jobs & talent","item":"https://kaneliu120.github.io/datasets/jobs/"}]}]}</script>
+</head>
+<body>
+<div class="page-shell">
+<header class="site-header">
+<div class="site-identity"><a class="brand" href="/">Kane Liu</a><p class="site-note">Public web data catalog</p></div>
+<nav class="site-nav" aria-label="Primary"><a href="/">Articles</a><a href="/datasets/">Data catalog</a><a href="/en/">English Industry Library</a><a href="/zh/">中文行业库</a><a href="/profile/">GitHub README</a><a href="https://github.com/kaneliu120">GitHub</a></nav>
+</header>
+<main>
+
+<p class="ds-crumb"><a href="/datasets/">Data catalog</a> › Jobs &amp; talent</p>
+<section class="hero"><p class="eyebrow">8 sources</p><h1>Jobs &amp; talent data</h1><p class="lede">Job postings, freelance gigs and company hiring data.</p>
+<p class="lede small">Sources on this page: bayt.com, fiverr.com, freelancer.com, glassdoor.com, indeed.com, seek.com.au, upwork.com.</p>
+</section>
+<nav class="ds-toc" aria-label="Sources on this page"><ul><li><a href="#bayt-jobs-list">Bayt Middle East Jobs &amp; Hiring Directory</a></li><li><a href="#fiverr-gigs">Fiverr Gigs &amp; Service Pricing</a></li><li><a href="#freelancer-jobs-list">Freelancer.com Projects &amp; Bid Activity</a></li><li><a href="#glassdoor-jobs">Glassdoor jobs | US UK DE IN</a></li><li><a href="#indeed-jobs-list">Indeed jobs</a></li><li><a href="#linkedin-jobs-list">LinkedIn jobs</a></li><li><a href="#seek-jobs-list">SEEK Jobs &amp; Salary Research | AU NZ HK SG</a></li><li><a href="#upwork-jobs-list">Upwork Jobs &amp; Freelance Demand</a></li></ul></nav>
+<section class="ds-rules"><p>Every source below is collected from publicly visible pages. One row is one entity (a listing, product, company, job or event). Billing on every channel counts delivered rows; a confirmed empty result, an input error, a source failure or a timeout creates no billable rows. Apify runs can also carry a small start fee, shown on each Actor page.</p></section>
+<section class="ds-grid"><article class="ds-card" id="bayt-jobs-list">
+<h3>Bayt Middle East Jobs &amp; Hiring Directory</h3>
+<p class="ds-meta">Source: bayt.com · Bayt Middle East Jobs and Companies</p>
+<dl>
+<dt>Coverage</dt><dd>Bayt.com job listings, full job descriptions, company profiles and regional locations across the Middle East, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public Bayt job posting, with employer details and disclosed pay to compare openings.</dd>
+<dt>Fields</dt><dd><code>jobId</code>, <code>listingId</code>, <code>dataType</code>, <code>type</code>, <code>channel</code>, <code>title</code>, <code>name</code>, <code>company</code>, <code>companyId</code>, <code>groupId</code>, <code>companyUrl</code>, <code>companyLogo</code>, <code>location</code>, <code>city</code> — 64 columns in total; sample collected 2026-11-26.</dd>
+<dt>Inputs</dt><dd>What to scrape, Keyword, Country, City, Job IDs or URLs, Company link or ID; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/bayt-jobs-list">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/bayt-jobs-list.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/bayt-scraper">Apify Actor <code>bayt-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-jobs-and-talent-data/api/bayt-middle-east-jobs-and-companies">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/bayt-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/bayt-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/bayt-com/mcp</code></p>
+</article>
+<article class="ds-card" id="fiverr-gigs">
+<h3>Fiverr Gigs &amp; Service Pricing</h3>
+<p class="ds-meta">Source: fiverr.com · Fiverr Gigs Reviews and Sellers</p>
+<dl>
+<dt>Coverage</dt><dd>Public Fiverr gigs, pricing packages, ratings, category listings, gig reviews and seller profiles, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one Fiverr gig, a service offered by a seller, with starting prices to compare.</dd>
+<dt>Fields</dt><dd><code>gig_id</code>, <code>title</code>, <code>seller_username</code>, <code>seller_level</code>, <code>price</code>, <code>currency</code>, <code>rating</code>, <code>reviews_count</code>, <code>category</code>, <code>source_url</code> — 10 columns in total.</dd>
+<dt>Inputs</dt><dd>Site-wide search keyword, Gig links or paths (optional), Top-level categories (optional), Listing paths (optional), Include review rows, Seller profiles (optional); row limit per input via <code>maxItems</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/fiverr-gigs">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/fiverr-gigs.csv">Free sample CSV (2 rows)</a> · <a href="https://apify.com/lentic_clockss/fiverr-programming-tech-gigs-scraper">Apify Actor <code>fiverr-programming-tech-gigs-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-jobs-and-talent-data/api/fiverr-gigs-reviews-and-sellers">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/fiverr-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/fiverr-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/fiverr-com/mcp</code></p>
+</article>
+<article class="ds-card" id="freelancer-jobs-list">
+<h3>Freelancer.com Projects &amp; Bid Activity</h3>
+<p class="ds-meta">Source: freelancer.com · Freelancer Jobs Profiles and Contests</p>
+<dl>
+<dt>Coverage</dt><dd>Freelancer.com public projects, budgets, skills, freelancer profiles, contests and services worldwide, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one open Freelancer.com project, with details to compare demand and competition.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>projectUrl</code>, <code>projectId</code>, <code>seoUrl</code>, <code>title</code>, <code>status</code>, <code>frontendStatus</code>, <code>type</code>, <code>isHourly</code>, <code>currency</code>, <code>budgetMin</code>, <code>budgetMax</code>, <code>budgetRange</code>, <code>bidCount</code> — 49 columns in total; sample collected 2026-11-26.</dd>
+<dt>Inputs</dt><dd>Collection mode, Skills or search keywords, Profile usernames, Maximum pages, Project types, Scrape detail pages; row limit per input via <code>maxItems</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/freelancer-jobs-list">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/freelancer-jobs-list.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/freelancer-scraper">Apify Actor <code>freelancer-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-jobs-and-talent-data/api/freelancer-jobs-profiles-and-contests">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/freelancer-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/freelancer-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/freelancer-com/mcp</code></p>
+</article>
+<article class="ds-card" id="glassdoor-jobs">
+<h3>Glassdoor jobs | US UK DE IN</h3>
+<p class="ds-meta">Source: glassdoor.com · Glassdoor Jobs Reviews and Salaries</p>
+<dl>
+<dt>Coverage</dt><dd>Glassdoor job listings, company overviews, employee reviews, salaries, interviews and benefits across US, UK, Germany and India, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public Glassdoor job posting, with employer and pay details to compare.</dd>
+<dt>Fields</dt><dd><code>dataType</code>, <code>jobListingId</code>, <code>listingId</code>, <code>title</code>, <code>name</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>authority</code>, <code>source</code>, <code>brand</code>, <code>channel</code>, <code>market</code>, <code>url</code> — 43 columns in total; sample collected 2026-11-27.</dd>
+<dt>Inputs</dt><dd>Channel, Job keyword, Employer ID, Company URL, Company name, Job detail URLs; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/glassdoor-jobs">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/glassdoor-jobs.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/glassdoor-scraper">Apify Actor <code>glassdoor-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-jobs-and-talent-data/api/glassdoor-jobs-reviews-and-salaries">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/glassdoor-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/glassdoor-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/glassdoor-com/mcp</code></p>
+</article>
+<article class="ds-card" id="indeed-jobs-list">
+<h3>Indeed jobs</h3>
+<p class="ds-meta">Source: indeed.com · Indeed Global Job Search</p>
+<dl>
+<dt>Coverage</dt><dd>Indeed job listings across 60+ country sites by keyword, location, employment filters or Browse Jobs categories, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public Indeed job posting, with job details and disclosed pay to help you compare openings.</dd>
+<dt>Fields</dt><dd><code>source</code>, <code>job_id</code>, <code>job_id_hash</code>, <code>jobKey</code>, <code>title</code>, <code>company</code>, <code>location_text</code>, <code>city</code>, <code>state</code>, <code>country</code>, <code>host</code>, <code>browse_category</code>, <code>remote_type</code>, <code>salary_text</code> — 43 columns in total; sample collected 2026-11-27.</dd>
+<dt>Inputs</dt><dd>Search keyword, Location, Country site, Scrape mode, Countries (batch), Browse category; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/indeed-jobs-list">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/indeed-jobs-list.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/indeed-jobs-scraper">Apify Actor <code>indeed-jobs-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-jobs-and-talent-data/api/indeed-global-job-search">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/indeed-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/indeed-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/indeed-com/mcp</code></p>
+</article>
+<article class="ds-card" id="linkedin-jobs-list">
+<h3>LinkedIn jobs</h3>
+<p class="ds-meta">LinkedIn Scraper - Jobs, Profiles, Posts &amp; Companies</p>
+<dl>
+<dt>Coverage</dt><dd>Extract LinkedIn jobs, profiles, posts, and company data across supported countries. Filter jobs by location, employer, seniority, and date. Pay per delivered row plus a small start fee.</dd>
+<dt>One row</dt><dd>Each row is one public LinkedIn job posting, read without a personal LinkedIn account.</dd>
+<dt>Fields</dt><dd><code>jobId</code>, <code>jobTitle</code>, <code>companyName</code>, <code>companyUrl</code>, <code>location</code>, <code>postedAt</code>, <code>employmentType</code>, <code>experienceLevel</code>, <code>jobFunction</code>, <code>industry</code>, <code>salary</code>, <code>isRemote</code>, <code>skills</code>, <code>easyApply</code> — 17 columns in total.</dd>
+<dt>Inputs</dt><dd>Search keyword, Job detail URLs, Job IDs, Company, Company ID (direct), Organization URLs.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/linkedin-jobs-list">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/linkedin-jobs-list.csv">Free sample CSV (2 rows)</a> · <a href="https://apify.com/lentic_clockss/linkedin-jobs-scraper">Apify Actor <code>linkedin-jobs-scraper</code></a></p>
+</article>
+<article class="ds-card" id="seek-jobs-list">
+<h3>SEEK Jobs &amp; Salary Research | AU NZ HK SG</h3>
+<p class="ds-meta">Source: seek.com.au · SEEK Jobs Reviews and Salaries</p>
+<dl>
+<dt>Coverage</dt><dd>SEEK, JobsDB and Jobstreet job listings, company profiles, reviews, salaries and culture data across Australia, New Zealand, Hong Kong and Singapore, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public SEEK job posting for your Job title or search words and City, suburb or region.</dd>
+<dt>Fields</dt><dd><code>name</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>authority</code>, <code>source</code>, <code>dataType</code>, <code>brand</code>, <code>channel</code>, <code>market</code>, <code>listingId</code>, <code>jobListingId</code>, <code>jobId</code>, <code>title</code> — 69 columns in total; sample collected 2026-11-27.</dd>
+<dt>Inputs</dt><dd>Keyword, Multiple keywords, Location, Classification, Work type, Channel; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/seek-jobs-list">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/seek-jobs-list.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/seek-scraper">Apify Actor <code>seek-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-jobs-and-talent-data/api/seek-jobs-reviews-and-salaries">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/seek-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/seek-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/seek-com/mcp</code></p>
+</article>
+<article class="ds-card" id="upwork-jobs-list">
+<h3>Upwork Jobs &amp; Freelance Demand</h3>
+<p class="ds-meta">Source: upwork.com · Upwork Jobs Freelancers and Services</p>
+<dl>
+<dt>Coverage</dt><dd>Public Upwork job listings, freelancer profiles and Project Catalog services with budgets, skills and rates, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public Upwork job for your Job search words, or the current public feed if you leave them empty.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>jobId</code>, <code>title</code>, <code>description</code>, <code>jobUrl</code>, <code>searchKeyword</code>, <code>searchUrl</code>, <code>source</code>, <code>jobType</code>, <code>hourlyMin</code>, <code>hourlyMax</code>, <code>fixedPrice</code>, <code>skills</code>, <code>postedAt</code> — 47 columns in total; sample collected 2026-11-27.</dd>
+<dt>Inputs</dt><dd>Search keywords, Collection surface, Freelancer profile URLs, Freelancer category URLs, Sort order, Enrich from job detail pages; row limit per input via <code>maxItems</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/upwork-jobs-list">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/upwork-jobs-list.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/upwork-jobs-scraper">Apify Actor <code>upwork-jobs-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-jobs-and-talent-data/api/upwork-jobs-freelancers-and-services">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/upwork-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/upwork-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/upwork-com/mcp</code></p>
+</article></section>
+</main>
+<footer class="ds-footer"><p>Maintained by Kane Liu (<a href="https://github.com/kaneliu120">GitHub</a>, <a href="https://www.linkedin.com/in/boliu2024/">LinkedIn</a>). Catalog generated 2026-11-29 from the live shop catalog, the public Apify Store listing and the channel gateway configs; every link on this page returned HTTP 200 when it was generated.</p></footer>
+</div>
+</body>
+</html>

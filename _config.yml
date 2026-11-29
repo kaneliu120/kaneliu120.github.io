@@ -29,3 +29,5 @@ defaults:
       type: "zh_docs"
     values:
       layout: zh_doc
+plugins:
+  - jekyll-sitemap

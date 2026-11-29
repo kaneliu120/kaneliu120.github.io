@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food delivery datasets and APIs (11 sources) · Kane Liu</title>
+<meta name="description" content="11 food delivery data sources: what one row contains, sample fields, inputs, and links to CSV orders, free samples, Apify Actors, MCP and x402 APIs.">
+<link rel="canonical" href="https://kaneliu120.github.io/datasets/food-delivery/">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/datasets.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://kaneliu120.github.io/datasets/food-delivery/","url":"https://kaneliu120.github.io/datasets/food-delivery/","name":"Food delivery datasets and APIs","description":"11 food delivery data sources: what one row contains, sample fields, inputs, and links to CSV orders, free samples, Apify Actors, MCP and x402 APIs.","dateModified":"2026-11-29","isPartOf":{"@id":"https://kaneliu120.github.io/datasets/"},"mainEntity":{"@type":"ItemList","numberOfItems":11,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://shop.opendata.best/products/deliveroo-menus","name":"Deliveroo Menu Data | UK & European Restaurants, Prices & Markets"},{"@type":"ListItem","position":2,"url":"https://shop.opendata.best/products/doordash-menus","name":"DoorDash Restaurant & Menu Data | Storefronts, Prices & Cuisines"},{"@type":"ListItem","position":3,"url":"https://shop.opendata.best/products/foodora-menus","name":"Foodora Menu Data | Nordic & Central European Restaurants & Prices"},{"@type":"ListItem","position":4,"url":"https://shop.opendata.best/products/foodpanda-menus","name":"Foodpanda Menu & Review Data | Asian Restaurant Menus & Store Ratings"},{"@type":"ListItem","position":5,"url":"https://shop.opendata.best/products/grab-menus","name":"GrabFood & GrabMart Menu Data | Southeast Asia Food & Groceries"},{"@type":"ListItem","position":6,"url":"https://shop.opendata.best/products/ifood-menus","name":"iFood Brazil Menu Data | Restaurant Dishes, Prices & Merchant IDs"},{"@type":"ListItem","position":7,"url":"https://shop.opendata.best/products/pedidosya-menus","name":"PedidosYa Menu Data | Latin America 15-Country Restaurants & Prices"},{"@type":"ListItem","position":8,"url":"https://shop.opendata.best/products/rappi-menus","name":"Rappi Menu & Store Data | Latin American Restaurants, Tiendas & Prices"},{"@type":"ListItem","position":9,"url":"https://shop.opendata.best/products/talabat-menus","name":"Talabat Menu Data | Middle East & Gulf Restaurant Menus & Prices"},{"@type":"ListItem","position":10,"url":"https://shop.opendata.best/products/ubereats-menus","name":"Uber Eats Store & Menu Data | Restaurants, Item Prices & Delivery Coverage"},{"@type":"ListItem","position":11,"url":"https://shop.opendata.best/products/wolt-menus","name":"Wolt Store & Menu Data | European & Global Restaurants, Prices & Delivery Fees"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Data catalog","item":"https://kaneliu120.github.io/datasets/"},{"@type":"ListItem","position":2,"name":"Food delivery","item":"https://kaneliu120.github.io/datasets/food-delivery/"}]}]}</script>
+</head>
+<body>
+<div class="page-shell">
+<header class="site-header">
+<div class="site-identity"><a class="brand" href="/">Kane Liu</a><p class="site-note">Public web data catalog</p></div>
+<nav class="site-nav" aria-label="Primary"><a href="/">Articles</a><a href="/datasets/">Data catalog</a><a href="/en/">English Industry Library</a><a href="/zh/">中文行业库</a><a href="/profile/">GitHub README</a><a href="https://github.com/kaneliu120">GitHub</a></nav>
+</header>
+<main>
+
+<p class="ds-crumb"><a href="/datasets/">Data catalog</a> › Food delivery</p>
+<section class="hero"><p class="eyebrow">11 sources</p><h1>Food delivery data</h1><p class="lede">Restaurants, menus, prices and delivery details from food-delivery apps.</p>
+<p class="lede small">Sources on this page: deliveroo.co.uk, doordash.com, food.grab.com, foodora.no, foodpanda.sg, ifood.com.br, pedidosya.com.pe, rappi.com.mx, talabat.com, ubereats.com, wolt.com.</p>
+</section>
+<nav class="ds-toc" aria-label="Sources on this page"><ul><li><a href="#deliveroo-menus">Deliveroo Menu Data | UK &amp; European Restaurants, Prices &amp; Markets</a></li><li><a href="#doordash-menus">DoorDash Restaurant &amp; Menu Data | Storefronts, Prices &amp; Cuisines</a></li><li><a href="#foodora-menus">Foodora Menu Data | Nordic &amp; Central European Restaurants &amp; Prices</a></li><li><a href="#foodpanda-menus">Foodpanda Menu &amp; Review Data | Asian Restaurant Menus &amp; Store Ratings</a></li><li><a href="#grab-menus">GrabFood &amp; GrabMart Menu Data | Southeast Asia Food &amp; Groceries</a></li><li><a href="#ifood-menus">iFood Brazil Menu Data | Restaurant Dishes, Prices &amp; Merchant IDs</a></li><li><a href="#pedidosya-menus">PedidosYa Menu Data | Latin America 15-Country Restaurants &amp; Prices</a></li><li><a href="#rappi-menus">Rappi Menu &amp; Store Data | Latin American Restaurants, Tiendas &amp; Prices</a></li><li><a href="#talabat-menus">Talabat Menu Data | Middle East &amp; Gulf Restaurant Menus &amp; Prices</a></li><li><a href="#ubereats-menus">Uber Eats Store &amp; Menu Data | Restaurants, Item Prices &amp; Delivery Coverage</a></li><li><a href="#wolt-menus">Wolt Store &amp; Menu Data | European &amp; Global Restaurants, Prices &amp; Delivery Fees</a></li></ul></nav>
+<section class="ds-rules"><p>Every source below is collected from publicly visible pages. One row is one entity (a listing, product, company, job or event). Billing on every channel counts delivered rows; a confirmed empty result, an input error, a source failure or a timeout creates no billable rows. Apify runs can also carry a small start fee, shown on each Actor page.</p></section>
+<section class="ds-grid"><article class="ds-card" id="deliveroo-menus">
+<h3>Deliveroo Menu Data | UK &amp; European Restaurants, Prices &amp; Markets</h3>
+<p class="ds-meta">Source: deliveroo.co.uk · Deliveroo Restaurants and Menu Prices</p>
+<dl>
+<dt>Coverage</dt><dd>Deliveroo restaurant listings, menu items, prices, delivery times and reviews across 11 markets, one row per entity.</dd>
+<dt>One row</dt><dd>Each row describes a Deliveroo restaurant or menu dish, with dish prices to compare.</dd>
+<dt>Fields</dt><dd><code>itemType</code>, <code>drnId</code>, <code>uuid</code>, <code>title</code>, <code>name</code>, <code>uname</code>, <code>menuId</code>, <code>brandDrnId</code>, <code>url</code>, <code>currencyCode</code>, <code>currencySymbol</code>, <code>menuDisabled</code>, <code>deliversToCustomerLocation</code>, <code>fulfillmentType</code> — 79 columns in total; sample collected 2026-11-26.</dd>
+<dt>Inputs</dt><dd>Mode, Start URLs, Menu URL, Restaurant slug, Brand slug, Zone slug; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/deliveroo-menus">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/deliveroo-menus.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/deliveroo-scraper">Apify Actor <code>deliveroo-scraper</code></a> · <a href="https://api.market/store/opendata-best/deliveroo-restaurants">API.market listing</a> · <a href="https://ai.opendata.best/s/deliveroo-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/deliveroo-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/deliveroo-com/mcp</code></p>
+</article>
+<article class="ds-card" id="doordash-menus">
+<h3>DoorDash Restaurant &amp; Menu Data | Storefronts, Prices &amp; Cuisines</h3>
+<p class="ds-meta">Source: doordash.com · DoorDash Restaurants Menus and Stores</p>
+<dl>
+<dt>Coverage</dt><dd>DoorDash restaurant listings, store details, menus, reviews and retail products across the US, Canada, Australia and New Zealand, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public DoorDash restaurant, with ratings and delivery details to compare.</dd>
+<dt>Fields</dt><dd><code>name</code>, <code>storeId</code>, <code>url</code>, <code>address</code>, <code>regionId</code>, <code>priceRange</code>, <code>aggregateRating</code>, <code>image</code>, <code>cuisines</code>, <code>geo</code> — 10 columns in total.</dd>
+<dt>Inputs</dt><dd>Mode, Start URLs, Store URL, Store ID, Search query, Cuisine slug; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/doordash-menus">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/doordash-menus.csv">Free sample CSV (2 rows)</a> · <a href="https://apify.com/lentic_clockss/doordash-scraper">Apify Actor <code>doordash-scraper</code></a> · <a href="https://api.market/store/opendata-best/doordash-restaurants">API.market listing</a> · <a href="https://ai.opendata.best/s/doordash-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/doordash-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/doordash-com/mcp</code></p>
+</article>
+<article class="ds-card" id="foodora-menus">
+<h3>Foodora Menu Data | Nordic &amp; Central European Restaurants &amp; Prices</h3>
+<p class="ds-meta">Source: foodora.no · Foodora Restaurants Menus and Offers</p>
+<dl>
+<dt>Coverage</dt><dd>Foodora restaurants, menu prices, reviews and offers across Norway, Sweden, Austria, Hungary and Czechia, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public Foodora restaurant, with details to compare places to eat.</dd>
+<dt>Fields</dt><dd><code>itemType</code>, <code>id</code>, <code>code</code>, <code>vendorCode</code>, <code>slug</code>, <code>name</code>, <code>title</code>, <code>url</code>, <code>market</code>, <code>latitude</code>, <code>longitude</code>, <code>rating</code>, <code>reviewNumber</code>, <code>reviewWithCommentNumber</code> — 96 columns in total; sample collected 2026-11-26.</dd>
+<dt>Inputs</dt><dd>Mode, Market, City or place, Cuisine slug, Restaurant URL, Vendor code; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/foodora-menus">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/foodora-menus.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/foodora-scraper">Apify Actor <code>foodora-scraper</code></a> · <a href="https://api.market/store/opendata-best/foodora-restaurants">API.market listing</a> · <a href="https://ai.opendata.best/s/foodora-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/foodora-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/foodora-com/mcp</code></p>
+</article>
+<article class="ds-card" id="foodpanda-menus">
+<h3>Foodpanda Menu &amp; Review Data | Asian Restaurant Menus &amp; Store Ratings</h3>
+<p class="ds-meta">Source: foodpanda.sg · Foodpanda Asia Restaurants and Menus</p>
+<dl>
+<dt>Coverage</dt><dd>Foodpanda restaurants, menus, shops and reviews across 10 Asia-Pacific markets including Singapore, Hong Kong, Malaysia and Taiwan, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public Foodpanda restaurant in your chosen city.</dd>
+<dt>Fields</dt><dd><code>itemType</code>, <code>code</code>, <code>vendorCode</code>, <code>id</code>, <code>slug</code>, <code>name</code>, <code>title</code>, <code>url</code>, <code>market</code>, <code>city</code>, <code>chain</code>, <code>chainName</code>, <code>chainCode</code>, <code>chainUrlKey</code> — 67 columns in total; sample collected 2026-11-26.</dd>
+<dt>Inputs</dt><dd>Mode, Market, Start URLs, Restaurant URL, Vendor code, Vendor slug; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/foodpanda-menus">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/foodpanda-menus.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/foodpanda-scraper">Apify Actor <code>foodpanda-scraper</code></a> · <a href="https://api.market/store/opendata-best/foodpanda-restaurants">API.market listing</a> · <a href="https://ai.opendata.best/s/foodpanda-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/foodpanda-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/foodpanda-com/mcp</code></p>
+</article>
+<article class="ds-card" id="grab-menus">
+<h3>GrabFood &amp; GrabMart Menu Data | Southeast Asia Food &amp; Groceries</h3>
+<p class="ds-meta">Source: food.grab.com · GrabFood Menus and GrabMart Catalog</p>
+<dl>
+<dt>Coverage</dt><dd>GrabFood restaurants, menus and GrabMart grocery products across eight Southeast Asian markets, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one GrabFood restaurant or GrabMart shop, with delivery details to compare.</dd>
+<dt>Fields</dt><dd><code>title</code>, <code>name</code>, <code>productId</code>, <code>url</code>, <code>price</code>, <code>id</code>, <code>merchantId</code>, <code>businessType</code>, <code>countryCode</code>, <code>itemType</code> — 10 columns in total.</dd>
+<dt>Inputs</dt><dd>Mode, Country, Keyword, Start URLs, Restaurant URL, Merchant ID; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/grab-menus">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/grab-menus.csv">Free sample CSV (2 rows)</a> · <a href="https://apify.com/lentic_clockss/grab-scraper">Apify Actor <code>grab-scraper</code></a> · <a href="https://api.market/store/opendata-best/grab-food-mart">API.market listing</a> · <a href="https://ai.opendata.best/s/grab-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/grab-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/grab-com/mcp</code></p>
+</article>
+<article class="ds-card" id="ifood-menus">
+<h3>iFood Brazil Menu Data | Restaurant Dishes, Prices &amp; Merchant IDs</h3>
+<p class="ds-meta">Source: ifood.com.br · iFood Brazil Restaurants and Menus</p>
+<dl>
+<dt>Coverage</dt><dd>Public iFood (Brazil) restaurants, grocery stores, menu items and reviews, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public iFood restaurant, with a name and reference number to compare places.</dd>
+<dt>Fields</dt><dd><code>itemType</code>, <code>merchantUuid</code>, <code>name</code>, <code>title</code>, <code>citySlug</code>, <code>country</code>, <code>source</code>, <code>imageUrl</code>, <code>intentionLabel</code>, <code>intentionType</code>, <code>displayLabel</code>, <code>url</code>, <code>slug</code>, <code>userRating</code> — 41 columns in total; sample collected 2026-11-26.</dd>
+<dt>Inputs</dt><dd>Mode, Start URLs, Merchant URL, City slug, Search term, Category / search vertical; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/ifood-menus">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/ifood-menus.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/ifood-scraper">Apify Actor <code>ifood-scraper</code></a> · <a href="https://api.market/store/opendata-best/ifood-brazil">API.market listing</a> · <a href="https://ai.opendata.best/s/ifood-com-br/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/ifood-com-br/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/ifood-com-br/mcp</code></p>
+</article>
+<article class="ds-card" id="pedidosya-menus">
+<h3>PedidosYa Menu Data | Latin America 15-Country Restaurants &amp; Prices</h3>
+<p class="ds-meta">Source: pedidosya.com.pe · PedidosYa Latin America Restaurants and Menus</p>
+<dl>
+<dt>Coverage</dt><dd>PedidosYa restaurant listings, ratings, delivery fees, categories and menu prices across 15 Latin American markets, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public PedidosYa restaurant, with ratings and delivery details to compare.</dd>
+<dt>Fields</dt><dd><code>itemType</code>, <code>market</code>, <code>partnerId</code>, <code>vendorCode</code>, <code>id</code>, <code>name</code>, <code>title</code>, <code>url</code>, <code>logo</code>, <code>foodImage</code>, <code>citySlug</code>, <code>rating</code>, <code>ratingCount</code>, <code>deliveryPrice</code> — 40 columns in total; sample collected 2026-11-27.</dd>
+<dt>Inputs</dt><dd>Mode, Market, Start URLs, Restaurant URL, Partner / vendor id, Vendor slug; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/pedidosya-menus">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/pedidosya-menus.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/pedidosya-scraper">Apify Actor <code>pedidosya-scraper</code></a> · <a href="https://ai.opendata.best/s/pedidosya-com/openapi.json">MCP gateway OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/pedidosya-com/mcp</code></p>
+</article>
+<article class="ds-card" id="rappi-menus">
+<h3>Rappi Menu &amp; Store Data | Latin American Restaurants, Tiendas &amp; Prices</h3>
+<p class="ds-meta">Source: rappi.com.mx · Rappi Latin America Restaurants and Stores</p>
+<dl>
+<dt>Coverage</dt><dd>Rappi restaurants, menu items, grocery stores, products and brand locations across nine Latin American markets, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one Rappi store matching your Search words, Rappi country site and City choices.</dd>
+<dt>Fields</dt><dd><code>type</code>, <code>country</code>, <code>storeId</code>, <code>brandId</code>, <code>name</code>, <code>slug</code>, <code>url</code>, <code>logo</code>, <code>image</code>, <code>rating</code>, <code>reviewAmount</code>, <code>eta</code>, <code>deliveryCost</code>, <code>hasFreeShipping</code> — 39 columns in total; sample collected 2026-11-27.</dd>
+<dt>Inputs</dt><dd>Mode, Start URLs, Store URL, Store ID, Search query, City slug; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/rappi-menus">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/rappi-menus.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/rappi-scraper">Apify Actor <code>rappi-scraper</code></a> · <a href="https://api.market/store/opendata-best/rappi-latam">API.market listing</a> · <a href="https://ai.opendata.best/s/rappi-com/openapi.json">MCP gateway OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/rappi-com/mcp</code></p>
+</article>
+<article class="ds-card" id="talabat-menus">
+<h3>Talabat Menu Data | Middle East &amp; Gulf Restaurant Menus &amp; Prices</h3>
+<p class="ds-meta">Source: talabat.com · Talabat Middle East Restaurants and Menus</p>
+<dl>
+<dt>Coverage</dt><dd>Talabat restaurants, merchant profiles, menu items, promotions and delivery areas across nine Middle East markets, one row per entity.</dd>
+<dt>One row</dt><dd>Each row describes a Talabat restaurant or one of its dishes for the Talabat delivery area page you paste.</dd>
+<dt>Fields</dt><dd><code>title</code>, <code>name</code>, <code>productId</code>, <code>url</code>, <code>price</code>, <code>country</code>, <code>areaId</code>, <code>branchId</code>, <code>itemType</code>, <code>vendorCode</code> — 10 columns in total.</dd>
+<dt>Inputs</dt><dd>Mode, Country, Area ID, Area slug, Search query, Restaurant URL.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/talabat-menus">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/talabat-menus.csv">Free sample CSV (2 rows)</a> · <a href="https://apify.com/lentic_clockss/talabat-scraper">Apify Actor <code>talabat-scraper</code></a> · <a href="https://ai.opendata.best/s/talabat-com/openapi.json">MCP gateway OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/talabat-com/mcp</code></p>
+</article>
+<article class="ds-card" id="ubereats-menus">
+<h3>Uber Eats Store &amp; Menu Data | Restaurants, Item Prices &amp; Delivery Coverage</h3>
+<p class="ds-meta">Source: ubereats.com · Uber Eats Restaurants Menus and Search</p>
+<dl>
+<dt>Coverage</dt><dd>Uber Eats restaurant listings, full menus, item prices, ratings and delivery search results across global markets, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public Uber Eats store that delivers to your chosen location.</dd>
+<dt>Fields</dt><dd><code>itemType</code>, <code>source</code>, <code>locale</code>, <code>domain</code>, <code>uuid</code>, <code>storeUuid</code>, <code>slug</code>, <code>title</code>, <code>name</code>, <code>url</code>, <code>phoneNumber</code>, <code>latitude</code>, <code>longitude</code>, <code>streetAddress</code> — 60 columns in total; sample collected 2026-11-26.</dd>
+<dt>Inputs</dt><dd>Mode, Start URLs, Search query, City slug, Cuisine slug, Category slug (alias).</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/ubereats-menus">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/ubereats-menus.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/ubereats-scraper">Apify Actor <code>ubereats-scraper</code></a> · <a href="https://api.market/store/opendata-best/ubereats-restaurants">API.market listing</a> · <a href="https://ai.opendata.best/s/ubereats-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/ubereats-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/ubereats-com/mcp</code></p>
+</article>
+<article class="ds-card" id="wolt-menus">
+<h3>Wolt Store &amp; Menu Data | European &amp; Global Restaurants, Prices &amp; Delivery Fees</h3>
+<p class="ds-meta">Source: wolt.com · Wolt Restaurants Stores and Menus</p>
+<dl>
+<dt>Coverage</dt><dd>Wolt restaurant and grocery store listings, city categories and public menu items across Wolt markets, one row per entity.</dd>
+<dt>One row</dt><dd>Each row is one public Wolt restaurant or shop for your Country and City as written in the Wolt web address.</dd>
+<dt>Fields</dt><dd><code>type</code>, <code>id</code>, <code>name</code>, <code>slug</code>, <code>shortDescription</code>, <code>shortDescriptionV2</code>, <code>address</code>, <code>city</code>, <code>country</code>, <code>currency</code>, <code>productLine</code>, <code>tags</code>, <code>estimateMinutes</code>, <code>estimateRange</code> — 69 columns in total; sample collected 2026-11-27.</dd>
+<dt>Inputs</dt><dd>Mode, Start URLs, Venue slug, Search query, Category slug, City slug; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-links"><a href="https://shop.opendata.best/products/wolt-menus">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/wolt-menus.csv">Free sample CSV (3 rows)</a> · <a href="https://apify.com/lentic_clockss/wolt-scraper">Apify Actor <code>wolt-scraper</code></a> · <a href="https://api.market/store/opendata-best/wolt-restaurants">API.market listing</a> · <a href="https://ai.opendata.best/s/wolt-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/wolt-com/openapi.json">x402 (USDC) OpenAPI</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/wolt-com/mcp</code></p>
+</article></section>
+</main>
+<footer class="ds-footer"><p>Maintained by Kane Liu (<a href="https://github.com/kaneliu120">GitHub</a>, <a href="https://www.linkedin.com/in/boliu2024/">LinkedIn</a>). Catalog generated 2026-11-29 from the live shop catalog, the public Apify Store listing and the channel gateway configs; every link on this page returned HTTP 200 when it was generated.</p></footer>
+</div>
+</body>
+</html>

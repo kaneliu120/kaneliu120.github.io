@@ -26,6 +26,7 @@ I build **OpenData Best**: public web data from 127 sources (property portals, m
 | **Apify Store** | 128 Actors, billed per delivered row. Run them from Apify Console, the API, a schedule, n8n, Make or Clay. | [apify.com/lentic_clockss](https://apify.com/lentic_clockss) |
 | **MCP gateway** | 114 sources as MCP tools for Claude, Cursor and other agents. Endpoint: `https://ai.opendata.best/mcp` | [ai.opendata.best](https://ai.opendata.best/) |
 | **x402 gateway** | 99 sources as REST endpoints paid per row in USDC on Base. No account; an unpaid call returns a 402 quote. | [x402.opendata.best](https://x402.opendata.best/) |
+| **Hugging Face** | All 124 free sample CSVs in one public dataset, personal contact columns removed. | [kane120/opendata-best-public-samples](https://huggingface.co/datasets/kane120/opendata-best-public-samples) |
 | **API.market / RapidAPI** | 40 / 67 fixed REST APIs with marketplace keys. | [API.market store](https://api.market/store/opendata-best) |
 
 ## Categories

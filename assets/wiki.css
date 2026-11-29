@@ -1,0 +1,23 @@
+.wiki-article{position:relative;max-width:72rem}
+.wiki-from{color:#666;font-style:italic;margin-top:-.4rem}
+.crumbs{font-size:.9rem;color:#666;margin:.5rem 0 1rem}
+.infobox{float:right;clear:right;width:20rem;max-width:100%;margin:0 0 1rem 1.5rem;border:1px solid #c8ccd1;background:#f8f9fa;font-size:.88rem}
+.infobox table{width:100%;border-collapse:collapse}
+.infobox caption{font-weight:700;font-size:1.05rem;padding:.5rem;background:#eaecf0}
+.infobox th,.infobox td{text-align:left;vertical-align:top;padding:.3rem .5rem;border-top:1px solid #e1e4e8}
+.infobox th{width:38%}
+.toc{display:inline-block;border:1px solid #c8ccd1;background:#f8f9fa;padding:.5rem 1.2rem;margin:1rem 0;font-size:.92rem}
+.toc h2{font-size:1rem;margin:.2rem 0}
+.wikitable{border-collapse:collapse;margin:1rem 0;font-size:.92rem}
+.wikitable th,.wikitable td{border:1px solid #c8ccd1;padding:.35rem .6rem;text-align:left;vertical-align:top}
+.wikitable th{background:#eaecf0}
+sup.ref{font-size:.75em;line-height:0}
+.refs{font-size:.88rem}
+.ref-url{color:#777;word-break:break-all}
+.glossary dt{font-weight:700;margin-top:.9rem}
+.glossary dd{margin-left:1.2rem}
+.term-note{color:#555}
+.wiki-cats{border:1px solid #c8ccd1;background:#f8f9fa;padding:.4rem .8rem;font-size:.88rem;clear:both}
+.wiki-index li{margin:.4rem 0}
+.wiki-footer{font-size:.85rem;color:#666;border-top:1px solid #ddd;margin-top:2rem;padding-top:1rem}
+@media (max-width:720px){.infobox{float:none;width:100%;margin:0 0 1rem}}

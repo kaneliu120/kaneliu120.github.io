@@ -11,6 +11,7 @@ title: AI Industry Replacement Analysis
     <a class="button-link" href="{{ '/en/' | relative_url }}">English Industry Library</a>
     <a class="button-link" href="{{ '/zh/' | relative_url }}">中文行业库</a>
     <a class="button-link" href="{{ '/datasets/' | relative_url }}">Data catalog</a>
+    <a class="button-link" href="{{ '/wiki/' | relative_url }}">Knowledge wiki</a>
     <a class="button-link" href="{{ '/profile/' | relative_url }}">GitHub README</a>
     <a class="button-link secondary" href="https://github.com/kaneliu120">GitHub Profile</a>
   </div>

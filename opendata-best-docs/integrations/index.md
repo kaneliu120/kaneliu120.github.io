@@ -9,7 +9,7 @@ sitemap: false
 # Integrations have moved
 
 The list of integrations is now at **[shop.opendata.best/integrations](https://shop.opendata.best/integrations)**:
-Dify, Activepieces, the GitHub Action, the REST API, Postman and pi, plus n8n, Make and Clay through Apify.
+AI assistants and MCP, Dify, Activepieces, the REST API, the GitHub Action, Postman and pi, plus n8n, Make and Clay through Apify.
 This page is no longer updated.
 
 集成列表已迁到 [shop.opendata.best/integrations](https://shop.opendata.best/integrations?lang=zh)，这里不再更新。

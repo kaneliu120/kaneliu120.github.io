@@ -6,13 +6,13 @@ permalink: /profile/
 
 # Hi, I'm Kane 👋
 
-I build **OpenData Best**: public web data from 127 sources (property portals, marketplaces, job boards, food-delivery apps, travel sites, B2B directories and more), delivered four ways: ready-to-order datasets, Apify Actors, MCP tools for AI agents, and pay-per-row APIs.
+I build **OpenData Best**: public web data from property portals, marketplaces, job boards, food-delivery apps, travel sites, B2B directories and more, delivered four ways: ready-to-order datasets, Apify Actors, MCP tools for AI agents, and pay-per-row APIs.
 
-[![OpenData Shop](https://img.shields.io/badge/OpenData_Shop-124_datasets-1f6feb?style=flat-square)](https://shop.opendata.best/)
-[![Data catalog](https://img.shields.io/badge/Catalog-127_sources-8b4a1f?style=flat-square)](https://kaneliu120.github.io/datasets/)
-[![Apify Store](https://img.shields.io/badge/Apify_Store-128_Actors-2ea44f?style=flat-square)](https://apify.com/lentic_clockss)
-[![MCP](https://img.shields.io/badge/MCP-114_sources-6f42c1?style=flat-square)](https://ai.opendata.best/)
-[![x402](https://img.shields.io/badge/x402_USDC-99_sources-0052ff?style=flat-square)](https://x402.opendata.best/)
+[![OpenData Shop](https://img.shields.io/badge/OpenData_Shop-CSV_%26_Excel-1f6feb?style=flat-square)](https://shop.opendata.best/)
+[![Data catalog](https://img.shields.io/badge/Catalog-specifications-8b4a1f?style=flat-square)](https://kaneliu120.github.io/datasets/)
+[![Apify Store](https://img.shields.io/badge/Apify_Store-Actors-2ea44f?style=flat-square)](https://apify.com/lentic_clockss)
+[![MCP](https://img.shields.io/badge/MCP-Claude_%26_Gemini-6f42c1?style=flat-square)](https://ai.opendata.best/)
+[![x402](https://img.shields.io/badge/x402-pay_per_row_USDC-0052ff?style=flat-square)](https://x402.opendata.best/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bo_Liu-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/boliu2024/)
 
 ---
@@ -21,15 +21,15 @@ I build **OpenData Best**: public web data from 127 sources (property portals, m
 
 | Channel | What you get | Link |
 |---|---|---|
-| **OpenData Shop** | 124 datasets as CSV or Excel. Enter a query and a row count, pay, download. Every product has a free sample CSV. | [shop.opendata.best](https://shop.opendata.best/) |
+| **OpenData Shop** | Datasets as CSV or Excel ([live catalog](https://shop.opendata.best/collections/all)). Enter a query and a row count, pay, download. Every product has a free sample CSV. | [shop.opendata.best](https://shop.opendata.best/) |
 | **Data catalog** | Every source on one site: what one row contains, sample fields, inputs, and links to all channels. | [kaneliu120.github.io/datasets](https://kaneliu120.github.io/datasets/) |
-| **Apify Store** | 128 Actors, billed per delivered row. Run them from Apify Console, the API, a schedule, n8n, Make or Clay. | [apify.com/lentic_clockss](https://apify.com/lentic_clockss) |
-| **MCP gateway** | 114 sources as MCP tools for Claude, Gemini and other agents. Endpoint: `https://ai.opendata.best/mcp` | [ai.opendata.best](https://ai.opendata.best/) |
-| **x402 gateway** | 99 sources as REST endpoints paid per row in USDC on Base. No account; an unpaid call returns a 402 quote. | [x402.opendata.best](https://x402.opendata.best/) |
-| **Hugging Face** | All 124 free sample CSVs in one public dataset, personal contact columns removed. | [kane120/opendata-best-public-samples](https://huggingface.co/datasets/kane120/opendata-best-public-samples) |
-| **API.market / RapidAPI** | 40 / 67 fixed REST APIs with marketplace keys. | [API.market store](https://api.market/store/opendata-best) |
+| **Apify Store** | Actors billed per delivered row. Run them from Apify Console, the API, a schedule, n8n, Make or Clay. | [apify.com/lentic_clockss](https://apify.com/lentic_clockss) |
+| **MCP gateway** | Every live source as MCP tools for Claude, Gemini and other agents ([live source list](https://ai.opendata.best/packs)). Endpoint: `https://ai.opendata.best/mcp` | [ai.opendata.best](https://ai.opendata.best/) |
+| **x402 gateway** | REST endpoints paid per row in USDC on Base ([live route list](https://x402.opendata.best/.well-known/x402)). No account; an unpaid call returns a 402 quote. | [x402.opendata.best](https://x402.opendata.best/) |
+| **Hugging Face** | The free sample CSVs in one public dataset, personal contact columns removed. | [kane120/opendata-best-public-samples](https://huggingface.co/datasets/kane120/opendata-best-public-samples) |
+| **API.market / RapidAPI** | Fixed REST APIs with marketplace keys. | [API.market store](https://api.market/store/opendata-best) |
 
-## All 127 data products
+## Data products
 
 Every public source with a full specification in [`products/`](products/README.md) and a web page on [kaneliu120.github.io/datasets](https://kaneliu120.github.io/datasets/).
 

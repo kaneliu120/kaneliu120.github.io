@@ -2,7 +2,12 @@
 layout: page
 title: "Data Collection Compliance"
 permalink: /opendata-best-docs/compliance/
+sitemap: false
 ---
+
+> This page is no longer updated. The current rules are on [Acceptable use](https://shop.opendata.best/pages/acceptable-use), the [Privacy policy](https://shop.opendata.best/pages/privacy) and the [Terms of service](https://shop.opendata.best/pages/terms). Documentation: [shop.opendata.best/docs](https://shop.opendata.best/docs).
+>
+> 本页不再更新。现行规则见[可接受使用](https://shop.opendata.best/pages/acceptable-use?lang=zh)、[隐私政策](https://shop.opendata.best/pages/privacy?lang=zh)和[服务条款](https://shop.opendata.best/pages/terms?lang=zh)。
 
 # Data Collection Compliance · 数据合规说明
 

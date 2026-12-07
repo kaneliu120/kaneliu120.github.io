@@ -19,7 +19,7 @@ title: AI Industry Replacement Analysis
 
 <!-- products:start -->
 <section class="home-products">
-<h2>All 127 public data products</h2>
+<h2>All public data products in the catalog</h2>
 <p>Every source has a full specification page with inputs, output fields, a sample preview, Claude and Gemini setup, n8n / Clay / Make templates, pricing and FAQ.</p>
 <h3><a href="/datasets/real-estate/">Real estate</a> (31)</h3><ul class="home-plist">
 <li><a href="/datasets/ninetynine-co-sg/">99.co Singapore Property Listings | Prices, Area &amp; Type</a> · <a href="https://shop.opendata.best/products/ninetynine-listings">order on OpenData Shop</a></li>
@@ -176,21 +176,21 @@ title: AI Industry Replacement Analysis
 <section class="profile-intro">
   <div class="profile-copy">
     <p class="eyebrow">What I build</p>
-    <h2>OpenData Best: public web data from 127 sources, as datasets, Actors, MCP tools and APIs.</h2>
+    <h2>OpenData Best: public web data as datasets, Actors, MCP tools and APIs.</h2>
     <div class="actor-callout">
       <p><strong><a href="{{ '/datasets/' | relative_url }}">Public web data catalog</a></strong> — every source with what one row contains, sample fields, inputs, and links to each channel.</p>
-      <p><a href="https://shop.opendata.best/">OpenData Shop</a> — 124 ready-to-order CSV and Excel datasets, each with a free sample CSV.</p>
-      <p><a href="https://apify.com/lentic_clockss">128 Apify Actors</a> — billed per delivered row; run them from Apify Console, the API, n8n, Make or Clay.</p>
-      <p>For AI agents: the <a href="https://ai.opendata.best/">MCP gateway</a> (114 sources) and the <a href="https://x402.opendata.best/">x402 gateway</a> (99 sources, paid per row in USDC). Also on <a href="https://api.market/store/opendata-best">API.market</a> (40) and RapidAPI (67).</p>
+      <p><a href="https://shop.opendata.best/">OpenData Shop</a> — ready-to-order CSV and Excel datasets (<a href="https://shop.opendata.best/collections/all">live catalog</a>), each with a free sample CSV.</p>
+      <p><a href="https://apify.com/lentic_clockss">Apify Actors</a> — billed per delivered row; run them from Apify Console, the API, n8n, Make or Clay.</p>
+      <p>For AI agents: the <a href="https://ai.opendata.best/">MCP gateway</a> (<a href="https://ai.opendata.best/packs">live source list</a>) and the <a href="https://x402.opendata.best/">x402 gateway</a> (<a href="https://x402.opendata.best/.well-known/x402">live route list</a>, paid per row in USDC). Also on <a href="https://api.market/store/opendata-best">API.market</a> and RapidAPI.</p>
     </div>
     <p class="lede small">Also: <a href="https://opendata.best">opendata.best</a>, a unified API for government data.</p>
   </div>
   <div class="profile-badges">
-    <a href="https://shop.opendata.best/"><img src="https://img.shields.io/badge/OpenData_Shop-124_datasets-1f6feb?style=flat-square" alt="OpenData Shop 124 datasets"></a>
-    <a href="{{ '/datasets/' | relative_url }}"><img src="https://img.shields.io/badge/Catalog-127_sources-8b4a1f?style=flat-square" alt="Data catalog 127 sources"></a>
-    <a href="https://apify.com/lentic_clockss"><img src="https://img.shields.io/badge/Apify_Store-128_Actors-2ea44f?style=flat-square" alt="Apify Store 128 Actors"></a>
-    <a href="https://ai.opendata.best/"><img src="https://img.shields.io/badge/MCP-114_sources-6f42c1?style=flat-square" alt="MCP 114 sources"></a>
-    <a href="https://x402.opendata.best/"><img src="https://img.shields.io/badge/x402_USDC-99_sources-0052ff?style=flat-square" alt="x402 99 sources"></a>
+    <a href="https://shop.opendata.best/"><img src="https://img.shields.io/badge/OpenData_Shop-CSV_%26_Excel-1f6feb?style=flat-square" alt="OpenData Shop CSV and Excel"></a>
+    <a href="{{ '/datasets/' | relative_url }}"><img src="https://img.shields.io/badge/Catalog-specifications-8b4a1f?style=flat-square" alt="Data catalog specifications"></a>
+    <a href="https://apify.com/lentic_clockss"><img src="https://img.shields.io/badge/Apify_Store-Actors-2ea44f?style=flat-square" alt="Apify Store Actors"></a>
+    <a href="https://ai.opendata.best/"><img src="https://img.shields.io/badge/MCP-Claude_%26_Gemini-6f42c1?style=flat-square" alt="MCP for Claude and Gemini"></a>
+    <a href="https://x402.opendata.best/"><img src="https://img.shields.io/badge/x402-pay_per_row_USDC-0052ff?style=flat-square" alt="x402 pay per row in USDC"></a>
     <a href="https://www.linkedin.com/in/boliu2024/"><img src="https://img.shields.io/badge/LinkedIn-Bo_Liu-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn Bo Liu"></a>
   </div>
 </section>

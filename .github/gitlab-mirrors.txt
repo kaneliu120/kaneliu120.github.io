@@ -1,0 +1,18 @@
+# GitHub (primary source)                  GitLab read-only mirror
+# Mirrored hourly by .github/workflows/mirror-repos-to-gitlab.yml.
+# Create the GitLab project (public, Pages and CI/CD off) before adding a line.
+kaneliu120/opendata-best-mcp                kaneliu10/opendata-best-mcp
+kaneliu120/pi-opendata-mcp                  kaneliu10/pi-opendata-mcp
+kaneliu120/opendata-x402-mcp                kaneliu10/opendata-x402-mcp
+kaneliu120/opendata-best-gradio-mcp         kaneliu10/opendata-best-gradio-mcp
+kaneliu120/opendata-best-action             kaneliu10/opendata-best-action
+kaneliu120/opendata-postman-collection      kaneliu10/opendata-postman-collection
+kaneliu120/dify-plugin-opendata-best        kaneliu10/dify-plugin-opendata-best
+kaneliu120/n8n-nodes-opendata-best          kaneliu10/n8n-nodes-opendata-best
+kaneliu120/n8n-nodes-opendata-actors        kaneliu10/n8n-nodes-opendata-actors
+kaneliu120/activepieces-piece-opendata-best kaneliu10/activepieces-piece-opendata-best
+kaneliu120/zapier-opendata-best             kaneliu10/zapier-opendata-best
+kaneliu120/make-opendata-best               kaneliu10/make-opendata-best
+kaneliu120/opendata-x402-examples           kaneliu10/opendata-x402-examples
+# GitLab profile README: the project must be named after the GitLab username.
+kaneliu120/kaneliu120                       kaneliu10/kaneliu10

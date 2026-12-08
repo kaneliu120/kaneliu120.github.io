@@ -1,0 +1,43 @@
+name: Mirror repositories to GitLab
+
+# Hourly read-only mirror of the public repositories listed in
+# .github/gitlab-mirrors.txt to gitlab.com. GitHub stays the primary source.
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/gitlab-mirrors.txt
+      - .github/scripts/mirror-repos-to-gitlab.sh
+      - .github/workflows/mirror-repos-to-gitlab.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mirror-repos-to-gitlab
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GITLAB_MIRROR_TOKEN: ${{ secrets.GITLAB_MIRROR_TOKEN }}
+    steps:
+      - name: Skip when GITLAB_MIRROR_TOKEN is not configured
+        if: env.GITLAB_MIRROR_TOKEN == ''
+        run: echo "::notice title=GitLab mirror skipped::GITLAB_MIRROR_TOKEN secret is not set, so nothing was pushed to GitLab."
+
+      - name: Check out mirror list
+        if: env.GITLAB_MIRROR_TOKEN != ''
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github
+          persist-credentials: false
+
+      - name: Push main and tags of each repository to GitLab
+        if: env.GITLAB_MIRROR_TOKEN != ''
+        run: bash .github/scripts/mirror-repos-to-gitlab.sh .github/gitlab-mirrors.txt

@@ -1,0 +1,45 @@
+name: GitBook mirror
+
+# GitHub main is the source. This job rebuilds the gitbook-mirror branch that
+# GitBook Git Sync reads. It only writes plain commits to that branch: never
+# main, never a force push. GitBook content is a copy and is not edited there.
+on:
+  push:
+    branches: [main]
+    paths:
+      - _en_docs/**
+      - _zh_docs/**
+      - _posts/**
+      - x402-weekly/**
+      - .github/scripts/build_gitbook_mirror.py
+      - .github/scripts/push-gitbook-mirror.sh
+      - .github/workflows/gitbook-mirror.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gitbook-mirror
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          path: src
+          persist-credentials: false
+
+      - name: Rebuild and push gitbook-mirror
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: bash src/.github/scripts/push-gitbook-mirror.sh src "https://x-access-token:${GITHUB_TOKEN}@github.com/${REPOSITORY}.git"

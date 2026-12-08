@@ -1,0 +1,47 @@
+name: Mirror to GitLab
+
+# GitHub is the primary source. GitLab is a read-only mirror: push main and tags,
+# never force. A diverged GitLab main makes this job fail instead of overwriting it.
+on:
+  push:
+    branches: [main]
+    tags: ['*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mirror-to-gitlab
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITLAB_MIRROR_TOKEN: ${{ secrets.GITLAB_MIRROR_TOKEN }}
+      GITLAB_REPO_URL: https://gitlab.com/kaneliu10/kaneliu120.github.io.git
+    steps:
+      - name: Skip when GITLAB_MIRROR_TOKEN is not configured
+        if: env.GITLAB_MIRROR_TOKEN == ''
+        run: echo "::notice title=GitLab mirror skipped::GITLAB_MIRROR_TOKEN secret is not set, so nothing was pushed to GitLab."
+
+      - name: Check out full history
+        if: env.GITLAB_MIRROR_TOKEN != ''
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Push main and tags to GitLab
+        if: env.GITLAB_MIRROR_TOKEN != ''
+        run: |
+          set -euo pipefail
+          auth="$(printf 'oauth2:%s' "$GITLAB_MIRROR_TOKEN" | base64 -w0)"
+          echo "::add-mask::$auth"
+          git -c http.extraHeader="Authorization: Basic $auth" \
+            push "$GITLAB_REPO_URL" refs/remotes/origin/main:refs/heads/main
+          git -c http.extraHeader="Authorization: Basic $auth" \
+            push "$GITLAB_REPO_URL" --tags
+          echo "Mirrored main at $(git rev-parse refs/remotes/origin/main)"

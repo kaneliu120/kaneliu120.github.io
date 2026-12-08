@@ -6,7 +6,7 @@ permalink: /profile/
 
 # Hi, I'm Kane 👋
 
-I build **OpenData Best**: public web data from property portals, marketplaces, job boards, food-delivery apps, travel sites, B2B directories and more, delivered four ways: ready-to-order datasets, Apify Actors, MCP tools for AI agents, and pay-per-row APIs.
+I build **OpenData Shop**: public web data from property portals, marketplaces, job boards, food-delivery apps, travel sites, B2B directories and more, delivered four ways: ready-to-order datasets, Apify Actors, MCP tools for AI agents, and pay-per-row APIs.
 
 [![OpenData Shop](https://img.shields.io/badge/OpenData_Shop-CSV_%26_Excel-1f6feb?style=flat-square)](https://shop.opendata.best/)
 [![Data catalog](https://img.shields.io/badge/Catalog-specifications-8b4a1f?style=flat-square)](https://kaneliu120.github.io/datasets/)
@@ -223,7 +223,7 @@ Every public source with a full specification in [`products/`](products/README.m
 
 | Repo | What it is |
 |---|---|
-| [`opendata-best-mcp`](https://github.com/kaneliu120/opendata-best-mcp) | MCP server for the OpenData Best gateway |
+| [`opendata-best-mcp`](https://github.com/kaneliu120/opendata-best-mcp) | MCP server for the OpenData Shop gateway |
 | [`opendata-x402-mcp`](https://github.com/kaneliu120/opendata-x402-mcp) | MCP client for x402 pay-per-row endpoints |
 | [`n8n-nodes-opendata-best`](https://github.com/kaneliu120/n8n-nodes-opendata-best) | n8n community node |
 
@@ -245,7 +245,7 @@ Long-form analysis of how AI is changing each industry: [English library](https:
 
 ## Background
 
-16 years in product management across e-commerce, iGaming, and regulated industries. Currently solo-building OpenData Best from the Philippines.
+16 years in product management across e-commerce, iGaming, and regulated industries. Currently solo-building OpenData Shop from the Philippines.
 
 **Open to**: data partnerships, custom data sources, and integrations with AI and automation tools.
 

@@ -176,7 +176,7 @@ title: AI Industry Replacement Analysis
 <section class="profile-intro">
   <div class="profile-copy">
     <p class="eyebrow">What I build</p>
-    <h2>OpenData Best: public web data as datasets, Actors, MCP tools and APIs.</h2>
+    <h2>OpenData Shop: public web data as datasets, Actors, MCP tools and APIs.</h2>
     <div class="actor-callout">
       <p><strong><a href="{{ '/datasets/' | relative_url }}">Public web data catalog</a></strong> — every source with what one row contains, sample fields, inputs, and links to each channel.</p>
       <p><a href="https://shop.opendata.best/">OpenData Shop</a> — ready-to-order CSV and Excel datasets (<a href="https://shop.opendata.best/collections/all">live catalog</a>), each with a free sample CSV.</p>

@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "OpenData Best documentation has moved"
+title: "OpenData Shop documentation has moved"
 permalink: /opendata-best-docs/
 canonical_url: https://shop.opendata.best/docs
 sitemap: false
@@ -8,7 +8,7 @@ sitemap: false
 
 # This documentation has moved
 
-The OpenData Best documentation now lives at **[shop.opendata.best/docs](https://shop.opendata.best/docs)**.
+The OpenData Shop documentation now lives at **[shop.opendata.best/docs](https://shop.opendata.best/docs)**.
 These pages are no longer updated, and some of what they said is out of date.
 
 文档已迁到 **[shop.opendata.best/docs](https://shop.opendata.best/docs?lang=zh)**，这里不再更新。

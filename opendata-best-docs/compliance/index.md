@@ -11,7 +11,7 @@ sitemap: false
 
 # Data Collection Compliance · 数据合规说明
 
-**OpenData Best (OpenData Shop)** · Version 2.0 · 2026-11-29 · Contact: ops@opendata.best
+**OpenData Shop** · Version 2.0 · 2026-11-29 · Contact: ops@opendata.best
 
 [English](#english) · [中文](#中文)
 
@@ -21,7 +21,7 @@ sitemap: false
 
 ### Statement
 
-OpenData Best returns structured rows from publicly accessible web pages: listings, directories and product catalogs
+OpenData Shop returns structured rows from publicly accessible web pages: listings, directories and product catalogs
 that anyone can view without logging in. The service never uses end-user login credentials. It does not collect
 passwords, payment card data or private account data. Each delivered row keeps only the fields that the dataset needs.
 Rights holders can request removal at **ops@opendata.best**.
@@ -65,7 +65,7 @@ We acknowledge requests and remove confirmed records from future deliveries.
 
 ### 声明
 
-OpenData Best 提供公开可访问网页信息的结构化数据：任何人无需登录即可查看的公开列表、目录与商品目录。
+OpenData Shop 提供公开可访问网页信息的结构化数据：任何人无需登录即可查看的公开列表、目录与商品目录。
 服务不使用终端用户的登录凭据，不收集密码、支付卡信息或私密账户数据；每一行交付数据只保留该数据集所需的字段。
 权利人可通过 **ops@opendata.best** 申请移除。
 

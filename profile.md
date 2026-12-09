@@ -25,7 +25,7 @@ I build **OpenData Shop**: public web data from property portals, marketplaces, 
 | **Data catalog** | Every source on one site: what one row contains, sample fields, inputs, and links to all channels. | [kaneliu120.github.io/datasets](https://kaneliu120.github.io/datasets/) |
 | **Apify Store** | Actors billed per delivered row. Run them from Apify Console, the API, a schedule, n8n, Make or Clay. | [apify.com/lentic_clockss](https://apify.com/lentic_clockss) |
 | **MCP gateway** | Every live source as MCP tools for Claude, Gemini and other agents ([live source list](https://ai.opendata.best/packs)). Endpoint: `https://ai.opendata.best/mcp` | [ai.opendata.best](https://ai.opendata.best/) |
-| **x402 gateway** | REST endpoints paid per row in USDC on Base ([live route list](https://x402.opendata.best/.well-known/x402)). No account; an unpaid call returns a 402 quote. | [x402.opendata.best](https://x402.opendata.best/) |
+| **x402 gateway** | REST endpoints and MCP tools paid per row in USDC on Base, Polygon, Arbitrum, Monad, World Chain or Solana ([live route list](https://x402.opendata.best/.well-known/x402)). No account; an unpaid call returns a 402 quote. MCP server: `https://x402.opendata.best/mcp` ([how to pay](https://github.com/kaneliu120/opendata-best-web-data-mcp#how-to-pay)) | [x402.opendata.best](https://x402.opendata.best/) |
 | **Hugging Face** | The free sample CSVs in one public dataset, personal contact columns removed. | [kane120/opendata-best-public-samples](https://huggingface.co/datasets/kane120/opendata-best-public-samples) |
 | **API.market / RapidAPI** | Fixed REST APIs with marketplace keys. | [API.market store](https://api.market/store/opendata-best) |
 
@@ -224,7 +224,8 @@ Every public source with a full specification in [`products/`](products/README.m
 | Repo | What it is |
 |---|---|
 | [`opendata-best-mcp`](https://github.com/kaneliu120/opendata-best-mcp) | MCP server for the OpenData Shop gateway |
-| [`opendata-x402-mcp`](https://github.com/kaneliu120/opendata-x402-mcp) | MCP client for x402 pay-per-row endpoints |
+| [`opendata-best-web-data-mcp`](https://github.com/kaneliu120/opendata-best-web-data-mcp) | x402 MCP server: catalog, directory URLs and payment examples |
+| [`opendata-x402-mcp`](https://github.com/kaneliu120/opendata-x402-mcp) | Older x402 client examples (superseded by `opendata-best-web-data-mcp`) |
 | [`n8n-nodes-opendata-best`](https://github.com/kaneliu120/n8n-nodes-opendata-best) | n8n community node |
 
 Also: [opendata.best](https://opendata.best), a unified API for government data, with its [SDK](https://github.com/kaneliu120/opendata-sdk), [Zapier](https://github.com/kaneliu120/opendata-zapier), [Make](https://github.com/kaneliu120/make-opendata-best), [Pipedream](https://github.com/kaneliu120/pipedream-opendata-best) and [Postman](https://github.com/kaneliu120/sip-api-collections) integrations.

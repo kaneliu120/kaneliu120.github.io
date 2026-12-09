@@ -3,6 +3,7 @@ layout: page
 title: "Integrations (moved)"
 permalink: /opendata-best-docs/integrations/
 canonical_url: https://shop.opendata.best/integrations
+redirect_to_url: https://shop.opendata.best/integrations
 sitemap: false
 ---
 

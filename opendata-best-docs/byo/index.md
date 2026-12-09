@@ -3,6 +3,7 @@ layout: page
 title: "Connect your AI platform (moved)"
 permalink: /opendata-best-docs/byo/
 canonical_url: https://shop.opendata.best/pages/ai
+redirect_to_url: https://shop.opendata.best/pages/ai
 sitemap: false
 ---
 

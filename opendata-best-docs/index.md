@@ -3,6 +3,7 @@ layout: page
 title: "OpenData Shop documentation has moved"
 permalink: /opendata-best-docs/
 canonical_url: https://shop.opendata.best/docs
+redirect_to_url: https://shop.opendata.best/docs
 sitemap: false
 ---
 

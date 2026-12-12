@@ -61,6 +61,9 @@ FOOT = """</main>
 """
 AUTHOR = {"@type": "Person", "name": "Kane Liu", "url": "https://github.com/kaneliu120", "email": "kane@opendata.best"}
 PUB = {"@type": "Organization", "name": "OpenData Shop", "url": "https://opendata.best", "email": "kane@opendata.best"}
+def gw_eps(s):
+    eps = (s["channels"].get("x402") or s["channels"].get("mcp") or {}).get("endpoints") or []
+    return ", ".join(f"<code>{E(e)}</code>" for e in eps if e != "health") or "—"
 def ld(o): return json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 def short(t, n):
     t = re.sub(r"\s+", " ", str(t or "")).strip(); return t if len(t) <= n else t[: n - 1] + "…"
@@ -130,7 +133,7 @@ def channel_rows(s, pg):
     else: rows.append(("AI MCP server", "Not on the MCP server", "—"))
     if "x402" in ch:
         r = ch["x402"]; rows.append(("x402 micropayments", a(r["openapiUrl"], "OpenAPI description") + pg.ref(r["openapiUrl"], f"x402 OpenAPI description for {s['slug']}"),
-                                     f"Pay-per-call endpoint <code>{E(r['endpointUrl'])}</code>; no account or API key" + (f"; {pr['x402']}" if "x402" in pr else "")))
+                                     f"Pay-per-call endpoint <code>{E(r['endpointUrl'])}</code>; no account or API key" + (f"; all endpoints: {gw_eps(s)}" if len([e for e in (r.get('endpoints') or []) if e != 'health']) > 1 else "") + (f"; {pr['x402']}" if "x402" in pr else "")))
     else: rows.append(("x402 micropayments", "Not on the x402 gateway", "—"))
     if "agensi" in ch:
         r = ch["agensi"]; rows.append(("Agensi", a(r["openapiUrl"], "OpenAPI description") + pg.ref(r["openapiUrl"], f"Agensi gateway OpenAPI for {s['slug']}"),
@@ -317,8 +320,8 @@ lead = (f'<p>Three gateways serve OpenData Shop sources to AI agents and scripts
 for v in ORDER:
     ss = [s for s in gw if s["vertical"] == v]
     if not ss: continue
-    t = "".join(f'<tr><td><a href="/wiki/actors/{s["slug"]}/">{E(s["name"])}</a></td><td>{a(s["channels"]["mcp"]["openapiUrl"], "MCP") if "mcp" in s["channels"] else "—"}</td><td>{a(s["channels"]["x402"]["openapiUrl"], "x402") if "x402" in s["channels"] else "—"}</td><td>{E(xprice(s["channels"].get("x402")))}</td><td>{a(s["channels"]["agensi"]["openapiUrl"], "Agensi") if "agensi" in s["channels"] else "—"}</td><td><a href="/datasets/{s["slug"]}/">spec</a></td></tr>' for s in ss)
-    pg.sec("gw-" + v, f"{VERT[v]} ({len(ss)})", f'<table class="wikitable"><thead><tr><th>Wiki article</th><th>MCP</th><th>x402</th><th>x402 price</th><th>Agensi</th><th>Specification</th></tr></thead><tbody>{t}</tbody></table>')
+    t = "".join(f'<tr><td><a href="/wiki/actors/{s["slug"]}/">{E(s["name"])}</a></td><td>{a(s["channels"]["mcp"]["openapiUrl"], "MCP") if "mcp" in s["channels"] else "—"}</td><td>{a(s["channels"]["x402"]["openapiUrl"], "x402") if "x402" in s["channels"] else "—"}</td><td>{E(xprice(s["channels"].get("x402")))}</td><td>{a(s["channels"]["agensi"]["openapiUrl"], "Agensi") if "agensi" in s["channels"] else "—"}</td><td>{gw_eps(s)}</td><td><a href="/datasets/{s["slug"]}/">spec</a></td></tr>' for s in ss)
+    pg.sec("gw-" + v, f"{VERT[v]} ({len(ss)})", f'<table class="wikitable"><thead><tr><th>Wiki article</th><th>MCP</th><th>x402</th><th>x402 price</th><th>Agensi</th><th>Endpoints</th><th>Specification</th></tr></thead><tbody>{t}</tbody></table>')
 desc = f"Directory of {len(gw)} OpenData Shop sources on the MCP server, the x402 pay-per-call gateway and Agensi, with OpenAPI links, prices and wiki articles."
 dsz["ai-gateway-apis"] = render(pg, "/wiki/ai-gateway-apis/", [], lead, box, desc, dir_graph("/wiki/ai-gateway-apis/", pg.title, desc, [(BASE + f"/wiki/actors/{s['slug']}/", s["name"]) for s in gw]))
 # Workflow and agent integrations

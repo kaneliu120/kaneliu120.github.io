@@ -97,7 +97,7 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/whatnot-com/">Whatnot Product Search | Prices, Auctions &amp; Sellers</a> · <a href="https://shop.opendata.best/products/whatnot-listings">order on OpenData Shop</a></li>
 </ul>
 <h3><a href="/datasets/social-ads/">Social media &amp; ads</a> (21)</h3><ul class="home-plist">
-<li><a href="/datasets/tiktok-ads-com/">Ad Library and Top Ads Data (TikTok source)</a> · <a href="https://shop.opendata.best/products/tiktok-ads-intelligence">order on OpenData Shop</a></li>
+<li><a href="/datasets/tiktok-ads-com/">Ad Library and Top Ads Data from TikTok</a> · <a href="https://shop.opendata.best/products/tiktok-ads-intelligence">order on OpenData Shop</a></li>
 <li><a href="/datasets/facebook-com/">Ad Library Search for Facebook and Instagram Ads</a> · <a href="https://shop.opendata.best/products/facebook-ad-library">order on OpenData Shop</a></li>
 <li><a href="/datasets/music-apple-com/">Apple Music Song Data | Catalog Search by Keyword</a> · <a href="https://shop.opendata.best/products/apple-music-songs">order on OpenData Shop</a></li>
 <li><a href="/datasets/bilibili-com/">Bilibili Video Search | Views, Danmaku &amp; Uploaders</a> · <a href="https://shop.opendata.best/products/bilibili-videos">order on OpenData Shop</a></li>

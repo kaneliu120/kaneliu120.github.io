@@ -505,6 +505,9 @@ def page(m):
     if "mcp" in ch: gw.append(f'<p>MCP endpoint for this source only: <code>{E(ch["mcp"]["mcpEndpoint"])}</code>; all sources: <code>{MCP_URL}</code>. Both accept MCP clients (POST) and answer 401 until you sign in; they are not web pages.</p>')
     if "x402" in ch: gw.append(f'<p>x402 pay-per-call endpoint: <code>{E(ch["x402"]["endpointUrl"])}</code>. An unpaid call returns a 402 quote; the payment settles in {NETWORKS} for the rows delivered. No account or API key.</p>')
     if "agensi" in ch: gw.append(f'<p>Agensi endpoint: <code>{E(ch["agensi"]["endpointUrl"])}</code> (same x402 payment flow, Agensi listing price).</p>')
+    if m["endpoints"] and any(k in ch for k in ("mcp", "x402", "agensi")):
+        gw.append(f'<p>Endpoints on these gateways (POST <code>/s/{E(s["slug"])}/v1/&lt;endpoint&gt;</code>; the same names are MCP tools):</p><ul>' +
+                  "".join(f"<li><code>{E(n)}</code>: {E(sm or d)}</li>" for n, sm, d in m["endpoints"]) + "</ul>")
     if "apimarket" in ch: gw.append(f'<p>API.market native MCP endpoint: <code>{E(ch["apimarket"]["mcpUrl"])}</code> (API.market key required).</p>')
     B.append('<section id="channels"><h2>Where to get it</h2><p>Every link below goes to the live channel page or description for this source.</p><div class="ds-scroll"><table class="ds-table"><thead><tr><th>Channel</th><th>Link</th></tr></thead><tbody>' +
              "".join(f'<tr><td>{E(c)}</td><td><a href="{E(u)}">{E(t)}</a></td></tr>' for c, t, u in m["links"]) + "</tbody></table></div>" + "".join(gw) +

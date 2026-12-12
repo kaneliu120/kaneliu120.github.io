@@ -8,6 +8,7 @@ VN = {"real-estate": "Real estate", "ecommerce": "E-commerce", "social-ads": "So
       "apps-developers": "Apps and developers", "finance": "Finance and markets", "automotive": "Automotive", "auctions": "Auctions",
       "sports-betting": "Sports, odds and lottery", "data-tools": "Data quality and web tools"}
 by = {}
+sites = {s["slug"]: s for s in m["sites"]}
 for s in m["sites"]:
     by.setdefault(s["vertical"], []).append(s["slug"])
 L = ["# OpenData public web datasets", "",
@@ -23,7 +24,8 @@ for v in sorted(by, key=lambda v: (-len(by[v]), v)):
     L += [f"## {VN.get(v, v)}", "", f"- [{VN.get(v, v)} category]({B}/datasets/{v}/)"]
     for sl in sorted(by[v]):
         d = M[sl]; blurb = " ".join((d.get("blurb") or "").split())
-        L.append(f"- [{d['title']}]({B}/datasets/{sl}/)" + (f": {blurb}" if blurb else ""))
+        ch = sites[sl]["channels"]; eps = [e for e in ((ch.get("x402") or ch.get("mcp") or {}).get("endpoints") or []) if e != "health"]
+        L.append(f"- [{d['title']}]({B}/datasets/{sl}/)" + (f": {blurb}" if blurb else "") + (f" Gateway endpoints (MCP, x402, Agensi): {', '.join(eps)}." if eps else ""))
     L.append("")
 open(os.path.join(repo, "llms.txt"), "w").write("\n".join(L))
 print(json.dumps({"llms": len(m["sites"]), "bytes": len("\n".join(L).encode())}))

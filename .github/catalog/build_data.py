@@ -157,6 +157,8 @@ def collect(slug):
     for ch, base in (("x402", "https://x402.opendata.best"), ("ai", "https://ai.opendata.best"), ("agensi", "https://agensi.opendata.best")):
         if slug in cfg[ch] and pub(ch, cfg[ch][slug]):
             doc = jget(f"{base}/s/{slug}/openapi.json"); oa[ch] = openapi_info(doc, slug)
+            held = set((hold.get(slug) or {}).get("endpoints", []))
+            if oa[ch] and held: oa[ch]["endpoints"] = [e for e in oa[ch]["endpoints"] if e["name"] not in held]
             if not doc: rec["errors"].append(f"{ch} openapi not 200")
     rec["openapi"] = oa
     # public preview rows (x402 gateway, free)
@@ -181,7 +183,7 @@ print("collected", len(R), "with actor", sum(1 for r in recs if r["actor"]), "in
 # ---- naming ----
 SOCIAL = {"facebook-com": ("Ad Library Search for Facebook and Instagram Ads", "Meta"), "reddit-com": ("Public Posts and Comments Data from Reddit", "Reddit"),
           "linkedin-com": ("Job Listings Data (LinkedIn source)", "LinkedIn"), "tiktok-com": ("Public Video, Profile and Comment Data (TikTok source)", "TikTok"),
-          "tiktok-ads-com": ("Ad Library and Top Ads Data (TikTok source)", "TikTok"), "tiktok-shop-com": ("Shop Product, Price and Sales Data (TikTok source)", "TikTok")}
+          "tiktok-ads-com": ("Ad Library and Top Ads Data from TikTok", "TikTok"), "tiktok-shop-com": ("Shop Product, Price and Sales Data (TikTok source)", "TikTok")}
 def deapi(t):
     t = re.sub(r"\s*\((x402 & MCP|API-key REST & MCP|[^)]*MCP[^)]*)\)\s*$", "", (t or "").strip())
     t = re.sub(r"\s+Data API$", " Data", t); t = re.sub(r"\s+API$", "", t)

@@ -16,7 +16,7 @@ permalink: /zh/
   <div class="language-copy">
     <p class="eyebrow">数据目录</p>
     <h2>公开网页数据目录：247 个数据来源</h2>
-    <p>每个来源都有一页完整说明（英文为主，附中文简介）：输入参数、输出字段、样本预览、各渠道链接和价格。渠道包括 OpenData Shop 网店（200 个）、Apify（203 个）、MCP 服务器（239 个）、x402 按次付费（230 个）、Agensi（239 个）、RapidAPI（174 个）、API.market（108 个）和 APIHub.io（52 个），2026-12-12 核对。这些都是 OpenData Shop 的独立数据服务，与各数据来源网站没有隶属或背书关系。</p>
+    <p>每个来源都有一页完整说明（英文为主，附中文简介）：输入参数、输出字段、样本预览、各渠道链接和价格。渠道包括 OpenData Shop 网店（200 个）、Apify（203 个）、MCP 服务器（240 个）、x402 按次付费（231 个）、Agensi（240 个）、RapidAPI（174 个）、API.market（108 个）和 APIHub.io（52 个），2026-12-12 核对。这些都是 OpenData Shop 的独立数据服务，与各数据来源网站没有隶属或背书关系。</p>
     <p><a href="/datasets/">打开数据目录</a> · <a href="/wiki/apify-actors/">Apify 目录</a> · <a href="/wiki/ai-gateway-apis/">MCP、x402 和 Agensi 目录</a> · <a href="/wiki/rapidapi-apis/">RapidAPI 目录</a></p>
   </div>
 </section>

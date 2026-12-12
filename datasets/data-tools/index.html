@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://kaneliu120.github.io/datasets/data-tools/">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/datasets.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://kaneliu120.github.io/datasets/data-tools/","url":"https://kaneliu120.github.io/datasets/data-tools/","name":"Data quality & web tools datasets and APIs","description":"3 data quality & web tools data sources: what one row contains, sample fields, inputs, and links to CSV orders, free samples, Apify Actors, MCP and x402 APIs.","dateModified":"2026-11-30","isPartOf":{"@id":"https://kaneliu120.github.io/datasets/"},"mainEntity":{"@type":"ItemList","numberOfItems":3,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://kaneliu120.github.io/datasets/email-risk-validator/","name":"Email Risk Validator - Bulk Email Checker & MX Signals"},{"@type":"ListItem","position":2,"url":"https://kaneliu120.github.io/datasets/phone-number-intelligence/","name":"Phone Number Validator - Bulk Format & Carrier Lookup"},{"@type":"ListItem","position":3,"url":"https://kaneliu120.github.io/datasets/stealth-web/","name":"Stealth Web Scraper - HTML, Text & Contact Data"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Data catalog","item":"https://kaneliu120.github.io/datasets/"},{"@type":"ListItem","position":2,"name":"Data quality & web tools","item":"https://kaneliu120.github.io/datasets/data-tools/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://kaneliu120.github.io/datasets/data-tools/","url":"https://kaneliu120.github.io/datasets/data-tools/","name":"Data quality & web tools datasets and APIs","description":"3 data quality & web tools data sources: what one row contains, sample fields, inputs, and links to CSV orders, free samples, Apify Actors, MCP and x402 APIs.","dateModified":"2026-12-12","isPartOf":{"@id":"https://kaneliu120.github.io/datasets/"},"mainEntity":{"@type":"ItemList","numberOfItems":3,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://kaneliu120.github.io/datasets/email-risk-validator/","name":"Email Risk Validator"},{"@type":"ListItem","position":2,"url":"https://kaneliu120.github.io/datasets/phone-number-intelligence/","name":"Phone Number Intelligence"},{"@type":"ListItem","position":3,"url":"https://kaneliu120.github.io/datasets/stealth-web/","name":"Web Page to Markdown"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Data catalog","item":"https://kaneliu120.github.io/datasets/"},{"@type":"ListItem","position":2,"name":"Data quality & web tools","item":"https://kaneliu120.github.io/datasets/data-tools/"}]}]}</script>
 </head>
 <body>
 <div class="page-shell">
@@ -19,39 +19,52 @@
 <main>
 
 <p class="ds-crumb"><a href="/datasets/">Data catalog</a> › Data quality &amp; web tools</p>
-<section class="hero"><p class="eyebrow">3 sources</p><h1>Data quality &amp; web tools data</h1><p class="lede">Utilities that validate contact data or extract content from public web pages.</p>
+<section class="hero"><p class="eyebrow">3 sources</p><h1>Data quality &amp; web tools data</h1><p class="lede">Utilities that validate contact data, screen names against sanctions lists or extract content from public web pages.</p>
+<p class="lede small">Sources on this page: opendata.best.</p>
 </section>
-<nav class="ds-toc" aria-label="Sources on this page"><ul><li><a href="#email-risk-validator">Email Risk Validator - Bulk Email Checker &amp; MX Signals</a></li><li><a href="#phone-number-intelligence">Phone Number Validator - Bulk Format &amp; Carrier Lookup</a></li><li><a href="#stealth-web-scraper">Stealth Web Scraper - HTML, Text &amp; Contact Data</a></li></ul></nav>
-<section class="ds-rules"><p>These Actors check data you supply or read a public page you point them to. Billing counts delivered rows; an input error, a source failure or a timeout creates no billable rows. Apify runs can also carry a small start fee, shown on each Actor page.</p></section>
+<nav class="ds-toc" aria-label="Sources on this page"><ul><li><a href="#email-risk-validator">Email Risk Validator</a></li><li><a href="#phone-number-intelligence">Phone Number Intelligence</a></li><li><a href="#stealth-web">Web Page to Markdown</a></li></ul></nav>
+<section class="ds-rules"><p>These tools check data you supply or read a public page you point them to. Billing counts delivered rows; an input error, a source failure or a timeout creates no billable rows. Apify runs can also carry a small start fee, shown on each Actor page.</p></section>
 <section class="ds-grid"><article class="ds-card" id="email-risk-validator">
-<h3><a href="/datasets/email-risk-validator/">Email Risk Validator - Bulk Email Checker &amp; MX Signals</a></h3>
+<h3><a href="/datasets/email-risk-validator/">Email Risk Validator</a></h3>
+<p class="ds-meta">Source: opendata.best</p>
 <dl>
-<dt>Coverage</dt><dd>Bulk email verification for CRM and lead lists. Check syntax, MX, disposable/free/role domains, typo suggestions, and optional SMTP signals. Risk hygiene only — not ownership or inbox-delivery guarantee.</dd>
-<dt>Inputs</dt><dd>required: Emails; options: Enable SMTP Deep probe, Check catch-all, DNS concurrency, Dedupe emails, SMTP service URL override; row limit per input via <code>maxResults</code>.</dd>
+<dt>Coverage</dt><dd>Check emails before sending: syntax, domain and MX, provider, disposable, free and role accounts, typos, SPF and DMARC. DNS checks only, no SMTP probing.</dd>
+<dt>One row</dt><dd>Bulk email verification for CRM and lead lists.</dd>
+<dt>Fields</dt><dd><code>input</code>, <code>inputIndex</code>, <code>email</code>, <code>normalizedEmail</code>, <code>localPart</code>, <code>domain</code>, <code>syntaxValid</code>, <code>domainStatus</code>, <code>mxFound</code>, <code>mxRecords</code> (29 fields in total); preview collected 2026-12-03.</dd>
+<dt>Inputs</dt><dd>Emails, Dedupe emails; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/email-risk-validator/">View full product specification →</a></p>
-<p class="ds-links"><a href="https://apify.com/lentic_clockss/email-risk-validator">Apify Actor <code>email-risk-validator</code></a> · <a href="/wiki/actors/email-risk-validator/">Wiki article</a></p>
+<p class="ds-links"><a href="https://x402.opendata.best/s/email-risk-validator/v1/validate/preview">Free preview rows</a> · <a href="https://apify.com/lentic_clockss/email-risk-validator">Apify Actor <code>email-risk-validator</code></a> · <a href="https://rapidapi.com/opendata-best-developer-ai-and-web-data/api/email-risk-validator1">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/email-risk-validator/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/email-risk-validator/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/email-risk-validator/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/email-risk-validator/">Wiki article</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/email-risk-validator/mcp</code></p>
 </article>
 <article class="ds-card" id="phone-number-intelligence">
-<h3><a href="/datasets/phone-number-intelligence/">Phone Number Validator - Bulk Format &amp; Carrier Lookup</a></h3>
+<h3><a href="/datasets/phone-number-intelligence/">Phone Number Intelligence</a></h3>
+<p class="ds-meta">Source: opendata.best</p>
 <dl>
-<dt>Coverage</dt><dd>Bulk phone number validation API for CRM and lead lists. Normalize to E.164; return country, line type, carrier, location, and timezone. Format checks only — not live reachability, ownership, or OTP verification.</dd>
-<dt>Inputs</dt><dd>required: Phone numbers; options: Default region (ISO alpha-2), Include original carrier metadata, Include geographic description, Include timezones, Dedupe by E.164; row limit per input via <code>maxResults</code>.</dd>
+<dt>Coverage</dt><dd>Validate phone numbers for any region: E.164, international and national formats, type, region, carrier and time zones, from offline numbering-plan data.</dd>
+<dt>One row</dt><dd>Bulk phone number validation API for CRM and lead lists.</dd>
+<dt>Fields</dt><dd><code>input</code>, <code>inputIndex</code>, <code>possible</code>, <code>validNumberPlan</code>, <code>valid</code>, <code>normalizedE164</code>, <code>phoneNumberE164</code>, <code>international</code>, <code>national</code>, <code>countryCallingCode</code> (22 fields in total); sample pending (样本待补).</dd>
+<dt>Inputs</dt><dd>Phone numbers, Default region (ISO alpha-2), Include original carrier metadata, Include geographic description, Include timezones, Dedupe by E.164; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/phone-number-intelligence/">View full product specification →</a></p>
-<p class="ds-links"><a href="https://apify.com/lentic_clockss/phone-number-intelligence">Apify Actor <code>phone-number-intelligence</code></a> · <a href="/wiki/actors/phone-number-intelligence/">Wiki article</a></p>
+<p class="ds-links"><a href="https://apify.com/lentic_clockss/phone-number-intelligence">Apify Actor <code>phone-number-intelligence</code></a> · <a href="https://rapidapi.com/opendata-best-developer-ai-and-web-data/api/phone-number-intelligence">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/phone-number-intelligence/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/phone-number-intelligence/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/phone-number-intelligence/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/phone-number-intelligence/">Wiki article</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/phone-number-intelligence/mcp</code></p>
 </article>
-<article class="ds-card" id="stealth-web-scraper">
-<h3><a href="/datasets/stealth-web/">Stealth Web Scraper - HTML, Text &amp; Contact Data</a></h3>
+<article class="ds-card" id="stealth-web">
+<h3><a href="/datasets/stealth-web/">Web Page to Markdown</a></h3>
+<p class="ds-meta">Source: opendata.best</p>
 <dl>
-<dt>Coverage</dt><dd>Extract readable text, rendered HTML, CSS-selected fields, and public contact details (phones, emails, addresses, and social links) from public web URLs. Export structured JSON, CSV, or Excel for page monitoring, APIs, and AI agents via MCP.</dd>
-<dt>Inputs</dt><dd>Input URLs (one row per URL), CSS selectors to extract, Output format, Wait for selector, Pages processed together, Page timeout (seconds); row limit per input via <code>maxResults</code>.</dd>
+<dt>Coverage</dt><dd>Turn any public web page into clean Markdown with optional main-content extraction, page title and metadata, plus strong anti-bot fetching; one row per page.</dd>
+<dt>One row</dt><dd>Extract readable text, rendered HTML, CSS-selected fields, and public contact details (phones, emails, addresses, and social links) from public web URLs.</dd>
+<dt>Fields</dt><dd><code>rowType</code>, <code>id</code>, <code>url</code>, <code>statusCode</code>, <code>blocked</code>, <code>title</code>, <code>waitSelectorSatisfied</code>, <code>html</code>, <code>htmlTruncated</code>, <code>htmlChars</code> (45 fields in total); preview collected 2026-12-03.</dd>
+<dt>Inputs</dt><dd>Input URLs (one row per URL), CSS selectors to extract, Output format, Main content only (Markdown), Wait for selector, Pages processed together; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/stealth-web/">View full product specification →</a></p>
-<p class="ds-links"><a href="https://apify.com/lentic_clockss/stealth-web-scraper">Apify Actor <code>stealth-web-scraper</code></a> · <a href="/wiki/actors/stealth-web/">Wiki article</a></p>
+<p class="ds-links"><a href="https://x402.opendata.best/s/stealth-web/v1/markdown/preview">Free preview rows</a> · <a href="https://apify.com/lentic_clockss/stealth-web-scraper">Apify Actor <code>stealth-web-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-developer-ai-and-web-data/api/web-page-to-markdown-api">RapidAPI listing</a> · <a href="https://ai.opendata.best/s/stealth-web/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/stealth-web/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/stealth-web/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/stealth-web/">Wiki article</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/stealth-web/mcp</code></p>
 </article></section>
 </main>
-<footer class="ds-footer"><p>Maintained by Kane Liu (<a href="https://github.com/kaneliu120">GitHub</a>, <a href="https://www.linkedin.com/in/boliu2024/">LinkedIn</a>). Catalog generated 2026-11-30 from the live shop catalog, the public Apify Store listing and the channel gateway configs; every link on this page returned HTTP 200 when it was generated.</p></footer>
+<footer class="ds-footer"><p>Independent data services by OpenData Shop; not affiliated with or endorsed by any of the source websites. Maintained by Kane Liu (<a href="https://github.com/kaneliu120">GitHub</a>, <a href="https://www.linkedin.com/in/boliu2024/">LinkedIn</a>). Catalog updated 2026-12-12 from the live channel gateways, the shop catalog and the public Apify Store listing; every link on this page returned HTTP 200 when it was generated.</p></footer>
 </div>
 </body>
 </html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cars &amp; vehicles datasets and APIs (7 sources) · Kane Liu</title>
+<meta name="description" content="7 cars &amp; vehicles data sources: what one row contains, sample fields, inputs, and links to CSV orders, free samples, Apify Actors, MCP and x402 APIs.">
+<link rel="canonical" href="https://kaneliu120.github.io/datasets/automotive/">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/datasets.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://kaneliu120.github.io/datasets/automotive/","url":"https://kaneliu120.github.io/datasets/automotive/","name":"Cars & vehicles datasets and APIs","description":"7 cars & vehicles data sources: what one row contains, sample fields, inputs, and links to CSV orders, free samples, Apify Actors, MCP and x402 APIs.","dateModified":"2026-12-12","isPartOf":{"@id":"https://kaneliu120.github.io/datasets/"},"mainEntity":{"@type":"ItemList","numberOfItems":7,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://kaneliu120.github.io/datasets/autoscout24-com/","name":"AutoScout24 Car Listings | Prices, Mileage and Sellers"},{"@type":"ListItem","position":2,"url":"https://kaneliu120.github.io/datasets/carfax-com/","name":"CARFAX Used Car Listings | US Cars for Sale"},{"@type":"ListItem","position":3,"url":"https://kaneliu120.github.io/datasets/cargurus-com/","name":"CarGurus Car Listings | Used and New Cars with Deal Ratings"},{"@type":"ListItem","position":4,"url":"https://kaneliu120.github.io/datasets/che168-com/","name":"che168 Used Car Listings | Prices, Mileage, Cities"},{"@type":"ListItem","position":5,"url":"https://kaneliu120.github.io/datasets/coches-net/","name":"coches.net Car Listings | Prices, Mileage and Sellers"},{"@type":"ListItem","position":6,"url":"https://kaneliu120.github.io/datasets/mobile-de/","name":"mobile.de Car Listings | Prices, Mileage and Sellers"},{"@type":"ListItem","position":7,"url":"https://kaneliu120.github.io/datasets/tesla-com-inventory/","name":"Tesla China Inventory | New & Used Teslas on tesla.cn"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Data catalog","item":"https://kaneliu120.github.io/datasets/"},{"@type":"ListItem","position":2,"name":"Cars & vehicles","item":"https://kaneliu120.github.io/datasets/automotive/"}]}]}</script>
+</head>
+<body>
+<div class="page-shell">
+<header class="site-header">
+<div class="site-identity"><a class="brand" href="/">Kane Liu</a><p class="site-note">Public web data catalog</p></div>
+<nav class="site-nav" aria-label="Primary"><a href="/">Articles</a><a href="/datasets/">Data catalog</a><a href="/wiki/">Wiki</a><a href="/en/">English Industry Library</a><a href="/zh/">中文行业库</a><a href="/profile/">GitHub README</a><a href="https://github.com/kaneliu120">GitHub</a></nav>
+</header>
+<main>
+
+<p class="ds-crumb"><a href="/datasets/">Data catalog</a> › Cars &amp; vehicles</p>
+<section class="hero"><p class="eyebrow">7 sources</p><h1>Cars &amp; vehicles data</h1><p class="lede">Car listings, prices, dealers and vehicle history from car marketplaces.</p>
+<p class="lede small">Sources on this page: autoscout24.com, carfax.com, cargurus.com, che168.com, coches.net, mobile.de, tesla.com.</p>
+</section>
+<nav class="ds-toc" aria-label="Sources on this page"><ul><li><a href="#autoscout24-car-listings">AutoScout24 Car Listings | Prices, Mileage and Sellers</a></li><li><a href="#carfax-used-car-listings">CARFAX Used Car Listings | US Cars for Sale</a></li><li><a href="#cargurus-car-listings">CarGurus Car Listings | Used and New Cars with Deal Ratings</a></li><li><a href="#che168-used-car-listings">che168 Used Car Listings | Prices, Mileage, Cities</a></li><li><a href="#coches-net-car-listings">coches.net Car Listings | Prices, Mileage and Sellers</a></li><li><a href="#mobile-de-car-listings">mobile.de Car Listings | Prices, Mileage and Sellers</a></li><li><a href="#tesla-china-inventory">Tesla China Inventory | New &amp; Used Teslas on tesla.cn</a></li></ul></nav>
+<section class="ds-rules"><p>Every source below is collected from publicly visible pages. One row is one entity (a listing, product, company, job or event). Billing on every channel counts delivered rows; a confirmed empty result, an input error, a source failure or a timeout creates no billable rows. Apify runs can also carry a small start fee, shown on each Actor page.</p></section>
+<section class="ds-grid"><article class="ds-card" id="autoscout24-car-listings">
+<h3><a href="/datasets/autoscout24-com/">AutoScout24 Car Listings | Prices, Mileage and Sellers</a></h3>
+<p class="ds-meta">Source: autoscout24.com</p>
+<dl>
+<dt>Coverage</dt><dd>AutoScout24 car listings across Europe and Switzerland by make, model or link: price, mileage, year, fuel, gearbox and seller, plus dealer profiles.</dd>
+<dt>One row</dt><dd>Each row is one car for sale on AutoScout24: make, model, version, asking price and price rating, mileage, first registration, fuel, gearbox, power, location and the dealer or private seller.</dd>
+<dt>Fields</dt><dd><code>rowType</code>, <code>id</code>, <code>title</code>, <code>make</code>, <code>model</code>, <code>version</code>, <code>price</code>, <code>currency</code>, <code>priceEvaluation</code>, <code>mileageKm</code>, <code>firstRegistration</code>, <code>fuel</code> (170 fields in total).</dd>
+<dt>Inputs</dt><dd>Searches, Links, Listing ids, Dealers, Catalog, Market; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-cta"><a href="/datasets/autoscout24-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/autoscout24-car-listings">Order dataset CSV on OpenData Shop →</a></p>
+<p class="ds-links"><a href="https://shop.opendata.best/products/autoscout24-car-listings">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/autoscout24-car-listings.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/autoscout24-scraper">Apify Actor <code>autoscout24-scraper</code></a> · <a href="https://ai.opendata.best/s/autoscout24-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/autoscout24-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/autoscout24-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/autoscout24-com/">Wiki article</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/autoscout24-com/mcp</code></p>
+</article>
+<article class="ds-card" id="carfax-used-car-listings">
+<h3><a href="/datasets/carfax-com/">CARFAX Used Car Listings | US Cars for Sale</a></h3>
+<p class="ds-meta">Source: carfax.com</p>
+<dl>
+<dt>Coverage</dt><dd>Used cars for sale on CARFAX by make, model or VIN: price, mileage, history highlights, dealer and location. Listings only, no vehicle history reports.</dd>
+<dt>One row</dt><dd>For dealers, car buyers and market analysts in the US.</dd>
+<dt>Fields</dt><dd><code>rowType</code>, <code>year</code>, <code>make</code>, <code>model</code>, <code>trim</code>, <code>mileage</code>, <code>price</code>, <code>vin</code>, <code>dealRating</code>, <code>noAccidents</code>, <code>oneOwner</code>, <code>exteriorColor</code> (178 fields in total).</dd>
+<dt>Inputs</dt><dd>Searches, Links, VINs, Listing ids, Dealer inventory, Dealer reviews; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-cta"><a href="/datasets/carfax-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/carfax-used-car-listings">Order dataset CSV on OpenData Shop →</a></p>
+<p class="ds-links"><a href="https://shop.opendata.best/products/carfax-used-car-listings">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/carfax-used-car-listings.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/carfax-scraper">Apify Actor <code>carfax-scraper</code></a> · <a href="https://ai.opendata.best/s/carfax-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/carfax-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/carfax-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/carfax-com/">Wiki article</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/carfax-com/mcp</code></p>
+</article>
+<article class="ds-card" id="cargurus-car-listings">
+<h3><a href="/datasets/cargurus-com/">CarGurus Car Listings | Used and New Cars with Deal Ratings</a></h3>
+<p class="ds-meta">Source: cargurus.com</p>
+<dl>
+<dt>Coverage</dt><dd>CarGurus car listings in the US, Canada and UK with price, deal rating, market value, mileage, VIN and dealer, by search or listing id, plus dealer reviews.</dd>
+<dt>One row</dt><dd>For dealers, car buyers and pricing analysts.</dd>
+<dt>Fields</dt><dd><code>rowType</code>, <code>year</code>, <code>make</code>, <code>model</code>, <code>trim</code>, <code>condition</code>, <code>mileage</code>, <code>price</code>, <code>expectedPrice</code>, <code>dealRating</code>, <code>daysOnMarket</code>, <code>vin</code> (165 fields in total).</dd>
+<dt>Inputs</dt><dd>Searches, Links, Listing ids, Dealer ids, Catalog, Search filters; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-cta"><a href="/datasets/cargurus-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/cargurus-car-listings">Order dataset CSV on OpenData Shop →</a></p>
+<p class="ds-links"><a href="https://shop.opendata.best/products/cargurus-car-listings">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/cargurus-car-listings.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/cargurus-scraper">Apify Actor <code>cargurus-scraper</code></a> · <a href="https://ai.opendata.best/s/cargurus-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/cargurus-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/cargurus-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/cargurus-com/">Wiki article</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/cargurus-com/mcp</code></p>
+</article>
+<article class="ds-card" id="che168-used-car-listings">
+<h3><a href="/datasets/che168-com/">che168 Used Car Listings | Prices, Mileage, Cities</a></h3>
+<p class="ds-meta">Source: che168.com</p>
+<dl>
+<dt>Coverage</dt><dd>che168 used cars for sale in China by brand, series, keyword or link: price, mileage, age, gearbox, fuel and city, plus dealer profiles and their stock.</dd>
+<dt>One row</dt><dd>Each row is one used car for sale on che168: model and trim as che168 names them, asking price in 万元 and in yuan, mileage, year of first registration, city, displacement, emission standard, new-energy flag, tags and the dealer id.</dd>
+<dt>Fields</dt><dd><code>rowType</code>, <code>id</code>, <code>title</code>, <code>price</code>, <code>priceCny</code>, <code>mileage</code>, <code>mileageKm</code>, <code>firstRegYear</code>, <code>cityName</code>, <code>sellerType</code>, <code>dealerId</code>, <code>dealerLevel</code> (149 fields in total).</dd>
+<dt>Inputs</dt><dd>Searches, Links, Listing ids, Dealers, che168 lists, City or province; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-cta"><a href="/datasets/che168-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/che168-used-car-listings">Order dataset CSV on OpenData Shop →</a></p>
+<p class="ds-links"><a href="https://shop.opendata.best/products/che168-used-car-listings">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/che168-used-car-listings.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/che168-scraper">Apify Actor <code>che168-scraper</code></a> · <a href="https://ai.opendata.best/s/che168-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/che168-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/che168-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/che168-com/">Wiki article</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/che168-com/mcp</code></p>
+</article>
+<article class="ds-card" id="coches-net-car-listings">
+<h3><a href="/datasets/coches-net/">coches.net Car Listings | Prices, Mileage and Sellers</a></h3>
+<p class="ds-meta">Source: coches.net</p>
+<dl>
+<dt>Coverage</dt><dd>coches.net car, van and motorcycle ads in Spain by type or search: price, year, km, fuel, body, province and seller, with full details and price history.</dd>
+<dt>One row</dt><dd>Each row is one car ad on coches.net: make, model, year, mileage, asking price and the site&#x27;s market price rating, fuel, body, gearbox, power, environmental label, province and city, and whether a dealer or a private seller offers it.</dd>
+<dt>Fields</dt><dd><code>rowType</code>, <code>id</code>, <code>title</code>, <code>make</code>, <code>model</code>, <code>year</code>, <code>km</code>, <code>price</code>, <code>currency</code>, <code>marketAveragePrice</code>, <code>priceIndicatorRank</code>, <code>fuelType</code> (152 fields in total).</dd>
+<dt>Inputs</dt><dd>Vehicle types, Search words, Ad links or IDs, News sections, Mode, Provinces; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-cta"><a href="/datasets/coches-net/">View full product specification →</a> · <a href="https://shop.opendata.best/products/coches-net-car-listings">Order dataset CSV on OpenData Shop →</a></p>
+<p class="ds-links"><a href="https://shop.opendata.best/products/coches-net-car-listings">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/coches-net-car-listings.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/coches-net-scraper">Apify Actor <code>coches-net-scraper</code></a> · <a href="https://ai.opendata.best/s/coches-net/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/coches-net/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/coches-net/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/coches-net/">Wiki article</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/coches-net/mcp</code></p>
+</article>
+<article class="ds-card" id="mobile-de-car-listings">
+<h3><a href="/datasets/mobile-de/">mobile.de Car Listings | Prices, Mileage and Sellers</a></h3>
+<p class="ds-meta">Source: mobile.de</p>
+<dl>
+<dt>Coverage</dt><dd>mobile.de vehicle listings in Germany by make, model or link: price, first registration, mileage, fuel and seller, plus dealer inventories.</dd>
+<dt>One row</dt><dd>Each row is one car for sale on mobile.de: make, model, version, asking price and price rating, mileage, first registration, fuel, gearbox, power, postcode and city, and whether a dealer or a private seller offers it.</dd>
+<dt>Fields</dt><dd><code>rowType</code>, <code>id</code>, <code>title</code>, <code>make</code>, <code>model</code>, <code>price</code>, <code>currency</code>, <code>priceRatingLabel</code>, <code>mileage</code>, <code>firstRegistration</code>, <code>fuel</code>, <code>transmission</code> (183 fields in total).</dd>
+<dt>Inputs</dt><dd>Searches, Links, Listing ids, Dealer inventory, Dealer ratings, Dealer profiles; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-cta"><a href="/datasets/mobile-de/">View full product specification →</a> · <a href="https://shop.opendata.best/products/mobile-de-car-listings">Order dataset CSV on OpenData Shop →</a></p>
+<p class="ds-links"><a href="https://shop.opendata.best/products/mobile-de-car-listings">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/mobile-de-car-listings.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/mobile-de-scraper">Apify Actor <code>mobile-de-scraper</code></a> · <a href="https://ai.opendata.best/s/mobile-de/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/mobile-de/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/mobile-de/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/mobile-de/">Wiki article</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/mobile-de/mcp</code></p>
+</article>
+<article class="ds-card" id="tesla-china-inventory">
+<h3><a href="/datasets/tesla-com-inventory/">Tesla China Inventory | New &amp; Used Teslas on tesla.cn</a></h3>
+<p class="ds-meta">Source: tesla.com</p>
+<dl>
+<dt>Coverage</dt><dd>New and used Teslas for sale in 50+ markets by model or VIN: price, trim, paint, year, odometer and pickup location, as Tesla&#x27;s inventory pages show them.</dd>
+<dt>One row</dt><dd>Each row is one Tesla in Tesla China&#x27;s inventory on tesla.cn, new or used: VIN, model and trim, model year, paint, interior and wheels, price in yuan with any discount, odometer, range and the city where the car is picked up.</dd>
+<dt>Fields</dt><dd><code>rowType</code>, <code>id</code>, <code>condition</code>, <code>modelName</code>, <code>trimName</code>, <code>year</code>, <code>paint</code>, <code>interior</code>, <code>wheels</code>, <code>purchasePrice</code>, <code>inventoryPrice</code>, <code>discount</code> (199 fields in total).</dd>
+<dt>Inputs</dt><dd>Searches, Links, VINs or inventory ids, Filter lists, Markets, New or used; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-cta"><a href="/datasets/tesla-com-inventory/">View full product specification →</a> · <a href="https://shop.opendata.best/products/tesla-china-inventory">Order dataset CSV on OpenData Shop →</a></p>
+<p class="ds-links"><a href="https://shop.opendata.best/products/tesla-china-inventory">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/tesla-china-inventory.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/tesla-inventory-scraper">Apify Actor <code>tesla-inventory-scraper</code></a> · <a href="https://ai.opendata.best/s/tesla-com-inventory/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/tesla-com-inventory/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/tesla-com-inventory/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/tesla-com-inventory/">Wiki article</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/tesla-com-inventory/mcp</code></p>
+</article></section>
+</main>
+<footer class="ds-footer"><p>Independent data services by OpenData Shop; not affiliated with or endorsed by any of the source websites. Maintained by Kane Liu (<a href="https://github.com/kaneliu120">GitHub</a>, <a href="https://www.linkedin.com/in/boliu2024/">LinkedIn</a>). Catalog updated 2026-12-12 from the live channel gateways, the shop catalog and the public Apify Store listing; every link on this page returned HTTP 200 when it was generated.</p></footer>
+</div>
+</body>
+</html>

@@ -20,7 +20,7 @@
 
 <p class="ds-crumb"><a href="/datasets/">Data catalog</a> › Jobs &amp; talent</p>
 <section class="hero"><p class="eyebrow">8 sources</p><h1>Jobs &amp; talent data</h1><p class="lede">Job postings, freelance gigs and company hiring data.</p>
-<p class="lede small">Sources on this page: bayt.com, fiverr.com, freelancer.com, glassdoor.com, indeed.com, seek.com.au, upwork.com.</p>
+<p class="lede small">Sources on this page: bayt.com, fiverr.com, freelancer.com, glassdoor.com, indeed.com, linkedin.com, seek.com.au, upwork.com.</p>
 </section>
 <nav class="ds-toc" aria-label="Sources on this page"><ul><li><a href="#bayt-jobs-list">Bayt Job Postings | Company, City &amp; Salary Text</a></li><li><a href="#fiverr-gigs">Fiverr Gigs &amp; Service Pricing</a></li><li><a href="#freelancer-jobs-list">Freelancer.com Projects &amp; Bid Activity</a></li><li><a href="#glassdoor-jobs">Glassdoor jobs | US UK DE IN</a></li><li><a href="#indeed-jobs-list">Indeed Jobs &amp; Salary Research | 60+ Country Sites</a></li><li><a href="#linkedin-jobs-list">Job Listings Data (LinkedIn source)</a></li><li><a href="#seek-jobs-list">SEEK Job Listings | Salary Labels, Companies &amp; Dates</a></li><li><a href="#upwork-jobs-list">Upwork Jobs &amp; Freelance Demand</a></li></ul></nav>
 <section class="ds-rules"><p>Every source below is collected from publicly visible pages. One row is one entity (a listing, product, company, job or event). Billing on every channel counts delivered rows; a confirmed empty result, an input error, a source failure or a timeout creates no billable rows. Apify runs can also carry a small start fee, shown on each Actor page.</p></section>
@@ -91,8 +91,9 @@
 </article>
 <article class="ds-card" id="linkedin-jobs-list">
 <h3><a href="/datasets/linkedin-com/">Job Listings Data (LinkedIn source)</a></h3>
+<p class="ds-meta">Source: linkedin.com</p>
 <dl>
-<dt>Coverage</dt><dd>Extract LinkedIn jobs, profiles, posts, and company data across supported countries. Filter jobs by location, employer, seniority, and date. Pay per delivered row plus a small start fee.</dd>
+<dt>Coverage</dt><dd>Public LinkedIn job listings by keyword, location or employer, or by job id: title, company, location, salary, posted date, description and apply link.</dd>
 <dt>One row</dt><dd>Each row is one public LinkedIn job posting, read without a personal LinkedIn account.</dd>
 <dt>Fields</dt><dd><code>jobId</code>, <code>jobTitle</code>, <code>companyName</code>, <code>companyUrl</code>, <code>location</code>, <code>postedAt</code>, <code>employmentType</code>, <code>experienceLevel</code>, <code>jobFunction</code>, <code>industry</code>, <code>salary</code>, <code>isRemote</code>, <code>skills</code>, <code>easyApply</code> (70 fields in total).</dd>
 <dt>Inputs</dt><dd>Search keyword, Job detail URLs, Job IDs, Company, Company ID (direct), Organization URLs; row limit per input via <code>maxResults</code>.</dd>

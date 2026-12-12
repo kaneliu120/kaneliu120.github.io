@@ -19,9 +19,9 @@ title: AI Industry Replacement Analysis
 
 <!-- products:start -->
 <section class="home-products">
-<h2>All 218 public data sources in the catalog</h2>
+<h2>All 247 public data sources in the catalog</h2>
 <p>Every source has a full specification page with inputs, output fields, a sample preview (or a note that the sample is pending), Claude and Gemini setup, workflow templates, pricing and FAQ. These are independent data services, not affiliated with or endorsed by the source websites.</p>
-<h3><a href="/datasets/real-estate/">Real estate</a> (33)</h3><ul class="home-plist">
+<h3><a href="/datasets/real-estate/">Real estate</a> (34)</h3><ul class="home-plist">
 <li><a href="/datasets/ninetynine-co-sg/">99.co Singapore Property Listings | Prices, Area &amp; Type</a> · <a href="https://shop.opendata.best/products/ninetynine-listings">order on OpenData Shop</a></li>
 <li><a href="/datasets/apartments-com/">Apartments.com Rentals | US &amp; Canada Apartments &amp; Houses</a> · <a href="https://shop.opendata.best/products/apartments-rentals">order on OpenData Shop</a></li>
 <li><a href="/datasets/bayut-com/">Bayut Listings | UAE, Saudi Arabia, Egypt &amp; Gulf Property</a> · <a href="https://shop.opendata.best/products/bayut-listings">order on OpenData Shop</a></li>
@@ -43,6 +43,7 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/properati-com-co/">Properati Colombia Sale &amp; Rent Listings | Prices &amp; Area</a> · <a href="https://shop.opendata.best/products/properati-listings">order on OpenData Shop</a></li>
 <li><a href="/datasets/propertyfinder-ae/">Property Finder Listings | Gulf Real Estate &amp; Agent Contacts</a> · <a href="https://shop.opendata.best/products/property-finder-listings">order on OpenData Shop</a></li>
 <li><a href="/datasets/propertyguru-com/">PropertyGuru Listings | Singapore &amp; Malaysia Real Estate</a> · <a href="https://shop.opendata.best/products/propertyguru-listings">order on OpenData Shop</a></li>
+<li><a href="/datasets/propwire-com/">Propwire US Property Records | Value, Equity &amp; Lead Tags</a> · <a href="https://shop.opendata.best/products/propwire-property-records">order on OpenData Shop</a></li>
 <li><a href="/datasets/ealestate-com-au/">realestate.com.au Listings | AU Sale, Rent &amp; Sold Properties</a> · <a href="https://shop.opendata.best/products/realestate-au-listings">order on OpenData Shop</a></li>
 <li><a href="/datasets/realtor-ca/">Realtor.ca Canadian Listings | MLS Residential Sale &amp; Rent</a> · <a href="https://shop.opendata.best/products/realtor-ca-listings">order on OpenData Shop</a></li>
 <li><a href="/datasets/realtor-com-agents/">Realtor.com Agents | Directory Profiles &amp; Office Phone</a> · <a href="https://shop.opendata.best/products/realtor-agents">order on OpenData Shop</a></li>
@@ -56,8 +57,9 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/zoopla-co-uk/">Zoopla UK Property Listings | Sale, Rent &amp; Sold Prices</a> · <a href="https://shop.opendata.best/products/zoopla-listings">order on OpenData Shop</a></li>
 <li><a href="/datasets/zumper-com/">Zumper US Rental Listings | Rent Ranges, Beds &amp; Phones</a> · <a href="https://shop.opendata.best/products/zumper-rentals">order on OpenData Shop</a></li>
 </ul>
-<h3><a href="/datasets/ecommerce/">E-commerce</a> (30)</h3><ul class="home-plist">
+<h3><a href="/datasets/ecommerce/">E-commerce</a> (37)</h3><ul class="home-plist">
 <li><a href="/datasets/alibaba-1688-com/">1688 Global Wholesale Products | Sellers, Prices &amp; Sales</a> · <a href="https://shop.opendata.best/products/1688-product-search">order on OpenData Shop</a></li>
+<li><a href="/datasets/aliexpress-com/">AliExpress Product Search | Prices, Orders &amp; Ratings</a> · <a href="https://shop.opendata.best/products/aliexpress-search-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/allegro-pl/">Allegro Listings | Offers, Prices &amp; Sellers</a> · <a href="https://shop.opendata.best/products/allegro-listings">order on OpenData Shop</a></li>
 <li><a href="/datasets/amazon-com/">Amazon Search Results | ASIN, Price &amp; Rank</a> · <a href="https://shop.opendata.best/products/amazon-search-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/asos-com/">ASOS Fashion Products | Prices, Markdowns &amp; Colourways</a> · <a href="https://shop.opendata.best/products/asos-price-list">order on OpenData Shop</a></li>
@@ -69,10 +71,14 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/dhgate-com/">DHgate Wholesale | Prices, MOQ &amp; Units Sold</a> · <a href="https://shop.opendata.best/products/dhgate-wholesale-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/ebay-com/">eBay listings | price and condition</a> · <a href="https://shop.opendata.best/products/ebay-listings">order on OpenData Shop</a></li>
 <li><a href="/datasets/etsy-com/">Etsy Listings | Handmade Prices, Shops &amp; Reviews</a> · <a href="https://shop.opendata.best/products/etsy-listings">order on OpenData Shop</a></li>
+<li><a href="/datasets/goofish-com/">Goofish (Xianyu) Channel Listings | Prices &amp; Wants</a> · <a href="https://shop.opendata.best/products/goofish-listings">order on OpenData Shop</a></li>
+<li><a href="/datasets/homedepot-com/">Home Depot Product Search | Prices &amp; Ratings</a> · <a href="https://shop.opendata.best/products/homedepot-search-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/ikea-com/">IKEA Product Search | Prices, Offers &amp; Ratings</a> · <a href="https://shop.opendata.best/products/ikea-search-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/instacart-com/">Instacart Grocery | US CA Store Prices &amp; Stock</a> · <a href="https://shop.opendata.best/products/instacart-grocery-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/jd-com/">JD.com Products and Hot Search Words</a></li>
+<li><a href="/datasets/kickstarter-com/">Kickstarter Project Search | Funding, Backers &amp; Goals</a> · <a href="https://shop.opendata.best/products/kickstarter-projects">order on OpenData Shop</a></li>
 <li><a href="/datasets/lazada-com/">Lazada Search Results | Prices, Discounts &amp; Sellers</a> · <a href="https://shop.opendata.best/products/lazada-search-list">order on OpenData Shop</a></li>
+<li><a href="/datasets/leboncoin-fr/">Leboncoin Ad Search | Prices, Places &amp; Sellers</a> · <a href="https://shop.opendata.best/products/leboncoin-listings">order on OpenData Shop</a></li>
 <li><a href="/datasets/mercadolibre-com/">Mercado Libre Listings | LatAm Multi-Site Prices &amp; Links</a> · <a href="https://shop.opendata.best/products/mercadolibre-listings">order on OpenData Shop</a></li>
 <li><a href="/datasets/mercari-com/">Mercari Japan Listings | Secondhand &amp; New Item Prices</a> · <a href="https://shop.opendata.best/products/mercari-listings">order on OpenData Shop</a></li>
 <li><a href="/datasets/nike-com/">Nike Product Search | Prices, Sales &amp; Colorways</a> · <a href="https://shop.opendata.best/products/nike-search-list">order on OpenData Shop</a></li>
@@ -85,16 +91,21 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/taobao-com/">Taobao Category Products | Prices &amp; Shops</a> · <a href="https://shop.opendata.best/products/taobao-category-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/target-com/">Target Products | Prices, Ratings &amp; Reviews</a> · <a href="https://shop.opendata.best/products/target-price-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/temu-com/">Temu products | price and sold</a> · <a href="https://shop.opendata.best/products/temu-price-list">order on OpenData Shop</a></li>
+<li><a href="/datasets/vinted-com/">Vinted Item Search | Prices, Brands &amp; Sizes</a> · <a href="https://shop.opendata.best/products/vinted-listings">order on OpenData Shop</a></li>
 <li><a href="/datasets/walmart-com/">Walmart Product Cards | Price, Brand &amp; Seller</a> · <a href="https://shop.opendata.best/products/walmart-price-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/watsons-com/">Watsons Products | PH HK TW TH Prices &amp; Brands</a> · <a href="https://shop.opendata.best/products/watsons-price-list">order on OpenData Shop</a></li>
+<li><a href="/datasets/whatnot-com/">Whatnot Product Search | Prices, Auctions &amp; Sellers</a> · <a href="https://shop.opendata.best/products/whatnot-listings">order on OpenData Shop</a></li>
 </ul>
-<h3><a href="/datasets/social-ads/">Social media &amp; ads</a> (17)</h3><ul class="home-plist">
+<h3><a href="/datasets/social-ads/">Social media &amp; ads</a> (21)</h3><ul class="home-plist">
 <li><a href="/datasets/tiktok-ads-com/">Ad Library and Top Ads Data (TikTok source)</a> · <a href="https://shop.opendata.best/products/tiktok-ads-intelligence">order on OpenData Shop</a></li>
 <li><a href="/datasets/facebook-com/">Ad Library Search for Facebook and Instagram Ads</a> · <a href="https://shop.opendata.best/products/facebook-ad-library">order on OpenData Shop</a></li>
+<li><a href="/datasets/music-apple-com/">Apple Music Song Data | Catalog Search by Keyword</a> · <a href="https://shop.opendata.best/products/apple-music-songs">order on OpenData Shop</a></li>
+<li><a href="/datasets/bilibili-com/">Bilibili Video Search | Views, Danmaku &amp; Uploaders</a> · <a href="https://shop.opendata.best/products/bilibili-videos">order on OpenData Shop</a></li>
 <li><a href="/datasets/douban-com/">Douban Films, Books &amp; Music | Ratings, Genres &amp; Synopses</a> · <a href="https://shop.opendata.best/products/douban-titles">order on OpenData Shop</a></li>
 <li><a href="/datasets/google-ads-transparency-vn/">Google Ads Transparency Creatives | Headlines &amp; Formats</a> · <a href="https://shop.opendata.best/products/google-ads-transparency">order on OpenData Shop</a></li>
 <li><a href="/datasets/hackernews-com/">Hacker News feed | Ask, Show, Jobs</a> · <a href="https://shop.opendata.best/products/hacker-news-feed">order on OpenData Shop</a></li>
 <li><a href="/datasets/imdb-com/">IMDb Film &amp; TV Titles | Ratings, Votes, Genres &amp; Cast</a> · <a href="https://shop.opendata.best/products/imdb-titles">order on OpenData Shop</a></li>
+<li><a href="/datasets/listennotes-com/">Listen Notes Podcast Charts | Top Podcasts by Genre</a> · <a href="https://shop.opendata.best/products/listennotes-podcast-charts">order on OpenData Shop</a></li>
 <li><a href="/datasets/nytimes-com/">New York Times Articles | Full Text, Bylines &amp; Tags</a> · <a href="https://shop.opendata.best/products/nytimes-articles">order on OpenData Shop</a></li>
 <li><a href="/datasets/nextdoor-com/">Nextdoor Local Businesses | Phones, Addresses &amp; Categories</a> · <a href="https://shop.opendata.best/products/nextdoor-businesses">order on OpenData Shop</a></li>
 <li><a href="/datasets/reddit-com/">Public Posts and Comments Data from Reddit</a> · <a href="https://shop.opendata.best/products/reddit-posts-list">order on OpenData Shop</a></li>
@@ -103,6 +114,7 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/rednote-com/">RedNote Channel Notes | Titles, Likes &amp; Authors</a> · <a href="https://shop.opendata.best/products/rednote-xiaohongshu-notes">order on OpenData Shop</a></li>
 <li><a href="/datasets/spotify-com/">Spotify Playlist Tracks | Play Counts, Artists, Tempo &amp; Key</a> · <a href="https://shop.opendata.best/products/spotify-playlist-tracks">order on OpenData Shop</a></li>
 <li><a href="/datasets/substack-com/">Substack Newsletter Posts | Reactions, Comments &amp; Paywall Flags</a> · <a href="https://shop.opendata.best/products/substack-newsletter-posts">order on OpenData Shop</a></li>
+<li><a href="/datasets/twitch-tv/">Twitch Channels | Channel Search Data by Keyword</a> · <a href="https://shop.opendata.best/products/twitch-channels">order on OpenData Shop</a></li>
 <li><a href="/datasets/whatsapp-com/">WhatsApp Group &amp; Channel Links | Live-Checked Invites</a> · <a href="https://shop.opendata.best/products/whatsapp-group-links">order on OpenData Shop</a></li>
 <li><a href="/datasets/youtube-shorts-scraper/">YouTube Shorts | Views, Channels &amp; Video Links</a> · <a href="https://shop.opendata.best/products/youtube-shorts-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/youtube-research-scraper/">YouTube Videos | Views, Length &amp; Channels</a> · <a href="https://shop.opendata.best/products/youtube-video-research">order on OpenData Shop</a></li>
@@ -120,7 +132,7 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/ubereats-com/">Uber Eats Stores | Ratings, Price Levels &amp; Delivery Times</a> · <a href="https://shop.opendata.best/products/ubereats-menus">order on OpenData Shop</a></li>
 <li><a href="/datasets/wolt-com/">Wolt Restaurants &amp; Venues | Ratings, Price Range &amp; Fees</a> · <a href="https://shop.opendata.best/products/wolt-menus">order on OpenData Shop</a></li>
 </ul>
-<h3><a href="/datasets/travel/">Travel</a> (14)</h3><ul class="home-plist">
+<h3><a href="/datasets/travel/">Travel</a> (16)</h3><ul class="home-plist">
 <li><a href="/datasets/agoda-com/">Agoda Stays | Hotel Prices, Guest Ratings &amp; Review Counts</a> · <a href="https://shop.opendata.best/products/agoda-stays-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/airbnb-com/">Airbnb Stays | Stay Totals, Guest Ratings &amp; Photos</a> · <a href="https://shop.opendata.best/products/airbnb-stays-snapshot">order on OpenData Shop</a></li>
 <li><a href="/datasets/booking-com/">Booking.com Hotels &amp; Lodging | Nightly Rates &amp; Ratings</a> · <a href="https://shop.opendata.best/products/booking-hotels-list">order on OpenData Shop</a></li>
@@ -128,7 +140,9 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/expedia-com/">Expedia Hotels &amp; Car Rentals | Rates, Ratings &amp; Links</a> · <a href="https://shop.opendata.best/products/expedia-travel-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/furnishedfinder-com/">Furnished Finder Rentals | Monthly Rent &amp; Availability</a> · <a href="https://shop.opendata.best/products/furnishedfinder-rentals-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/google-hotels/">Google Hotels Prices | Rates, Hotel Class &amp; Ratings</a> · <a href="https://shop.opendata.best/products/google-hotels-prices">order on OpenData Shop</a></li>
+<li><a href="/datasets/hertz-com/">Hertz Car Rental Rates | Car Classes, Daily &amp; Total Prices</a> · <a href="https://shop.opendata.best/products/hertz-car-rates">order on OpenData Shop</a></li>
 <li><a href="/datasets/hostelworld-com/">Hostelworld City Hostels | Prices, Ratings &amp; Facilities</a> · <a href="https://shop.opendata.best/products/hostelworld-hostels-list">order on OpenData Shop</a></li>
+<li><a href="/datasets/kayak-com/">KAYAK Hotel Prices | Cheapest Booking Site, Stars &amp; Ratings</a> · <a href="https://shop.opendata.best/products/kayak-hotel-prices">order on OpenData Shop</a></li>
 <li><a href="/datasets/skyscanner-net/">Skyscanner Flight Offers | Fares, Airlines &amp; Partners</a> · <a href="https://shop.opendata.best/products/skyscanner-flights">order on OpenData Shop</a></li>
 <li><a href="/datasets/traveloka-com/">Traveloka Hotel Stays | Nightly Rates, Stars &amp; Reviews</a> · <a href="https://shop.opendata.best/products/traveloka-stays">order on OpenData Shop</a></li>
 <li><a href="/datasets/travelstart-com/">Travelstart Flight Offers | Fares, Airlines &amp; Baggage Rules</a> · <a href="https://shop.opendata.best/products/travelstart-flights">order on OpenData Shop</a></li>
@@ -136,13 +150,14 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/tripadvisor-com/">TripAdvisor Places | Hotels, Restaurants &amp; Attractions</a> · <a href="https://shop.opendata.best/products/tripadvisor-places">order on OpenData Shop</a></li>
 <li><a href="/datasets/vrbo-com/">Vrbo Vacation Rentals | Prices, Bedrooms &amp; Ratings</a> · <a href="https://shop.opendata.best/products/vrbo-rentals-list">order on OpenData Shop</a></li>
 </ul>
-<h3><a href="/datasets/local-business/">Local business</a> (9)</h3><ul class="home-plist">
+<h3><a href="/datasets/local-business/">Local business</a> (10)</h3><ul class="home-plist">
 <li><a href="/datasets/allovoisins-com/">AlloVoisins Providers | Ratings, SIRET &amp; Registry Data</a> · <a href="https://shop.opendata.best/products/allovoisins-providers">order on OpenData Shop</a></li>
 <li><a href="/datasets/angi-com/">Angi Contractors | Ratings, Review Counts &amp; Award Flags</a> · <a href="https://shop.opendata.best/products/angi-contractors">order on OpenData Shop</a></li>
 <li><a href="/datasets/care-com/">Care.com Caregivers &amp; Care Businesses | Ratings &amp; Cities</a> · <a href="https://shop.opendata.best/products/care-com-caregivers">order on OpenData Shop</a></li>
 <li><a href="/datasets/google-maps-scraper/">Google Maps US Businesses | Phones, Websites &amp; Ratings</a> · <a href="https://shop.opendata.best/products/google-maps-local-businesses">order on OpenData Shop</a></li>
 <li><a href="/datasets/homestars-com/">HomeStars Contractors | Ratings, Phones &amp; Websites</a> · <a href="https://shop.opendata.best/products/homestars-contractors">order on OpenData Shop</a></li>
 <li><a href="/datasets/jiffyondemand-com/">Jiffy Home-Service Pros | Ranks, Ratings &amp; Contacts</a> · <a href="https://shop.opendata.best/products/jiffy-pros">order on OpenData Shop</a></li>
+<li><a href="/datasets/retty-me/">Retty Restaurant Data | Japan Search by Keyword</a> · <a href="https://shop.opendata.best/products/retty-restaurants">order on OpenData Shop</a></li>
 <li><a href="/datasets/taskrabbit-com/">TaskRabbit Featured Taskers | Ratings, Tasks &amp; Badges</a> · <a href="https://shop.opendata.best/products/taskrabbit-taskers">order on OpenData Shop</a></li>
 <li><a href="/datasets/us-permits-licenses/">US Building Permits &amp; Licenses | Cost, Contractor &amp; Status</a> · <a href="https://shop.opendata.best/products/us-permits-licenses">order on OpenData Shop</a></li>
 <li><a href="/datasets/yelp-com/">Yelp Business Leads | Ratings, Phones &amp; Addresses by City</a> · <a href="https://shop.opendata.best/products/yelp-businesses">order on OpenData Shop</a></li>
@@ -172,7 +187,7 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/seek-com/">SEEK Job Listings | Salary Labels, Companies &amp; Dates</a> · <a href="https://shop.opendata.best/products/seek-jobs-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/upwork-com/">Upwork Jobs &amp; Freelance Demand</a> · <a href="https://shop.opendata.best/products/upwork-jobs-list">order on OpenData Shop</a></li>
 </ul>
-<h3><a href="/datasets/events/">Events &amp; tickets</a> (11)</h3><ul class="home-plist">
+<h3><a href="/datasets/events/">Events &amp; tickets</a> (12)</h3><ul class="home-plist">
 <li><a href="/datasets/axs-com/">AXS Event Data | Venues, On-Sale Dates &amp; Ticket Status</a> · <a href="https://shop.opendata.best/products/axs-events">order on OpenData Shop</a></li>
 <li><a href="/datasets/eventbrite-com/">Eventbrite Public Events | Dates, Locations &amp; Organizers</a> · <a href="https://shop.opendata.best/products/eventbrite-events">order on OpenData Shop</a></li>
 <li><a href="/datasets/eventim-com/">Eventim European Events | Venues, Cities &amp; Dates</a> · <a href="https://shop.opendata.best/products/eventim-events">order on OpenData Shop</a></li>
@@ -183,6 +198,7 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/ticketmaster-com/">Ticketmaster Events | Dates, Venues &amp; Sale Status</a> · <a href="https://shop.opendata.best/products/ticketmaster-events">order on OpenData Shop</a></li>
 <li><a href="/datasets/ticketnetwork-com/">TicketNetwork Events by Team or Artist | Prices &amp; Venues</a> · <a href="https://shop.opendata.best/products/ticketnetwork-events">order on OpenData Shop</a></li>
 <li><a href="/datasets/tickpick-com/">TickPick Events by Team or Artist | All-in Prices</a> · <a href="https://shop.opendata.best/products/tickpick-events">order on OpenData Shop</a></li>
+<li><a href="/datasets/viagogo-com/">viagogo Events by Artist or Team | Dates &amp; Venues</a> · <a href="https://shop.opendata.best/products/viagogo-events">order on OpenData Shop</a></li>
 <li><a href="/datasets/vividseats-com/">Vivid Seats Ticket Listings | Sections, Rows &amp; Fees</a> · <a href="https://shop.opendata.best/products/vivid-seats-ticket-listings">order on OpenData Shop</a></li>
 </ul>
 <h3><a href="/datasets/apps-developers/">Apps &amp; developers</a> (8)</h3><ul class="home-plist">
@@ -200,20 +216,33 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/sec-edgar/">SEC EDGAR Data | Filings, Financials &amp; Full-Text Search</a> · <a href="https://shop.opendata.best/products/sec-edgar-data">order on OpenData Shop</a></li>
 <li><a href="/datasets/finance-yahoo-com/">Stock Quotes &amp; Price History | Yahoo Finance by Ticker Symbol</a> · <a href="https://shop.opendata.best/products/yahoo-finance-stock-data">order on OpenData Shop</a></li>
 </ul>
-<h3><a href="/datasets/automotive/">Cars &amp; vehicles</a> (7)</h3><ul class="home-plist">
+<h3><a href="/datasets/automotive/">Cars &amp; vehicles</a> (17)</h3><ul class="home-plist">
 <li><a href="/datasets/autoscout24-com/">AutoScout24 Car Listings | Prices, Mileage and Sellers</a> · <a href="https://shop.opendata.best/products/autoscout24-car-listings">order on OpenData Shop</a></li>
+<li><a href="/datasets/autotrader-com/">Autotrader Car Listings | US Dealer Cars for Sale</a> · <a href="https://shop.opendata.best/products/autotrader-car-listings">order on OpenData Shop</a></li>
+<li><a href="/datasets/bringatrailer-com/">Bring a Trailer Auction Results | Sold Prices by Search</a> · <a href="https://shop.opendata.best/products/bringatrailer-auction-results">order on OpenData Shop</a></li>
 <li><a href="/datasets/carfax-com/">CARFAX Used Car Listings | US Cars for Sale</a> · <a href="https://shop.opendata.best/products/carfax-used-car-listings">order on OpenData Shop</a></li>
 <li><a href="/datasets/cargurus-com/">CarGurus Car Listings | Used and New Cars with Deal Ratings</a> · <a href="https://shop.opendata.best/products/cargurus-car-listings">order on OpenData Shop</a></li>
+<li><a href="/datasets/carsandbids-com/">Cars &amp; Bids Auction Results | Sold Prices by Make &amp; Model</a> · <a href="https://shop.opendata.best/products/carsandbids-auction-results">order on OpenData Shop</a></li>
+<li><a href="/datasets/cars-com/">Cars.com Car Listings | New and Used Cars for Sale</a> · <a href="https://shop.opendata.best/products/cars-com-listings">order on OpenData Shop</a></li>
+<li><a href="/datasets/carsales-com-au/">Carsales Car Listings | Prices, Kilometres and Sellers</a> · <a href="https://shop.opendata.best/products/carsales-car-listings">order on OpenData Shop</a></li>
 <li><a href="/datasets/che168-com/">che168 Used Car Listings | Prices, Mileage, Cities</a> · <a href="https://shop.opendata.best/products/che168-used-car-listings">order on OpenData Shop</a></li>
+<li><a href="/datasets/clutch-ca/">Clutch.ca Used Cars | Canadian Online Used Car Inventory</a> · <a href="https://shop.opendata.best/products/clutch-ca-used-cars">order on OpenData Shop</a></li>
 <li><a href="/datasets/coches-net/">coches.net Car Listings | Prices, Mileage and Sellers</a> · <a href="https://shop.opendata.best/products/coches-net-car-listings">order on OpenData Shop</a></li>
+<li><a href="/datasets/copart-com/">Copart Auction Lots | Salvage &amp; Used Cars by Search</a> · <a href="https://shop.opendata.best/products/copart-auction-lots">order on OpenData Shop</a></li>
+<li><a href="/datasets/iaai-com/">IAA Auction Vehicles | Salvage Cars by Category &amp; Make</a> · <a href="https://shop.opendata.best/products/iaai-auction-vehicles">order on OpenData Shop</a></li>
+<li><a href="/datasets/kbb-com/">Kelley Blue Book Cars for Sale | US Dealer Listings</a> · <a href="https://shop.opendata.best/products/kbb-cars-for-sale">order on OpenData Shop</a></li>
 <li><a href="/datasets/mobile-de/">mobile.de Car Listings | Prices, Mileage and Sellers</a> · <a href="https://shop.opendata.best/products/mobile-de-car-listings">order on OpenData Shop</a></li>
+<li><a href="/datasets/finder-porsche-com/">Porsche Finder Listings | VIN, Price, Porsche Centre</a> · <a href="https://shop.opendata.best/products/porsche-finder-listings">order on OpenData Shop</a></li>
 <li><a href="/datasets/tesla-com-inventory/">Tesla China Inventory | New &amp; Used Teslas on tesla.cn</a> · <a href="https://shop.opendata.best/products/tesla-china-inventory">order on OpenData Shop</a></li>
 </ul>
-<h3><a href="/datasets/auctions/">Auctions</a> (6)</h3><ul class="home-plist">
+<h3><a href="/datasets/auctions/">Auctions</a> (9)</h3><ul class="home-plist">
+<li><a href="/datasets/auction-com/">Auction.com Property Auctions | Foreclosures &amp; REO</a> · <a href="https://shop.opendata.best/products/auction-com-property-auctions">order on OpenData Shop</a></li>
+<li><a href="/datasets/auctiontime-com/">AuctionTime Equipment Auctions | Farm &amp; Construction Lots</a> · <a href="https://shop.opendata.best/products/auctiontime-equipment-auctions">order on OpenData Shop</a></li>
 <li><a href="/datasets/christies-com/">Christie&#x27;s Auction Lots | Estimates &amp; Prices Realised</a> · <a href="https://shop.opendata.best/products/christies-auction-lots">order on OpenData Shop</a></li>
 <li><a href="/datasets/govdeals-com/">GovDeals Lot Search | Bids, Sellers &amp; Locations</a> · <a href="https://shop.opendata.best/products/govdeals-auction-lots">order on OpenData Shop</a></li>
 <li><a href="/datasets/hibid-com/">HiBid Lot Search | Bids, Auctions &amp; Locations</a> · <a href="https://shop.opendata.best/products/hibid-auction-lots">order on OpenData Shop</a></li>
 <li><a href="/datasets/ironplanet-com/">IronPlanet Equipment Listings | Heavy Equipment by Keyword</a> · <a href="https://shop.opendata.best/products/ironplanet-equipment-listings">order on OpenData Shop</a></li>
+<li><a href="/datasets/psauction-com/">PS Auction Lot Search | Bids, Fees &amp; Auctions</a> · <a href="https://shop.opendata.best/products/ps-auction-lots">order on OpenData Shop</a></li>
 <li><a href="/datasets/sothebys-com/">Sotheby&#x27;s Auction Lots | Estimates &amp; Sale Details</a> · <a href="https://shop.opendata.best/products/sothebys-auction-lots">order on OpenData Shop</a></li>
 <li><a href="/datasets/auctions-yahoo-co-jp/">Yahoo! Auctions Japan Search | Prices &amp; Bids</a> · <a href="https://shop.opendata.best/products/yahoo-auctions-listings">order on OpenData Shop</a></li>
 </ul>

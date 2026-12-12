@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Auctions datasets and APIs (6 sources) · Kane Liu</title>
-<meta name="description" content="6 auctions data sources: what one row contains, sample fields, inputs, and links to CSV orders, free samples, Apify Actors, MCP and x402 APIs.">
+<title>Auctions datasets and APIs (9 sources) · Kane Liu</title>
+<meta name="description" content="9 auctions data sources: what one row contains, sample fields, inputs, and links to CSV orders, free samples, Apify Actors, MCP and x402 APIs.">
 <link rel="canonical" href="https://kaneliu120.github.io/datasets/auctions/">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/datasets.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://kaneliu120.github.io/datasets/auctions/","url":"https://kaneliu120.github.io/datasets/auctions/","name":"Auctions datasets and APIs","description":"6 auctions data sources: what one row contains, sample fields, inputs, and links to CSV orders, free samples, Apify Actors, MCP and x402 APIs.","dateModified":"2026-12-12","isPartOf":{"@id":"https://kaneliu120.github.io/datasets/"},"mainEntity":{"@type":"ItemList","numberOfItems":6,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://kaneliu120.github.io/datasets/christies-com/","name":"Christie's Auction Lots | Estimates & Prices Realised"},{"@type":"ListItem","position":2,"url":"https://kaneliu120.github.io/datasets/govdeals-com/","name":"GovDeals Lot Search | Bids, Sellers & Locations"},{"@type":"ListItem","position":3,"url":"https://kaneliu120.github.io/datasets/hibid-com/","name":"HiBid Lot Search | Bids, Auctions & Locations"},{"@type":"ListItem","position":4,"url":"https://kaneliu120.github.io/datasets/ironplanet-com/","name":"IronPlanet Equipment Listings | Heavy Equipment by Keyword"},{"@type":"ListItem","position":5,"url":"https://kaneliu120.github.io/datasets/sothebys-com/","name":"Sotheby's Auction Lots | Estimates & Sale Details"},{"@type":"ListItem","position":6,"url":"https://kaneliu120.github.io/datasets/auctions-yahoo-co-jp/","name":"Yahoo! Auctions Japan Search | Prices & Bids"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Data catalog","item":"https://kaneliu120.github.io/datasets/"},{"@type":"ListItem","position":2,"name":"Auctions","item":"https://kaneliu120.github.io/datasets/auctions/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://kaneliu120.github.io/datasets/auctions/","url":"https://kaneliu120.github.io/datasets/auctions/","name":"Auctions datasets and APIs","description":"9 auctions data sources: what one row contains, sample fields, inputs, and links to CSV orders, free samples, Apify Actors, MCP and x402 APIs.","dateModified":"2026-12-12","isPartOf":{"@id":"https://kaneliu120.github.io/datasets/"},"mainEntity":{"@type":"ItemList","numberOfItems":9,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://kaneliu120.github.io/datasets/auction-com/","name":"Auction.com Property Auctions | Foreclosures & REO"},{"@type":"ListItem","position":2,"url":"https://kaneliu120.github.io/datasets/auctiontime-com/","name":"AuctionTime Equipment Auctions | Farm & Construction Lots"},{"@type":"ListItem","position":3,"url":"https://kaneliu120.github.io/datasets/christies-com/","name":"Christie's Auction Lots | Estimates & Prices Realised"},{"@type":"ListItem","position":4,"url":"https://kaneliu120.github.io/datasets/govdeals-com/","name":"GovDeals Lot Search | Bids, Sellers & Locations"},{"@type":"ListItem","position":5,"url":"https://kaneliu120.github.io/datasets/hibid-com/","name":"HiBid Lot Search | Bids, Auctions & Locations"},{"@type":"ListItem","position":6,"url":"https://kaneliu120.github.io/datasets/ironplanet-com/","name":"IronPlanet Equipment Listings | Heavy Equipment by Keyword"},{"@type":"ListItem","position":7,"url":"https://kaneliu120.github.io/datasets/psauction-com/","name":"PS Auction Lot Search | Bids, Fees & Auctions"},{"@type":"ListItem","position":8,"url":"https://kaneliu120.github.io/datasets/sothebys-com/","name":"Sotheby's Auction Lots | Estimates & Sale Details"},{"@type":"ListItem","position":9,"url":"https://kaneliu120.github.io/datasets/auctions-yahoo-co-jp/","name":"Yahoo! Auctions Japan Search | Prices & Bids"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Data catalog","item":"https://kaneliu120.github.io/datasets/"},{"@type":"ListItem","position":2,"name":"Auctions","item":"https://kaneliu120.github.io/datasets/auctions/"}]}]}</script>
 </head>
 <body>
 <div class="page-shell">
@@ -19,19 +19,45 @@
 <main>
 
 <p class="ds-crumb"><a href="/datasets/">Data catalog</a> › Auctions</p>
-<section class="hero"><p class="eyebrow">6 sources</p><h1>Auctions data</h1><p class="lede">Auction lots, bids, results and sale calendars.</p>
-<p class="lede small">Sources on this page: auctions.yahoo.co.jp, christies.com, govdeals.com, hibid.com, ironplanet.com, sothebys.com.</p>
+<section class="hero"><p class="eyebrow">9 sources</p><h1>Auctions data</h1><p class="lede">Auction lots, bids, results and sale calendars.</p>
+<p class="lede small">Sources on this page: auction.com, auctions.yahoo.co.jp, auctiontime.com, christies.com, govdeals.com, hibid.com, ironplanet.com, psauction.com, sothebys.com.</p>
 </section>
-<nav class="ds-toc" aria-label="Sources on this page"><ul><li><a href="#christies-auction-lots">Christie&#x27;s Auction Lots | Estimates &amp; Prices Realised</a></li><li><a href="#govdeals-auction-lots">GovDeals Lot Search | Bids, Sellers &amp; Locations</a></li><li><a href="#hibid-auction-lots">HiBid Lot Search | Bids, Auctions &amp; Locations</a></li><li><a href="#ironplanet-equipment-listings">IronPlanet Equipment Listings | Heavy Equipment by Keyword</a></li><li><a href="#sothebys-auction-lots">Sotheby&#x27;s Auction Lots | Estimates &amp; Sale Details</a></li><li><a href="#yahoo-auctions-listings">Yahoo! Auctions Japan Search | Prices &amp; Bids</a></li></ul></nav>
+<nav class="ds-toc" aria-label="Sources on this page"><ul><li><a href="#auction-com-property-auctions">Auction.com Property Auctions | Foreclosures &amp; REO</a></li><li><a href="#auctiontime-equipment-auctions">AuctionTime Equipment Auctions | Farm &amp; Construction Lots</a></li><li><a href="#christies-auction-lots">Christie&#x27;s Auction Lots | Estimates &amp; Prices Realised</a></li><li><a href="#govdeals-auction-lots">GovDeals Lot Search | Bids, Sellers &amp; Locations</a></li><li><a href="#hibid-auction-lots">HiBid Lot Search | Bids, Auctions &amp; Locations</a></li><li><a href="#ironplanet-equipment-listings">IronPlanet Equipment Listings | Heavy Equipment by Keyword</a></li><li><a href="#ps-auction-lots">PS Auction Lot Search | Bids, Fees &amp; Auctions</a></li><li><a href="#sothebys-auction-lots">Sotheby&#x27;s Auction Lots | Estimates &amp; Sale Details</a></li><li><a href="#yahoo-auctions-listings">Yahoo! Auctions Japan Search | Prices &amp; Bids</a></li></ul></nav>
 <section class="ds-rules"><p>Every source below is collected from publicly visible pages. One row is one entity (a listing, product, company, job or event). Billing on every channel counts delivered rows; a confirmed empty result, an input error, a source failure or a timeout creates no billable rows. Apify runs can also carry a small start fee, shown on each Actor page.</p></section>
-<section class="ds-grid"><article class="ds-card" id="christies-auction-lots">
+<section class="ds-grid"><article class="ds-card" id="auction-com-property-auctions">
+<h3><a href="/datasets/auction-com/">Auction.com Property Auctions | Foreclosures &amp; REO</a></h3>
+<p class="ds-meta">Source: auction.com</p>
+<dl>
+<dt>Coverage</dt><dd>Auction.com foreclosure, bank-owned and short-sale property auctions by US city, county or ZIP: address, starting bid, auction date, sale type, occupancy and property facts.</dd>
+<dt>One row</dt><dd>Enter a US city, county, state or ZIP code to get each upcoming Auction.com listing there: address, property facts, sale type, occupancy, auction date and format, venue, value estimates and the role of each party on the listing, with organization names.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>url</code>, <code>listingStatusLabel</code>, <code>saleType</code>, <code>street</code>, <code>city</code>, <code>county</code>, <code>state</code>, <code>zip</code>, <code>propertyType</code>, <code>bedrooms</code>, <code>bathrooms</code> (168 fields in total).</dd>
+<dt>Inputs</dt><dd>Places, Listing links or IDs, Listing sitemaps, Auction events, Property IDs, Mode; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-cta"><a href="/datasets/auction-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/auction-com-property-auctions">Order dataset CSV on OpenData Shop →</a></p>
+<p class="ds-links"><a href="https://shop.opendata.best/products/auction-com-property-auctions">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/auction-com-property-auctions.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/auction-com-scraper">Apify Actor <code>auction-com-scraper</code></a> · <a href="https://ai.opendata.best/s/auction-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/auction-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/auction-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/auction-com/">Wiki article</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/auction-com/mcp</code></p>
+</article>
+<article class="ds-card" id="auctiontime-equipment-auctions">
+<h3><a href="/datasets/auctiontime-com/">AuctionTime Equipment Auctions | Farm &amp; Construction Lots</a></h3>
+<p class="ds-meta">Source: auctiontime.com</p>
+<dl>
+<dt>Coverage</dt><dd>AuctionTime farm, construction and truck auction listings by keyword or id: current bid, end time, make, model, year, hours and location, plus ended results.</dd>
+<dt>One row</dt><dd>Each row is one AuctionTime listing: title, year, make, model, serial and lot number, hours, category, location, seller and phone, auction end time, current and starting bid, bid count, buyer&#x27;s premium flag and, for results, the final price.</dd>
+<dt>Fields</dt><dd><code>rowType</code>, <code>id</code>, <code>url</code>, <code>listingType</code>, <code>title</code>, <code>year</code>, <code>manufacturer</code>, <code>model</code>, <code>serialNumber</code>, <code>lotNumber</code>, <code>condition</code>, <code>hours</code> (112 fields in total).</dd>
+<dt>Inputs</dt><dd>Search terms, Category ids, Seller ids, List page links, Listing ids, Listing links; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-cta"><a href="/datasets/auctiontime-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/auctiontime-equipment-auctions">Order dataset CSV on OpenData Shop →</a></p>
+<p class="ds-links"><a href="https://shop.opendata.best/products/auctiontime-equipment-auctions">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/auctiontime-equipment-auctions.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/auctiontime-com-scraper">Apify Actor <code>auctiontime-com-scraper</code></a> · <a href="https://ai.opendata.best/s/auctiontime-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/auctiontime-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/auctiontime-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/auctiontime-com/">Wiki article</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/auctiontime-com/mcp</code></p>
+</article>
+<article class="ds-card" id="christies-auction-lots">
 <h3><a href="/datasets/christies-com/">Christie&#x27;s Auction Lots | Estimates &amp; Prices Realised</a></h3>
 <p class="ds-meta">Source: christies.com</p>
 <dl>
 <dt>Coverage</dt><dd>Christie&#x27;s sales and lots by link or id: estimates, prices realised, current bids, lot details and provenance, plus the upcoming auction calendar by month.</dd>
 <dt>One row</dt><dd>Each Christie&#x27;s sale you enter comes back as one sale row and one row per lot: lot number, title, estimate range, price realised or current bid, sale, saleroom and dates, with the lot image link.</dd>
-<dt>Fields</dt><dd><code>rowType</code>, <code>id</code>, <code>lotNumber</code>, <code>url</code>, <code>title</code>, <code>subtitle</code>, <code>estimateLow</code>, <code>estimateHigh</code>, <code>estimateText</code>, <code>currency</code>, <code>priceRealised</code>, <code>currentBid</code> (168 fields in total).</dd>
-<dt>Inputs</dt><dd>Sale links or sale IDs, Lot links or object IDs, Calendar or results months, Department links or slugs, Private sale item links or IDs, Mode; row limit per input via <code>maxResults</code>.</dd>
+<dt>Fields</dt><dd><code>rowType</code>, <code>id</code>, <code>lotNumber</code>, <code>url</code>, <code>title</code>, <code>subtitle</code>, <code>estimateLow</code>, <code>estimateHigh</code>, <code>estimateText</code>, <code>currency</code>, <code>priceRealised</code>, <code>currentBid</code> (169 fields in total).</dd>
+<dt>Inputs</dt><dd>Sale links or sale IDs, Lot links or object IDs, Calendar or results months, Department links or slugs, Private sale item links or IDs, Search phrases (lot search); row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/christies-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/christies-auction-lots">Order dataset CSV on OpenData Shop →</a></p>
 <p class="ds-links"><a href="https://shop.opendata.best/products/christies-auction-lots">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/christies-auction-lots.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/christies-com-scraper">Apify Actor <code>christies-com-scraper</code></a> · <a href="https://ai.opendata.best/s/christies-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/christies-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/christies-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/christies-com/">Wiki article</a></p>
@@ -56,7 +82,7 @@
 <dl>
 <dt>Coverage</dt><dd>HiBid online auction lots and auctions by keyword or lot link: current bid, bid count, end time, auctioneer and location, with ZIP radius filters.</dd>
 <dt>One row</dt><dd>Each row is one lot from a public HiBid lot search across many online auctions, read live when you order.</dd>
-<dt>Fields</dt><dd><code>lotId</code>, <code>lotNumber</code>, <code>title</code>, <code>auctionName</code>, <code>auctioneerName</code>, <code>lotStatus</code>, <code>highBid</code>, <code>minBid</code>, <code>bidCount</code>, <code>currency</code>, <code>auctionEndsAt</code>, <code>city</code> (111 fields in total).</dd>
+<dt>Fields</dt><dd><code>lotId</code>, <code>lotNumber</code>, <code>title</code>, <code>auctionName</code>, <code>auctioneerName</code>, <code>lotStatus</code>, <code>highBid</code>, <code>minBid</code>, <code>bidCount</code>, <code>currency</code>, <code>auctionEndsAt</code>, <code>city</code> (124 fields in total).</dd>
 <dt>Inputs</dt><dd>Search terms, Lot links or IDs, Auction links or IDs, Auctioneer links or IDs, Auctioneer names, Past auction days; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/hibid-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/hibid-auction-lots">Order dataset CSV on OpenData Shop →</a></p>
@@ -75,6 +101,19 @@
 <p class="ds-cta"><a href="/datasets/ironplanet-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/ironplanet-equipment-listings">Order dataset CSV on OpenData Shop →</a></p>
 <p class="ds-links"><a href="https://shop.opendata.best/products/ironplanet-equipment-listings">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/ironplanet-equipment-listings.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/ironplanet-com-scraper">Apify Actor <code>ironplanet-com-scraper</code></a> · <a href="https://ai.opendata.best/s/ironplanet-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/ironplanet-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/ironplanet-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/ironplanet-com/">Wiki article</a></p>
 <p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/ironplanet-com/mcp</code></p>
+</article>
+<article class="ds-card" id="ps-auction-lots">
+<h3><a href="/datasets/psauction-com/">PS Auction Lot Search | Bids, Fees &amp; Auctions</a></h3>
+<p class="ds-meta">Source: psauction.com</p>
+<dl>
+<dt>Coverage</dt><dd>PS Auction (Sweden) online auction items by search or link: current bid, bids, end time, location, seller and terms, plus the auctions open now.</dd>
+<dt>One row</dt><dd>Each row is one lot from a public PS Auction search in Sweden, read live when you order.</dd>
+<dt>Fields</dt><dd><code>itemNumber</code>, <code>name</code>, <code>auctionTitle</code>, <code>category</code>, <code>location</code>, <code>endTime</code>, <code>currency</code>, <code>highestBid</code>, <code>nextBid</code>, <code>serviceFee</code>, <code>reservation</code>, <code>auctionType</code> (173 fields in total).</dd>
+<dt>Inputs</dt><dd>Search terms, Item links or numbers, Auction links or numbers, Mode, Site, Category; row limit per input via <code>maxResults</code>.</dd>
+</dl>
+<p class="ds-cta"><a href="/datasets/psauction-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/ps-auction-lots">Order dataset CSV on OpenData Shop →</a></p>
+<p class="ds-links"><a href="https://shop.opendata.best/products/ps-auction-lots">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/ps-auction-lots.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/psauction-com-scraper">Apify Actor <code>psauction-com-scraper</code></a> · <a href="https://ai.opendata.best/s/psauction-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/psauction-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/psauction-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/psauction-com/">Wiki article</a></p>
+<p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/psauction-com/mcp</code></p>
 </article>
 <article class="ds-card" id="sothebys-auction-lots">
 <h3><a href="/datasets/sothebys-com/">Sotheby&#x27;s Auction Lots | Estimates &amp; Sale Details</a></h3>

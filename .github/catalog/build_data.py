@@ -13,17 +13,26 @@ EXCLUDE = {"onlyfans-com"}
 cfg = {k: json.load(open(f"{CE}/{k}.json"))["sites"] for k in ("sites", "x402", "ai", "agensi", "apimarket", "apihub")}
 old_pack = {r["slug"]: r for r in json.load(open(f"{D}/old-pack.json"))}
 old_man = {s["slug"]: s for s in json.load(open(f"{D}/old-manifest.json"))["sites"]}
+prev_pack = {r["slug"]: r for r in json.load(open(f"{D}/pack-prev.json"))} if os.path.exists(f"{D}/pack-prev.json") else {}
 pages_now = set(json.load(open(f"{D}/pages-now.json")))
 
 def http(url, n=400000, tries=3, accept="text/html,application/json;q=0.9,*/*;q=0.8"):
     last = (None, b"")
-    for i in range(tries):
+    i = -1
+    while i + 1 < tries:
+        i += 1
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept}), timeout=30) as r:
                 return r.status, r.read(n)
         except urllib.error.HTTPError as e:
             last = (e.code, b"")
             if e.code in (401, 402, 403, 404, 410): return last
+            # the x402 gateway rate-limits bursts of free preview calls; wait it out instead of losing the sample
+            if e.code == 429 and tries < 6: tries = 6
+            if e.code == 429:
+                ra = e.headers.get("Retry-After") or ""
+                time.sleep(max(int(ra) if ra.isdigit() else 0, 5 * (i + 1)))
+                continue
         except Exception as e:
             last = (None, str(e)[:80].encode())
         time.sleep(1.5 * (i + 1))
@@ -40,7 +49,18 @@ def pub(ch, v):
     if ch == "sites": return v.get("status", "published") != "private" and bool(v.get("hubUrl"))
     return v.get("status") == "published"
 
-published = {sl for k, c in cfg.items() for sl, v in c.items() if pub(k, v)}
+# control-plane allowedSites (null = every site) and sites held back on purpose: a gateway listing is only linked when the control plane lets the site through
+CHID = {"sites": "rapidapi", "x402": "x402", "ai": "ai", "agensi": "agensi", "apimarket": "apimarket", "apihub": "apihub"}
+allowed = {c["channel_id"]: (None if c["allowed_sites"] is None else set(c["allowed_sites"])) for c in json.load(open(f"{D}/cp-channels.json"))}
+hold = json.load(open(f"{D}/hold.json")) if os.path.exists(f"{D}/hold.json") else {}
+# aggregate products (horse-racing, sports-odds, ...) fan out to member sites and are not listed in allowedSites themselves
+aggregates = set((json.load(open(f"{CE}/aggregates.json")).get("products") or {}))
+def live(ch, slug):
+    cid = CHID.get(ch, ch)
+    if cid in (hold.get(slug) or {}).get("channels", []): return False
+    al = allowed.get(cid)
+    return al is None or slug in al or slug in aggregates
+published = {sl for k, c in cfg.items() for sl, v in c.items() if pub(k, v) and live(k, sl)}
 targets = sorted((published | pages_now) - EXCLUDE - {"apps-developers", "b2b", "data-tools", "ecommerce", "events", "food-delivery", "jobs", "local-business", "real-estate", "social-ads", "travel"})
 print("targets", len(targets), "published", len(published))
 
@@ -149,6 +169,9 @@ def collect(slug):
             if j and j.get("rows"):
                 rec["preview"] = {"endpoint": ep, "url": f"https://x402.opendata.best/s/{slug}/v1/{ep}/preview", "rows": j["rows"][:5], "capturedAt": j.get("capturedAt"), "sampleKind": j.get("sampleKind")}
                 break
+        # a preview that is briefly empty or rate-limited keeps the rows captured on the previous run
+        if not rec["preview"] and (prev_pack.get(slug) or {}).get("preview"):
+            rec["preview"] = prev_pack[slug]["preview"]
     return rec
 
 with ThreadPoolExecutor(8) as ex: recs = list(ex.map(collect, targets))
@@ -181,20 +204,20 @@ for slug in targets:
     if a and r["inPublicStore"]:
         ch["apify"] = {"url": f"https://apify.com/lentic_clockss/{a['name']}", "actorName": a["name"], "storeTitle": a.get("title"), "inPublicStore": True}
         checks.append((slug, "apify", ch["apify"]["url"], False))
-    if slug in cfg["sites"] and pub("sites", sj):
+    if slug in cfg["sites"] and pub("sites", sj) and live("sites", slug):
         u = sj["hubUrl"]; ch["rapidapi"] = {"url": u, "team": sj.get("ownerTeam"), "title": sj.get("title")}; checks.append((slug, "rapidapi", u, True))
     am = cfg["apimarket"].get(slug)
-    if am and pub("apimarket", am):
+    if am and pub("apimarket", am) and live("apimarket", slug):
         ps = am["productSlug"]; ch["apimarket"] = {"url": am["hubUrl"], "productSlug": ps, "mcpUrl": f"https://api.market/api/mcp/opendata-best/{ps}"}; checks.append((slug, "apimarket", am["hubUrl"], False))
     ai = cfg["ai"].get(slug)
-    if ai and pub("ai", ai):
+    if ai and pub("ai", ai) and live("ai", slug):
         eps = (r["openapi"].get("ai") or {}).get("endpoints") or []
         up = next((e["unitPrice"].get("unitPriceMicrousd") for e in eps if e["unitPrice"]), None) or (ai.get("ai") or {}).get("unitPriceMicrousd")
         ch["mcp"] = {"openapiUrl": f"https://ai.opendata.best/s/{slug}/openapi.json", "mcpEndpoint": f"https://ai.opendata.best/s/{slug}/mcp", "fleetMcpEndpoint": "https://ai.opendata.best/mcp",
                      "unitPriceMicrousd": up, "primaryEndpoint": ai.get("primaryEndpoint"), "endpoints": [e["name"] for e in eps]}
         checks.append((slug, "mcp", ch["mcp"]["openapiUrl"], False))
     xc = cfg["x402"].get(slug)
-    if xc and pub("x402", xc):
+    if xc and pub("x402", xc) and live("x402", slug):
         eps = (r["openapi"].get("x402") or {}).get("endpoints") or []
         pe = next((e for e in eps if e["name"] == xc.get("primaryEndpoint")), eps[0] if eps else None)
         pr = (pe or {}).get("pricing") or {}
@@ -205,14 +228,14 @@ for slug in targets:
                       "network": "USDC on Base, Polygon, Arbitrum, Monad, World Chain or Solana"}
         checks.append((slug, "x402", ch["x402"]["openapiUrl"], False))
     ag = cfg["agensi"].get(slug)
-    if ag and pub("agensi", ag):
+    if ag and pub("agensi", ag) and live("agensi", slug):
         eps = (r["openapi"].get("agensi") or {}).get("endpoints") or []
         pe = next((e for e in eps if e["name"] == ag.get("primaryEndpoint")), eps[0] if eps else None); pr = (pe or {}).get("pricing") or {}
         ch["agensi"] = {"openapiUrl": f"https://agensi.opendata.best/s/{slug}/openapi.json", "unitPriceMicrousd": pr.get("unitPriceMicrousd") or (ag.get("x402") or {}).get("unitPriceMicrousd"),
                         "fullPriceRows": pr.get("fullPriceRows"), "tailUnitPriceMicrousd": pr.get("tailUnitPriceMicrousd")}
         checks.append((slug, "agensi", ch["agensi"]["openapiUrl"], False))
     ah = cfg["apihub"].get(slug)
-    if ah and pub("apihub", ah):
+    if ah and pub("apihub", ah) and live("apihub", slug):
         hu = ah["hubUrl"].rstrip("/"); ch["apihub"] = {"openapiUrl": hu + "/openapi.json", "hubUrl": hu, "primaryEndpoint": ah.get("primaryEndpoint")}; checks.append((slug, "apihub", hu + "/openapi.json", False))
     # products: the 11-29 copy for older sources while its handle is still live, else the shop's fleet product
     prods = []; packprods = []

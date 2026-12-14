@@ -29,5 +29,13 @@ defaults:
       type: "zh_docs"
     values:
       layout: zh_doc
+  - scope:
+      path: "googlebf403d971203f70d.html"
+    values:
+      sitemap: false
+  - scope:
+      path: "opendata-best-docs"
+    values:
+      sitemap: false
 plugins:
   - jekyll-sitemap

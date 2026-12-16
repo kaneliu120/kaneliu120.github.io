@@ -303,4 +303,5 @@
 
 ## x402 weekly
 
+* [New this week: the Python crawler repos GitHub starred most](x402-weekly/2026-w51-github-crawlers.md)
 * [One Paris weekend, 12 days apart: hotel prices from a pay-per-row API](x402-weekly/2026-w50-paris-hotels.md)

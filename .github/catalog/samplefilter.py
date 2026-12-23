@@ -15,6 +15,8 @@ EMAIL = re.compile(r"[A-Za-z0-9._%+-]+\s?(?:@|\[at\]|\(at\))\s?[A-Za-z0-9-]+(?:\
 PHONE = re.compile(r"(?<![\w/.,:=&?%-])(?:\+|00)?\(?\d{1,4}\)?(?:[\s.-]\(?\d{2,5}\)?){2,5}(?![\w/.-]*\w)|(?<![\w/.,:=&?%-])\+\d{9,14}(?!\w)")
 NOT_EMAIL = re.compile(r"^git@|@\d+x\.|\.(png|jpe?g|webp|gif|svg)$", re.I)
 HIDDEN = {"(hidden in sample)", "[hidden in preview]", "[REDACTED]"}  # what the shop and the gateways write in place of a value
+# "contact Jane Doe @ 9123 4567": the name goes with the number
+CONTACT = re.compile(r"(?:\b(?:contact|call|text|sms|whats\s?app|pls|please)\b[ :]*)*(?:[A-Z][\w'\u2019.-]*\s+){1,5}(?:@|at|on|:|-)?\s*(?=(?:\+|00)?\(?\d)((?:\+|00)?\(?\d{1,4}\)?(?:[\s.-]?\d{2,5}){1,4})(?!\w)")
 DATEISH = re.compile(r"^\d{4}[-./ ]\d{1,2}[-./ ]\d{1,2}|^\d{1,2}[-./ ]\d{1,2}[-./ ]\d{4}")
 
 # products whose rows describe individual people: the page links to the shop file and copies no rows
@@ -37,14 +39,20 @@ def _phone(m):
     v, digits = m.group(0), re.sub(r"\D", "", m.group(0))
     before = m.string[max(0, m.start() - 18):m.start()]
     if len(digits) < 8 or DATEISH.match(v): return v
-    likely = v[0] in "+0(" or re.fullmatch(r"\d{3}[-. ]\d{3}[-. ]\d{4}", v) or re.search(r"\btel|(?<!i)phone|call|whats|mobile|fax|contact", before, re.I)
+    likely = v[0] in "+0(" or before.rstrip().endswith("@") or re.fullmatch(r"\d{3}[-. ]\d{3}[-. ]\d{4}", v) or re.search(r"\btel|(?<!i)phone|call|whats|mobile|fax|contact", before, re.I)
     return "[number removed]" if likely else v
+
+
+def _contact(m):
+    v, digits = m.group(1), re.sub(r"\D", "", m.group(1))
+    near = re.match(r"(?i)contact|call|text|sms|whats|pls|please", m.group(0)) or re.search(r"@\s*(?:\+|00)?\(?\d", m.group(0))
+    return "[contact removed]" if near and 8 <= len(digits) <= 14 and not DATEISH.match(v) else m.group(0)
 
 
 def mask(text):
     t = EMAIL.sub(lambda m: m.group(0) if NOT_EMAIL.search(m.group(0)) else "[email removed]", text)
     if re.search(r"[^\W\d_]", t) and not t.startswith(("http://", "https://")):
-        t = PHONE.sub(_phone, t)
+        t = PHONE.sub(_phone, CONTACT.sub(_contact, t))
     return t
 
 

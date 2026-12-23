@@ -30,7 +30,7 @@
 <dl>
 <dt>Coverage</dt><dd>99.co property listings in Singapore and Indonesia including condos, HDB, landed homes and floor area metrics, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public 99.co Singapore property listing, with prices and details to compare.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>url</code>, <code>source</code>, <code>market</code>, <code>sourceCountry</code>, <code>sourceLayer</code>, <code>pageType</code>, <code>channel</code>, <code>operationType</code>, <code>propertyType</code>, <code>propertySubType</code>, <code>propertySegment</code>, <code>title</code>, <code>datePosted</code> (50 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>url</code>, <code>market</code>, <code>sourceCountry</code>, <code>pageType</code>, <code>channel</code>, <code>operationType</code>, <code>propertyType</code>, <code>propertySubType</code>, <code>propertySegment</code>, <code>title</code>, <code>datePosted</code>, <code>postedAt</code>, <code>price</code> (50 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Start URLs, Search query (Singapore), Location (Singapore), Locations (Singapore, multiple), Market, Markets (multiple); row limit per input via <code>maxItems</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/ninetynine-co-sg/">View full product specification →</a> · <a href="https://shop.opendata.best/products/ninetynine-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -43,7 +43,7 @@
 <dl>
 <dt>Coverage</dt><dd>US Apartments.com rental listings, floorplans, available units, fee schedules, amenities and reviews, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Apartments.com rental property, with rent ranges and details to compare homes.</dd>
-<dt>Fields</dt><dd><code>propertyName</code>, <code>city</code>, <code>state</code>, <code>price</code>, <code>lowPrice</code>, <code>highPrice</code>, <code>telephone</code>, <code>floorplanCount</code>, <code>unitCount</code>, <code>listingUrl</code> (206 fields in total).</dd>
+<dt>Fields</dt><dd><code>propertyName</code>, <code>city</code>, <code>state</code>, <code>price</code>, <code>unitCount</code>, <code>listingUrl</code>, <code>listingId</code>, <code>listingKey</code>, <code>latitude</code>, <code>longitude</code> (206 fields in total); sample collected 2026-12-15.</dd>
 <dt>Inputs</dt><dd>Location, Locations (batch), Country market, Listing language, Start URLs, Property type; row limit per input via <code>maxItems</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/apartments-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/apartments-rentals">Order dataset CSV on OpenData Shop →</a></p>
@@ -56,7 +56,7 @@
 <dl>
 <dt>Coverage</dt><dd>Bayut property listings across UAE, Saudi Arabia, Egypt, Bahrain and Qatar with prices, coordinates and agency data, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Bayut property listing, with prices and home details to compare.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>listingId</code>, <code>externalId</code>, <code>objectId</code>, <code>referenceNumber</code>, <code>url</code>, <code>source</code>, <code>sourceLayer</code>, <code>market</code>, <code>channel</code>, <code>purpose</code>, <code>title</code>, <code>description</code>, <code>price</code> (79 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>listingId</code>, <code>referenceNumber</code>, <code>url</code>, <code>market</code>, <code>channel</code>, <code>purpose</code>, <code>title</code>, <code>description</code>, <code>price</code>, <code>priceAmount</code>, <code>currency</code> (79 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>Start URLs, Location slug, Market, Markets, Language (locale), Channel; row limit per input via <code>maxItems</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/bayut-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/bayut-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -69,7 +69,7 @@
 <dl>
 <dt>Coverage</dt><dd>Swedish property listings, final sold prices, new construction and broker agencies from Booli.se, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Booli home listing or registered sale in Sweden.</dd>
-<dt>Fields</dt><dd><code>name</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>authority</code>, <code>listingId</code>, <code>booliId</code>, <code>channel</code>, <code>listingType</code>, <code>streetAddress</code>, <code>apartmentNumber</code>, <code>postalCode</code>, <code>locality</code>, <code>region</code> (160 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>name</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>listingId</code>, <code>booliId</code>, <code>channel</code>, <code>listingType</code>, <code>streetAddress</code>, <code>apartmentNumber</code>, <code>locality</code>, <code>region</code>, <code>descriptiveAreaName</code>, <code>objectType</code> (160 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Channel, Area IDs, Location, Area slug, Detail URLs, Caller market; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/booli-se/">View full product specification →</a> · <a href="https://shop.opendata.best/products/booli-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -82,7 +82,7 @@
 <dl>
 <dt>Coverage</dt><dd>Public Craigslist apartments, housing, jobs, cars and for-sale classifieds across US and international areas, with prices, photos and listing details, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Craigslist housing post, with prices and home details to compare.</dd>
-<dt>Fields</dt><dd><code>source</code>, <code>sourceLayer</code>, <code>postingId</code>, <code>title</code>, <code>price</code>, <code>priceCurrency</code>, <code>priceText</code>, <code>category</code>, <code>searchCategory</code>, <code>categorySection</code>, <code>location</code>, <code>country</code>, <code>cc</code>, <code>lang</code> (99 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>postingId</code>, <code>title</code>, <code>price</code>, <code>priceCurrency</code>, <code>priceText</code>, <code>category</code>, <code>searchCategory</code>, <code>categorySection</code>, <code>location</code>, <code>country</code>, <code>cc</code>, <code>lang</code>, <code>region</code>, <code>areaId</code> (99 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>Input mode, Craigslist area slugs, Country code override, Language, Category, Seller type; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/craigslist-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/craigslist-housing">Order dataset CSV on OpenData Shop →</a></p>
@@ -94,7 +94,7 @@
 <dl>
 <dt>Coverage</dt><dd>Irish property listings from Daft.ie for residential sale, rent, sharing, new homes and commercial properties, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Daft.ie residential listing, with prices and home details to compare.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>url</code>, <code>source</code>, <code>sourceLayer</code>, <code>sourceSearchUrl</code>, <code>channel</code>, <code>category</code>, <code>title</code>, <code>seoTitle</code>, <code>displayAddress</code>, <code>sections</code>, <code>sectionsCount</code>, <code>saleType</code>, <code>saleTypeCount</code> (68 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>url</code>, <code>sourceSearchUrl</code>, <code>channel</code>, <code>category</code>, <code>title</code>, <code>seoTitle</code>, <code>displayAddress</code>, <code>sections</code>, <code>sectionsCount</code>, <code>saleType</code>, <code>saleTypeCount</code>, <code>price</code>, <code>abbreviatedPrice</code> (68 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>Start URLs, Location path, Market, Channel, Legacy page limit, Scrape detail pages; row limit per input via <code>maxItems</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/daft-ie/">View full product specification →</a> · <a href="https://shop.opendata.best/products/daft-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -107,7 +107,7 @@
 <dl>
 <dt>Coverage</dt><dd>Southeast Asian condos, houses, villas and land listings across Thailand, Philippines, Malaysia and Vietnam, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Dot Property listing, with prices and home details to compare.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>uuid</code>, <code>url</code>, <code>source</code>, <code>sourceLayer</code>, <code>market</code>, <code>category</code>, <code>channel</code>, <code>title</code>, <code>descriptionTitle</code>, <code>description</code>, <code>price</code>, <code>priceAmount</code>, <code>pricePerSqm</code> (74 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>uuid</code>, <code>url</code>, <code>market</code>, <code>category</code>, <code>channel</code>, <code>title</code>, <code>descriptionTitle</code>, <code>description</code>, <code>price</code>, <code>priceAmount</code>, <code>pricePerSqm</code>, <code>currency</code>, <code>numBedrooms</code> (74 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>Start URLs, Collection mode, Market, Markets, Location slug, Area slugs (TH); row limit per input via <code>maxItems</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/dotproperty-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/dotproperty-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -120,7 +120,7 @@
 <dl>
 <dt>Coverage</dt><dd>Norwegian property listings from FINN.no across homes for sale, rentals, leisure properties and new developments, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public FINN.no home listing in Norway, with prices and details to compare homes.</dd>
-<dt>Fields</dt><dd><code>listingId</code>, <code>finnkode</code>, <code>name</code>, <code>title</code>, <code>type</code>, <code>dataType</code>, <code>status</code>, <code>country</code>, <code>authority</code>, <code>source</code>, <code>brand</code>, <code>channel</code>, <code>listingType</code>, <code>listingUrl</code> (200 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>listingId</code>, <code>finnkode</code>, <code>name</code>, <code>title</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>brand</code>, <code>channel</code>, <code>listingType</code>, <code>listingUrl</code>, <code>url</code>, <code>address</code> (200 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>Location, Channel, Market / Country, Search query, Detail URLs, Office URL; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/finn-no/">View full product specification →</a> · <a href="https://shop.opendata.best/products/finn-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -133,7 +133,7 @@
 <dl>
 <dt>Coverage</dt><dd>Dutch residential and new-build property listings, pricing, energy labels and broker offices from Funda.nl, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Funda.nl home listing, with prices and details to compare homes.</dd>
-<dt>Fields</dt><dd><code>name</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>authority</code>, <code>source</code>, <code>brand</code>, <code>listingId</code>, <code>urlId</code>, <code>internalListingId</code>, <code>globalId</code>, <code>listingType</code>, <code>channel</code>, <code>constructionType</code> (150 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>name</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>brand</code>, <code>listingId</code>, <code>urlId</code>, <code>globalId</code>, <code>listingType</code>, <code>channel</code>, <code>constructionType</code>, <code>listingKind</code>, <code>listingUrl</code> (150 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Selected area, Selected areas (batch), Detail URLs, Makelaar office URL, Makelaar office ID, Makelaar service; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/funda-nl/">View full product specification →</a> · <a href="https://shop.opendata.best/products/funda-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -146,7 +146,7 @@
 <dl>
 <dt>Coverage</dt><dd>Turkish residential, seasonal, office and new-project property listings from Hepsiemlak.com, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Hepsiemlak home listing in Turkey, with prices and details to compare.</dd>
-<dt>Fields</dt><dd><code>listingId</code>, <code>name</code>, <code>title</code>, <code>type</code>, <code>dataType</code>, <code>status</code>, <code>country</code>, <code>authority</code>, <code>source</code>, <code>brand</code>, <code>channel</code>, <code>listingType</code>, <code>intent</code>, <code>locale</code> (17 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>listingId</code>, <code>name</code>, <code>title</code>, <code>type</code>, <code>country</code>, <code>brand</code>, <code>channel</code>, <code>listingType</code>, <code>intent</code>, <code>locale</code>, <code>listingUrl</code>, <code>url</code> (17 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>City / location slug, Detail URLs, Project URLs, Office URL, Office firm ID, District slug; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/hepsiemlak-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/hepsiemlak-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -159,7 +159,7 @@
 <dl>
 <dt>Coverage</dt><dd>Southern European real estate listings from Idealista across Spain, Italy and Portugal for sale and rent, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Idealista property listing, with prices and details to compare places.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>url</code>, <code>source</code>, <code>country</code>, <code>sourceLayer</code>, <code>channel</code>, <code>propertyType</code>, <code>title</code>, <code>address</code>, <code>addressText</code>, <code>priceAmount</code>, <code>priceFormatted</code>, <code>pricePerArea</code>, <code>rooms</code> (46 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>url</code>, <code>country</code>, <code>channel</code>, <code>propertyType</code>, <code>title</code>, <code>address</code>, <code>addressText</code>, <code>priceAmount</code>, <code>priceFormatted</code>, <code>pricePerArea</code>, <code>rooms</code>, <code>livingSpace</code>, <code>floor</code> (46 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>Start URLs, Location path, Country / market, Channel, Property type, Search-page setting; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/idealista-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/idealista-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -172,7 +172,7 @@
 <dl>
 <dt>Coverage</dt><dd>Italian homes, apartments, villas and commercial listings for sale and rent from Immobiliare.it, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Immobiliare.it home listing, with prices and details to compare.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>uuid</code>, <code>url</code>, <code>source</code>, <code>sourceLayer</code>, <code>channel</code>, <code>title</code>, <code>typology</code>, <code>category</code>, <code>categoryGroup</code>, <code>categoryName</code>, <code>priceAmount</code>, <code>priceFormatted</code>, <code>priceOnRequest</code> (123 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>uuid</code>, <code>url</code>, <code>channel</code>, <code>title</code>, <code>typology</code>, <code>category</code>, <code>categoryGroup</code>, <code>categoryName</code>, <code>priceAmount</code>, <code>priceFormatted</code>, <code>priceOnRequest</code>, <code>priceStartPrice</code>, <code>priceDiscount</code> (123 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>Start URLs, Location, Locations (multi), Country / market, Collection mode, Channel; row limit per input via <code>maxItems</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/immobiliare-it/">View full product specification →</a> · <a href="https://shop.opendata.best/products/immobiliare-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -185,7 +185,7 @@
 <dl>
 <dt>Coverage</dt><dd>Real estate listings from ImmoScout24 Germany and Austria plus Spanish partner portals for sale and rent, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one property listing from ImmoScout24 in Germany or Austria, or Fotocasa in Spain.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>url</code>, <code>source</code>, <code>sourceLayer</code>, <code>channel</code>, <code>realEstateType</code>, <code>propertyCategory</code>, <code>title</code>, <code>priceAmount</code>, <code>priceCurrency</code>, <code>priceMarketingType</code>, <code>priceIntervalType</code>, <code>priceFormatted</code>, <code>baseRent</code> (67 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>url</code>, <code>channel</code>, <code>realEstateType</code>, <code>propertyCategory</code>, <code>title</code>, <code>priceAmount</code>, <code>priceCurrency</code>, <code>priceMarketingType</code>, <code>priceIntervalType</code>, <code>priceFormatted</code>, <code>baseRent</code>, <code>totalRent</code> (67 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>Collection mode, Start URLs, Location, Listing IDs, Project IDs (mode=projects), Realtor / agency IDs (mode=agents); row limit per input via <code>maxItems</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/immobilienscout24-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/immoscout24-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -198,7 +198,7 @@
 <dl>
 <dt>Coverage</dt><dd>JamesEdition luxury homes worldwide by place or listing link: price, size, bedrooms, location and agency, with full listing details and agent profiles.</dd>
 <dt>One row</dt><dd>Enter a country, region or city to get each JamesEdition luxury real estate listing there: title, price and currency, bedrooms, bathrooms, living area, place, listing agency, photo links, video and virtual tour flags, and saves.</dd>
-<dt>Fields</dt><dd><code>rowType</code>, <code>id</code>, <code>url</code>, <code>title</code>, <code>location</code>, <code>priceAmount</code>, <code>priceCurrency</code>, <code>priceOnRequest</code>, <code>bedroomsCount</code>, <code>bathroomsCount</code>, <code>livingAreaValue</code>, <code>livingAreaUnit</code> (114 fields in total).</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>url</code>, <code>title</code>, <code>location</code>, <code>priceAmount</code>, <code>priceCurrency</code>, <code>priceOnRequest</code>, <code>bedroomsCount</code>, <code>bathroomsCount</code>, <code>livingAreaValue</code>, <code>livingAreaUnit</code> (114 fields in total); sample collected 2026-12-11.</dd>
 <dt>Inputs</dt><dd>Places, Listing links or IDs, Place links, Map places, Nearby listings of places, Office (agency) links or IDs; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/jamesedition-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/jamesedition-luxury-homes">Order dataset CSV on OpenData Shop →</a></p>
@@ -211,7 +211,7 @@
 <dl>
 <dt>Coverage</dt><dd>Colombian real estate listings, new projects and agencies from Metrocuadrado.com with price, area and stratum, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one Metrocuadrado property listing in Colombia.</dd>
-<dt>Fields</dt><dd><code>listingId</code>, <code>title</code>, <code>operation</code>, <code>propertyType</code>, <code>city</code>, <code>neighborhood</code>, <code>price</code>, <code>currency</code>, <code>areaM2</code>, <code>bedrooms</code>, <code>bathrooms</code>, <code>garages</code>, <code>estrato</code>, <code>phone</code> (84 fields in total).</dd>
+<dt>Fields</dt><dd><code>listingId</code>, <code>title</code>, <code>operation</code>, <code>propertyType</code>, <code>city</code>, <code>neighborhood</code>, <code>price</code>, <code>currency</code>, <code>areaM2</code>, <code>bedrooms</code>, <code>bathrooms</code>, <code>garages</code>, <code>estrato</code>, <code>companyName</code> (84 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Mode, City, Start URLs, Listing ids, Project unit ids, Agency / builder URLs; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/metrocuadrado-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/metrocuadrado-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -224,7 +224,7 @@
 <dl>
 <dt>Coverage</dt><dd>South Korean apartment complexes, jeonse, monthly rentals and officetels from Naver Land (new.land.naver.com), one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Naver Land home listing in South Korea.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>complexNo</code>, <code>articleNo</code>, <code>realEstateTypeCode</code>, <code>realEstateTypeName</code>, <code>url</code>, <code>articleUrl</code>, <code>source</code>, <code>sourceLayer</code>, <code>channel</code>, <code>tradeType</code>, <code>tradeTypeName</code>, <code>tradeLabel</code>, <code>title</code> (204 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>complexNo</code>, <code>articleNo</code>, <code>realEstateTypeCode</code>, <code>realEstateTypeName</code>, <code>url</code>, <code>articleUrl</code>, <code>channel</code>, <code>tradeType</code>, <code>tradeTypeName</code>, <code>tradeLabel</code>, <code>title</code>, <code>buildingName</code>, <code>complexName</code> (204 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Start URLs, Location, Cortar (district) code, Latitude, Longitude, Channel; row limit per input via <code>maxItems</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/naver-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/naver-land-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -237,7 +237,7 @@
 <dl>
 <dt>Coverage</dt><dd>OpenSooq property sale and rental listings across 20 MENA country markets with prices, locations and seller metadata, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public OpenSooq real estate ad, with prices and home details to compare.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>listingId</code>, <code>entityId</code>, <code>url</code>, <code>source</code>, <code>sourceLayer</code>, <code>market</code>, <code>channel</code>, <code>title</code>, <code>price</code>, <code>priceAmount</code>, <code>currency</code>, <code>numBedrooms</code>, <code>numBathrooms</code> (78 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>listingId</code>, <code>entityId</code>, <code>url</code>, <code>market</code>, <code>channel</code>, <code>title</code>, <code>price</code>, <code>priceAmount</code>, <code>currency</code>, <code>numBedrooms</code>, <code>numBathrooms</code>, <code>propertyType</code>, <code>siteCategory</code> (78 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Start URLs, Market, Markets, Channel, Property type, Property types; row limit per input via <code>maxItems</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/opensooq-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/opensooq-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -250,7 +250,7 @@
 <dl>
 <dt>Coverage</dt><dd>Polish property listings from Otodom.pl with prices in PLN, area, rooms, primary/secondary market and agencies, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Otodom.pl home listing in Poland.</dd>
-<dt>Fields</dt><dd><code>title</code>, <code>name</code>, <code>listingId</code>, <code>listingUrl</code>, <code>price</code>, <code>priceDisplay</code>, <code>currency</code>, <code>address</code>, <code>city</code>, <code>state</code> (17 fields in total).</dd>
+<dt>Fields</dt><dd><code>title</code>, <code>name</code>, <code>listingId</code>, <code>listingUrl</code>, <code>price</code>, <code>priceDisplay</code>, <code>currency</code>, <code>address</code>, <code>city</code>, <code>state</code> (17 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>City / location, Extra locations, Detail URLs, Channel, Developer URL, Developer ID; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/otodom-pl/">View full product specification →</a> · <a href="https://shop.opendata.best/products/otodom-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -263,7 +263,7 @@
 <dl>
 <dt>Coverage</dt><dd>Colombian homes, apartments, lots and offices for sale or rent from Properati.com.co, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one Properati listing for the Colombian city, sale or rental option and Property type you choose.</dd>
-<dt>Fields</dt><dd><code>listingId</code>, <code>title</code>, <code>operation</code>, <code>propertyType</code>, <code>priceAmount</code>, <code>currency</code>, <code>localityLabel</code>, <code>bedrooms</code>, <code>bathrooms</code>, <code>areaText</code>, <code>url</code> (17 fields in total).</dd>
+<dt>Fields</dt><dd><code>listingId</code>, <code>title</code>, <code>operation</code>, <code>propertyType</code>, <code>priceAmount</code>, <code>currency</code>, <code>localityLabel</code>, <code>bedrooms</code>, <code>bathrooms</code>, <code>areaText</code>, <code>url</code> (17 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Search type, City, Detail URLs, Property type, Sale or rent, Bedrooms; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/properati-com-co/">View full product specification →</a> · <a href="https://shop.opendata.best/products/properati-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -276,7 +276,7 @@
 <dl>
 <dt>Coverage</dt><dd>Property Finder residential and commercial listings across UAE, Saudi Arabia, Egypt, Bahrain and Qatar, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one Property Finder listing for your Country site and City, community or tower.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>listingId</code>, <code>reference</code>, <code>url</code>, <code>source</code>, <code>sourceLayer</code>, <code>market</code>, <code>country</code>, <code>channel</code>, <code>category</code>, <code>categoryId</code>, <code>offeringType</code>, <code>title</code>, <code>description</code> (161 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>listingId</code>, <code>reference</code>, <code>url</code>, <code>market</code>, <code>country</code>, <code>channel</code>, <code>category</code>, <code>categoryId</code>, <code>title</code>, <code>propertyType</code> (161 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Start URLs, Row types to extract, Market, Markets, Channel, Property type; row limit per input via <code>maxItems</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/propertyfinder-ae/">View full product specification →</a> · <a href="https://shop.opendata.best/products/property-finder-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -289,7 +289,7 @@
 <dl>
 <dt>Coverage</dt><dd>PropertyGuru sale and rental listings across Singapore, Malaysia and regional portals with pricing and condo attributes, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public PropertyGuru listing for your Country site and Area or town.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>url</code>, <code>source</code>, <code>sourceLayer</code>, <code>engine</code>, <code>marketplace</code>, <code>market</code>, <code>marketLabel</code>, <code>currency</code>, <code>channel</code>, <code>tradeType</code>, <code>listingType</code>, <code>category</code>, <code>propertyType</code> (114 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>url</code>, <code>marketplace</code>, <code>market</code>, <code>marketLabel</code>, <code>currency</code>, <code>channel</code>, <code>tradeType</code>, <code>listingType</code>, <code>category</code>, <code>propertyType</code>, <code>title</code>, <code>projectName</code> (114 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Collection mode, Search or listing URLs, Location, Market, Multiple markets, Channel; row limit per input via <code>maxItems</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/propertyguru-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/propertyguru-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -302,7 +302,7 @@
 <dl>
 <dt>Coverage</dt><dd>Propwire US property records by city, ZIP or address: owner, estimated value and equity, mortgage, last sale, beds, baths, area and lead tags, with value and equity filters.</dd>
 <dt>One row</dt><dd>Enter US cities, ZIP codes, counties or states to get each property Propwire lists there: address, property type, beds, baths, living area, lot size, year built, estimated value and equity, last sale, MLS status, lead tags and ownership type.</dd>
-<dt>Fields</dt><dd><code>rowType</code>, <code>id</code>, <code>street</code>, <code>city</code>, <code>state</code>, <code>zip</code>, <code>property_type</code>, <code>bedrooms</code>, <code>bathrooms</code>, <code>living_area_sf</code>, <code>lot_size_sf</code>, <code>year_built</code> (80 fields in total).</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>street</code>, <code>city</code>, <code>state</code>, <code>zip</code>, <code>property_type</code>, <code>bedrooms</code>, <code>bathrooms</code>, <code>living_area_sf</code>, <code>lot_size_sf</code>, <code>year_built</code> (80 fields in total); sample collected 2026-12-11.</dd>
 <dt>Inputs</dt><dd>Places, Property links or IDs, Street addresses, Map polygons, Mode, Radius around a map point (miles); row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/propwire-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/propwire-property-records">Order dataset CSV on OpenData Shop →</a></p>
@@ -315,7 +315,7 @@
 <dl>
 <dt>Coverage</dt><dd>Australian real estate listings from realestate.com.au across sale, rent and sold properties with price and bedroom attributes, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public realestate.com.au listing for the Suburb and state you enter, such as Parramatta, NSW.</dd>
-<dt>Fields</dt><dd><code>name</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>authority</code>, <code>listingId</code>, <code>propertyId</code>, <code>listingType</code>, <code>address</code>, <code>fullAddress</code>, <code>suburb</code>, <code>city</code>, <code>state</code>, <code>zipCode</code> (77 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>name</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>listingId</code>, <code>propertyId</code>, <code>listingType</code>, <code>address</code>, <code>fullAddress</code>, <code>suburb</code>, <code>city</code>, <code>state</code>, <code>zipCode</code>, <code>priceDisplay</code> (77 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>Location, Extra locations, Detail URLs (optional), Market / country, Channel / entity type, Property types; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/ealestate-com-au/">View full product specification →</a> · <a href="https://shop.opendata.best/products/realestate-au-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -328,7 +328,7 @@
 <dl>
 <dt>Coverage</dt><dd>Canadian MLS homes for sale and rent from Realtor.ca with property attributes, pricing and broker details, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Realtor.ca residential listing for the Canadian city and province you enter.</dd>
-<dt>Fields</dt><dd><code>listingId</code>, <code>mlsNumber</code>, <code>name</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>authority</code>, <code>listingType</code>, <code>propertyTypeGroup</code>, <code>propertySearchType</code>, <code>listingUrl</code>, <code>listingAddress</code>, <code>city</code>, <code>state</code> (102 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>listingId</code>, <code>mlsNumber</code>, <code>name</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>listingType</code>, <code>propertyTypeGroup</code>, <code>propertySearchType</code>, <code>listingUrl</code>, <code>listingAddress</code>, <code>city</code>, <code>state</code>, <code>zipCode</code> (102 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Location, Collection mode, Language, Canadian postal code or FSA, Province or territory, Start URLs; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/realtor-ca/">View full product specification →</a> · <a href="https://shop.opendata.best/products/realtor-ca-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -341,7 +341,7 @@
 <dl>
 <dt>Coverage</dt><dd>US real estate agent profiles, brokerages, ratings, specialties and contact details from Realtor.com, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Realtor.com agent profile for the US city and state or ZIP code you enter.</dd>
-<dt>Fields</dt><dd><code>name</code>, <code>phone</code>, <code>officeName</code>, <code>brokerName</code>, <code>averageRating</code>, <code>reviewsCount</code>, <code>forSaleCount</code>, <code>recentlySoldCount</code>, <code>isRealtor</code>, <code>licenseNumber</code> (86 fields in total).</dd>
+<dt>Fields</dt><dd><code>officeName</code>, <code>reviewsCount</code>, <code>forSaleCount</code>, <code>recentlySoldCount</code>, <code>officeWebsite</code>, <code>officeCity</code>, <code>officeState</code>, <code>officeZip</code>, <code>recommendationsCount</code>, <code>forSaleMin</code> (86 fields in total); sample collected 2026-12-15.</dd>
 <dt>Inputs</dt><dd>Location, Country / Market (98 supported), Directory channel, Agent IDs / Profile URLs (optional), Agent or agency name filter, Realtor.com member only (US); row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/realtor-com-agents/">View full product specification →</a> · <a href="https://shop.opendata.best/products/realtor-agents">Order dataset CSV on OpenData Shop →</a></p>
@@ -354,7 +354,7 @@
 <dl>
 <dt>Coverage</dt><dd>US Realtor.com homes for sale, rent and recently sold properties by city, ZIP or listing URLs, one row per entity.</dd>
 <dt>One row</dt><dd>Enter a US city and state, neighborhood or ZIP code and choose For sale, For rent or both.</dd>
-<dt>Fields</dt><dd><code>name</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>authority</code>, <code>listingId</code>, <code>propertyId</code>, <code>listingType</code>, <code>street</code>, <code>city</code>, <code>state</code>, <code>zipCode</code>, <code>listPrice</code>, <code>listPriceMin</code> (90 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>name</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>listingId</code>, <code>propertyId</code>, <code>listingType</code>, <code>street</code>, <code>city</code>, <code>state</code>, <code>zipCode</code>, <code>listPrice</code>, <code>beds</code> (90 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>Location, Country / Market (98 supported), Detail URLs (optional), Property / Listing ID (optional), Channel / Listing type, Property types; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/realtor-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/realtor-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -367,7 +367,7 @@
 <dl>
 <dt>Coverage</dt><dd>UK residential and commercial properties for sale and rent on Rightmove with floorplans, tenure and agent metadata, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Rightmove residential listing for your UK town, area or postcode district.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>listingId</code>, <code>url</code>, <code>listingUrl</code>, <code>source</code>, <code>sourceLayer</code>, <code>authority</code>, <code>country</code>, <code>name</code>, <code>type</code>, <code>status</code>, <code>searchCategory</code>, <code>channel</code>, <code>transactionType</code> (79 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>listingId</code>, <code>url</code>, <code>listingUrl</code>, <code>country</code>, <code>name</code>, <code>type</code>, <code>status</code>, <code>searchCategory</code>, <code>channel</code>, <code>transactionType</code>, <code>displayAddress</code>, <code>summary</code> (79 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Start URLs, Location, Market / Country, Sold price searches, Recently sold nearby (coordinates), Estate agent branch URLs; row limit per input via <code>maxItems</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/rightmove-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/rightmove-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -380,7 +380,7 @@
 <dl>
 <dt>Coverage</dt><dd>French apartments, houses, land and commercial real estate for sale and rent from SeLoger.com, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public SeLoger listing for the French city or town you enter.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>cps</code>, <code>legacyId</code>, <code>url</code>, <code>source</code>, <code>sourceLayer</code>, <code>sourceSearchUrl</code>, <code>brand</code>, <code>portal</code>, <code>status</code>, <code>channel</code>, <code>searchPropertyType</code>, <code>propertyType</code>, <code>title</code> (60 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>cps</code>, <code>legacyId</code>, <code>url</code>, <code>sourceSearchUrl</code>, <code>brand</code>, <code>portal</code>, <code>status</code>, <code>channel</code>, <code>searchPropertyType</code>, <code>propertyType</code>, <code>title</code>, <code>headline</code>, <code>description</code> (60 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Search, listing, or agency URLs, Location, Sale or rental, Property type, Maximum search pages, Include listing details; row limit per input via <code>maxItems</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/seloger-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/seloger-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -393,7 +393,7 @@
 <dl>
 <dt>Coverage</dt><dd>Japanese apartments, new builds, detached houses and rentals across Japan from SUUMO.jp, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public SUUMO residential or land listing for your Prefecture, city or ward in Japan.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>buildingId</code>, <code>planIndex</code>, <code>url</code>, <code>source</code>, <code>sourceLayer</code>, <code>sourceSearchUrl</code>, <code>propertyType</code>, <code>channel</code>, <code>title</code>, <code>buildingName</code>, <code>buildingType</code>, <code>priceAmount</code>, <code>priceMin</code> (37 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>buildingId</code>, <code>url</code>, <code>sourceSearchUrl</code>, <code>propertyType</code>, <code>channel</code>, <code>title</code>, <code>buildingName</code>, <code>buildingType</code>, <code>priceAmount</code>, <code>priceMin</code>, <code>priceMax</code>, <code>currency</code> (37 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Start URLs, Location path, Property type, Sale or rent (compatibility setting), Search page setting, Scrape detail pages; row limit per input via <code>maxItems</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/suumo-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/suumo-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -406,7 +406,7 @@
 <dl>
 <dt>Coverage</dt><dd>Crexi commercial real estate for sale or lease and public property records by keyword, US place or link, with details, comps and brokers on request.</dd>
 <dt>One row</dt><dd>For investors, brokers and analysts.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>url</code>, <code>name</code>, <code>status</code>, <code>price</code>, <code>propertyType</code>, <code>city</code>, <code>stateCode</code>, <code>latitude</code>, <code>longitude</code>, <code>description</code>, <code>financials</code> (36 fields in total).</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>url</code>, <code>name</code>, <code>status</code>, <code>price</code>, <code>propertyType</code>, <code>city</code>, <code>stateCode</code>, <code>latitude</code>, <code>longitude</code>, <code>description</code> (36 fields in total); sample collected 2026-12-06.</dd>
 <dt>Inputs</dt><dd>Search terms, Places, Property links, Listing type, Narrow search terms to a place, Mode; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/crexi-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/crexi-commercial-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -419,7 +419,7 @@
 <dl>
 <dt>Coverage</dt><dd>US property listings from Zillow, Trulia and HotPads for sale, rent and sold homes with pricing and Zestimate metrics, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Zillow home listing, with details to compare homes and asking prices.</dd>
-<dt>Fields</dt><dd><code>listingId</code>, <code>listingType</code>, <code>name</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>authority</code>, <code>source</code>, <code>address</code>, <code>suburb</code>, <code>city</code>, <code>state</code>, <code>zipCode</code>, <code>price</code> (72 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>listingId</code>, <code>listingType</code>, <code>name</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>address</code>, <code>suburb</code>, <code>city</code>, <code>state</code>, <code>zipCode</code>, <code>price</code>, <code>priceDisplay</code>, <code>currency</code> (72 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>Location, Extra locations, Property page URLs, Market, Country code (alias for market), Legacy page preference; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/zillow-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/zillow-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -432,7 +432,7 @@
 <dl>
 <dt>Coverage</dt><dd>Argentine apartments, houses, PH units and land for sale or rent from Zonaprop.com.ar, with property details, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one Zonaprop property listing for the Argentine city or province you enter, such as capital-federal or cordoba.</dd>
-<dt>Fields</dt><dd><code>listingId</code>, <code>title</code>, <code>operation</code>, <code>propertyType</code>, <code>price</code>, <code>currency</code>, <code>expenses</code>, <code>rooms</code>, <code>bedrooms</code>, <code>bathrooms</code>, <code>areaM2</code>, <code>locationText</code>, <code>org</code>, <code>phones</code> (83 fields in total).</dd>
+<dt>Fields</dt><dd><code>listingId</code>, <code>title</code>, <code>operation</code>, <code>propertyType</code>, <code>price</code>, <code>currency</code>, <code>expenses</code>, <code>rooms</code>, <code>bedrooms</code>, <code>bathrooms</code>, <code>areaM2</code>, <code>locationText</code>, <code>listingUrl</code> (83 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Start URLs, Geo, Operation, Property type, Sort order, Max pages; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/zonaprop-com-ar/">View full product specification →</a> · <a href="https://shop.opendata.best/products/zonaprop-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -444,7 +444,7 @@
 <dl>
 <dt>Coverage</dt><dd>Zoopla UK properties for sale, rent, sold house prices, commercial listings and estate agents, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one Zoopla property listing or past sale record for the UK town, district or postcode district you choose.</dd>
-<dt>Fields</dt><dd><code>listingId</code>, <code>title</code>, <code>type</code>, <code>priceUnformatted</code>, <code>priceCurrency</code>, <code>numberOfBeds</code>, <code>propertyType</code>, <code>outcode</code>, <code>address</code>, <code>org</code>, <code>phones</code>, <code>url</code> (39 fields in total).</dd>
+<dt>Fields</dt><dd><code>listingId</code>, <code>title</code>, <code>type</code>, <code>priceUnformatted</code>, <code>priceCurrency</code>, <code>numberOfBeds</code>, <code>propertyType</code>, <code>outcode</code>, <code>address</code>, <code>url</code> (39 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Area, Postcode, Detail URLs, Search type, Enrich listing or agent details, Enrich agent contact fields; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/zoopla-co-uk/">View full product specification →</a> · <a href="https://shop.opendata.best/products/zoopla-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -457,7 +457,7 @@
 <dl>
 <dt>Coverage</dt><dd>US Zumper rental apartments, building fees, neighborhoods and home sale listings by city, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one Zumper rental listing or building for the US city and state you enter.</dd>
-<dt>Fields</dt><dd><code>listingId</code>, <code>listingIdType</code>, <code>buildingId</code>, <code>listingType</code>, <code>name</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>authority</code>, <code>source</code>, <code>address</code>, <code>suburb</code>, <code>city</code>, <code>state</code> (53 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>listingId</code>, <code>listingIdType</code>, <code>buildingId</code>, <code>listingType</code>, <code>name</code>, <code>type</code>, <code>status</code>, <code>country</code>, <code>address</code>, <code>suburb</code>, <code>city</code>, <code>state</code>, <code>zipCode</code>, <code>neighborhood</code> (53 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Location, Multiple locations, Start URLs (detail mode), Sites to search, Country market, Listing type; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/zumper-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/zumper-rentals">Order dataset CSV on OpenData Shop →</a></p>

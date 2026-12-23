@@ -43,7 +43,7 @@
 <dl>
 <dt>Coverage</dt><dd>Clutch.co agency profiles with rating, rates, team size and services, verified client reviews, directory listings and recommended providers by service.</dd>
 <dt>One row</dt><dd>For B2B sales prospecting, outsourcing research and agency market mapping.</dd>
-<dt>Fields</dt><dd><code>rowType</code>, <code>id</code>, <code>slug</code>, <code>clutchId</code>, <code>name</code>, <code>profileUrl</code>, <code>website</code>, <code>description</code>, <code>rating</code>, <code>reviewCount</code>, <code>verificationLevel</code>, <code>minProjectSize</code> (92 fields in total).</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>slug</code>, <code>clutchId</code>, <code>name</code>, <code>profileUrl</code>, <code>website</code>, <code>description</code>, <code>rating</code>, <code>reviewCount</code>, <code>verificationLevel</code>, <code>minProjectSize</code> (92 fields in total); sample collected 2026-12-06.</dd>
 <dt>Inputs</dt><dd>Companies, Directory links, Search terms, Services, Profile sitemap numbers, Mode; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/clutch-co/">View full product specification →</a> · <a href="https://shop.opendata.best/products/clutch-agency-directory">Order dataset CSV on OpenData Shop →</a></p>
@@ -56,7 +56,7 @@
 <dl>
 <dt>Coverage</dt><dd>Public GitHub repositories, issues, pull requests, discussions, code, users and organization catalogs, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public GitHub repository, a project page you can compare with other projects.</dd>
-<dt>Fields</dt><dd><code>kind</code>, <code>id</code>, <code>hlName</code>, <code>language</code>, <code>topics</code>, <code>repoId</code>, <code>repoName</code>, <code>ownerId</code>, <code>ownerLogin</code>, <code>fullName</code>, <code>name</code>, <code>stargazerCount</code>, <code>forkCount</code>, <code>description</code> (23 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>language</code>, <code>topics</code>, <code>repoId</code>, <code>repoName</code>, <code>name</code>, <code>stargazerCount</code>, <code>forkCount</code>, <code>description</code>, <code>primaryLanguage</code>, <code>isOrg</code> (23 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Search query, Search type, Detail URLs, Owner, Repository, Issue number; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/github-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/github-repositories">Order dataset CSV on OpenData Shop →</a></p>
@@ -69,7 +69,7 @@
 <dl>
 <dt>Coverage</dt><dd>Google Play app details, search results, category top lists, developer pages, data-safety summaries and reviews across many markets, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one Android app from Google Play, with details to compare apps and their developers.</dd>
-<dt>Fields</dt><dd><code>packageId</code>, <code>name</code>, <code>developer</code>, <code>developerId</code>, <code>applicationCategory</code>, <code>ratingValue</code>, <code>ratingCount</code>, <code>installs</code>, <code>isPaid</code>, <code>containsAds</code>, <code>updatedOn</code>, <code>email</code>, <code>website</code>, <code>phone</code> (70 fields in total).</dd>
+<dt>Fields</dt><dd><code>packageId</code>, <code>name</code>, <code>developerId</code>, <code>applicationCategory</code>, <code>ratingValue</code>, <code>ratingCount</code>, <code>installs</code>, <code>isPaid</code>, <code>containsAds</code>, <code>updatedOn</code>, <code>listingUrl</code> (70 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Mode, Search keyword, Package ids, Detail URLs, Developer id, Category CODE; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/play-google-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/google-play-apps">Order dataset CSV on OpenData Shop →</a></p>
@@ -82,7 +82,7 @@
 <dl>
 <dt>Coverage</dt><dd>Public Hugging Face models, datasets, Spaces, papers, collections, files and repository metadata, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Hugging Face Hub model, with details to compare AI tools.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>modelId</code>, <code>owner</code>, <code>name</code>, <code>kind</code>, <code>url</code>, <code>downloads</code>, <code>likes</code>, <code>private</code>, <code>pipelineTag</code>, <code>libraryName</code>, <code>tags</code>, <code>license</code>, <code>createdAt</code> (106 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>modelId</code>, <code>name</code>, <code>url</code>, <code>downloads</code>, <code>likes</code>, <code>private</code>, <code>pipelineTag</code>, <code>libraryName</code>, <code>tags</code>, <code>license</code>, <code>createdAt</code> (106 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Search query, Detail URLs, Repository ID, Owner or organization, Repository name, Search type; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/huggingface-co/">View full product specification →</a> · <a href="https://shop.opendata.best/products/huggingface-models">Order dataset CSV on OpenData Shop →</a></p>
@@ -95,7 +95,7 @@
 <dl>
 <dt>Coverage</dt><dd>OpenRouter AI models with per-token prices, context sizes and provider endpoints with latency and uptime, catalog search and model and app token rankings.</dd>
 <dt>One row</dt><dd>For AI app builders, procurement and cost analysis.</dd>
-<dt>Fields</dt><dd><code>rowType</code>, <code>modelId</code>, <code>name</code>, <code>author</code>, <code>url</code>, <code>createdAt</code>, <code>contextLength</code>, <code>maxCompletionTokens</code>, <code>modality</code>, <code>inputModalities</code>, <code>outputModalities</code>, <code>tokenizer</code> (202 fields in total).</dd>
+<dt>Fields</dt><dd><code>modelId</code>, <code>name</code>, <code>url</code>, <code>createdAt</code>, <code>contextLength</code>, <code>maxCompletionTokens</code>, <code>modality</code>, <code>inputModalities</code>, <code>outputModalities</code>, <code>tokenizer</code> (202 fields in total); sample collected 2026-12-09.</dd>
 <dt>Inputs</dt><dd>Models, Search terms, Categories, Authors, Providers, Leaderboards; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/openrouter-ai/">View full product specification →</a> · <a href="https://shop.opendata.best/products/openrouter-ai-models">Order dataset CSV on OpenData Shop →</a></p>
@@ -108,7 +108,7 @@
 <dl>
 <dt>Coverage</dt><dd>Trustpilot company profiles with TrustScore, rating breakdown and contact details, public reviews with filters, and business search by keyword and country.</dd>
 <dt>One row</dt><dd>For brand and reputation teams, competitor research and product teams.</dd>
-<dt>Fields</dt><dd><code>rowType</code>, <code>id</code>, <code>source</code>, <code>name</code>, <code>domain</code>, <code>profileUrl</code>, <code>websiteUrl</code>, <code>reviewCount</code>, <code>countryCode</code>, <code>verified</code>, <code>contact</code>, <code>scrapedAt</code> (82 fields in total).</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>scrapedAt</code>, <code>companyId</code>, <code>companyDomain</code>, <code>companyName</code>, <code>reviewUrl</code>, <code>rating</code>, <code>title</code>, <code>text</code>, <code>language</code> (82 fields in total); sample collected 2026-12-06.</dd>
 <dt>Inputs</dt><dd>Companies, Business search terms, Categories, Mode, Country, Review stars; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/trustpilot-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/trustpilot-company-reviews">Order dataset CSV on OpenData Shop →</a></p>
@@ -121,7 +121,7 @@
 <dl>
 <dt>Coverage</dt><dd>Estimated website traffic for any domain (rank, visits, engagement, sources, countries, keywords), top website rankings, and Google Play and App Store charts.</dd>
 <dt>One row</dt><dd>For competitor analysis, investor due diligence and marketing benchmarks.</dd>
-<dt>Fields</dt><dd><code>domain</code>, <code>categoryName</code>, <code>globalRank</code>, <code>countryRank</code>, <code>visits</code>, <code>engagementMonth</code>, <code>bounceRate</code>, <code>pagesPerVisit</code>, <code>avgVisitDurationSeconds</code>, <code>trafficSources</code>, <code>topCountries</code>, <code>topKeywords</code> (96 fields in total).</dd>
+<dt>Fields</dt><dd><code>domain</code>, <code>categoryName</code>, <code>globalRank</code>, <code>countryRank</code>, <code>visits</code>, <code>engagementMonth</code>, <code>bounceRate</code>, <code>pagesPerVisit</code>, <code>avgVisitDurationSeconds</code>, <code>trafficSources</code>, <code>topCountries</code>, <code>topKeywords</code> (96 fields in total); sample collected 2026-12-06.</dd>
 <dt>Inputs</dt><dd>Websites, Search suggestions for, Mode, Country, Category, App store; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/similarweb-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/similarweb-website-traffic">Order dataset CSV on OpenData Shop →</a></p>

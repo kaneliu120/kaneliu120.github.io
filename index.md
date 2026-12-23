@@ -106,7 +106,7 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/hackernews-com/">Hacker News feed | Ask, Show, Jobs</a> · <a href="https://shop.opendata.best/products/hacker-news-feed">order on OpenData Shop</a></li>
 <li><a href="/datasets/imdb-com/">IMDb Film &amp; TV Titles | Ratings, Votes, Genres &amp; Cast</a> · <a href="https://shop.opendata.best/products/imdb-titles">order on OpenData Shop</a></li>
 <li><a href="/datasets/listennotes-com/">Listen Notes Podcast Charts | Top Podcasts by Genre</a> · <a href="https://shop.opendata.best/products/listennotes-podcast-charts">order on OpenData Shop</a></li>
-<li><a href="/datasets/nytimes-com/">New York Times Articles | Full Text, Bylines &amp; Tags</a> · <a href="https://shop.opendata.best/products/nytimes-articles">order on OpenData Shop</a></li>
+<li><a href="/datasets/nytimes-com/">New York Times Articles</a></li>
 <li><a href="/datasets/nextdoor-com/">Nextdoor Local Businesses | Phones, Addresses &amp; Categories</a> · <a href="https://shop.opendata.best/products/nextdoor-businesses">order on OpenData Shop</a></li>
 <li><a href="/datasets/reddit-com/">Public Posts and Comments Data from Reddit</a> · <a href="https://shop.opendata.best/products/reddit-posts-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/telegram-com/">Public Telegram Channel Posts | Views, Forwards &amp; Reactions</a> · <a href="https://shop.opendata.best/products/telegram-channel-posts">order on OpenData Shop</a></li>
@@ -144,7 +144,7 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/hostelworld-com/">Hostelworld City Hostels | Prices, Ratings &amp; Facilities</a> · <a href="https://shop.opendata.best/products/hostelworld-hostels-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/kayak-com/">KAYAK Hotel Prices | Cheapest Booking Site, Stars &amp; Ratings</a> · <a href="https://shop.opendata.best/products/kayak-hotel-prices">order on OpenData Shop</a></li>
 <li><a href="/datasets/skyscanner-net/">Skyscanner Flight Offers | Fares, Airlines &amp; Partners</a> · <a href="https://shop.opendata.best/products/skyscanner-flights">order on OpenData Shop</a></li>
-<li><a href="/datasets/traveloka-com/">Traveloka Hotel Stays | Nightly Rates, Stars &amp; Reviews</a> · <a href="https://shop.opendata.best/products/traveloka-stays">order on OpenData Shop</a></li>
+<li><a href="/datasets/traveloka-com/">Traveloka Hotels Flights and Reviews Data</a></li>
 <li><a href="/datasets/travelstart-com/">Travelstart Flight Offers | Fares, Airlines &amp; Baggage Rules</a> · <a href="https://shop.opendata.best/products/travelstart-flights">order on OpenData Shop</a></li>
 <li><a href="/datasets/trip-com/">Trip.com Hotels | Prices, Ratings &amp; Review Counts</a> · <a href="https://shop.opendata.best/products/trip-com-travel">order on OpenData Shop</a></li>
 <li><a href="/datasets/tripadvisor-com/">TripAdvisor Places | Hotels, Restaurants &amp; Attractions</a> · <a href="https://shop.opendata.best/products/tripadvisor-places">order on OpenData Shop</a></li>
@@ -163,7 +163,7 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/yelp-com/">Yelp Business Leads | Ratings, Phones &amp; Addresses by City</a> · <a href="https://shop.opendata.best/products/yelp-businesses">order on OpenData Shop</a></li>
 </ul>
 <h3><a href="/datasets/b2b/">B2B &amp; suppliers</a> (13)</h3><ul class="home-plist">
-<li><a href="/datasets/crunchbase-com/">Crunchbase Company Profiles | by Industry &amp; Location</a> · <a href="https://shop.opendata.best/products/crunchbase-company-profiles">order on OpenData Shop</a></li>
+<li><a href="/datasets/crunchbase-com/">Crunchbase Company and Funding Data</a></li>
 <li><a href="/datasets/ted-tenders/">EU Public Tenders (TED) | Notices by Keyword &amp; Country</a> · <a href="https://shop.opendata.best/products/ted-eu-tenders">order on OpenData Shop</a></li>
 <li><a href="/datasets/europages-com/">Europages Companies | European Suppliers &amp; Categories</a> · <a href="https://shop.opendata.best/products/europages-companies">order on OpenData Shop</a></li>
 <li><a href="/datasets/faire-com/">Faire Wholesale Products | Brands, Wholesale Prices &amp; MOQs</a> · <a href="https://shop.opendata.best/products/faire-wholesale">order on OpenData Shop</a></li>
@@ -185,16 +185,16 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/indeed-com/">Indeed Jobs &amp; Salary Research | 60+ Country Sites</a> · <a href="https://shop.opendata.best/products/indeed-jobs-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/linkedin-com/">Job Listings Data (LinkedIn source)</a> · <a href="https://shop.opendata.best/products/linkedin-jobs-list">order on OpenData Shop</a></li>
 <li><a href="/datasets/seek-com/">SEEK Job Listings | Salary Labels, Companies &amp; Dates</a> · <a href="https://shop.opendata.best/products/seek-jobs-list">order on OpenData Shop</a></li>
-<li><a href="/datasets/upwork-com/">Upwork Jobs &amp; Freelance Demand</a> · <a href="https://shop.opendata.best/products/upwork-jobs-list">order on OpenData Shop</a></li>
+<li><a href="/datasets/upwork-com/">Upwork Jobs Freelancers and Services</a></li>
 </ul>
 <h3><a href="/datasets/events/">Events &amp; tickets</a> (12)</h3><ul class="home-plist">
 <li><a href="/datasets/axs-com/">AXS Event Data | Venues, On-Sale Dates &amp; Ticket Status</a> · <a href="https://shop.opendata.best/products/axs-events">order on OpenData Shop</a></li>
 <li><a href="/datasets/eventbrite-com/">Eventbrite Public Events | Dates, Locations &amp; Organizers</a> · <a href="https://shop.opendata.best/products/eventbrite-events">order on OpenData Shop</a></li>
 <li><a href="/datasets/eventim-com/">Eventim European Events | Venues, Cities &amp; Dates</a> · <a href="https://shop.opendata.best/products/eventim-events">order on OpenData Shop</a></li>
 <li><a href="/datasets/gametime-co/">Gametime Ticket Listings | Seats, Rows &amp; All-in Prices</a> · <a href="https://shop.opendata.best/products/gametime-ticket-listings">order on OpenData Shop</a></li>
-<li><a href="/datasets/polymarket-com/">Polymarket Prediction Events | Odds, Volume &amp; Status</a> · <a href="https://shop.opendata.best/products/polymarket-odds">order on OpenData Shop</a></li>
+<li><a href="/datasets/polymarket-com/">Polymarket Odds, Events and Markets</a></li>
 <li><a href="/datasets/seatgeek-com/">SeatGeek Events | Ticket Prices, Deal Scores &amp; Venues</a> · <a href="https://shop.opendata.best/products/seatgeek-events">order on OpenData Shop</a></li>
-<li><a href="/datasets/stubhub-com/">StubHub Resale Events | Ticket Prices, Venues &amp; Dates</a> · <a href="https://shop.opendata.best/products/stubhub-tickets">order on OpenData Shop</a></li>
+<li><a href="/datasets/stubhub-com/">StubHub Events | Dates, Venues &amp; Selling-Fast Notes</a> · <a href="https://shop.opendata.best/products/stubhub-tickets">order on OpenData Shop</a></li>
 <li><a href="/datasets/ticketmaster-com/">Ticketmaster Events | Dates, Venues &amp; Sale Status</a> · <a href="https://shop.opendata.best/products/ticketmaster-events">order on OpenData Shop</a></li>
 <li><a href="/datasets/ticketnetwork-com/">TicketNetwork Events by Team or Artist | Prices &amp; Venues</a> · <a href="https://shop.opendata.best/products/ticketnetwork-events">order on OpenData Shop</a></li>
 <li><a href="/datasets/tickpick-com/">TickPick Events by Team or Artist | All-in Prices</a> · <a href="https://shop.opendata.best/products/tickpick-events">order on OpenData Shop</a></li>
@@ -212,7 +212,7 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/similarweb-com/">Website Traffic Estimates | Similarweb Visits, Sources &amp; Ranks</a> · <a href="https://shop.opendata.best/products/similarweb-website-traffic">order on OpenData Shop</a></li>
 </ul>
 <h3><a href="/datasets/finance/">Finance &amp; markets</a> (3)</h3><ul class="home-plist">
-<li><a href="/datasets/bloomberg-com/">Bloomberg News Articles | Markets, Tech &amp; Politics Sections</a> · <a href="https://shop.opendata.best/products/bloomberg-news-articles">order on OpenData Shop</a></li>
+<li><a href="/datasets/bloomberg-com/">Bloomberg News and Market Data</a></li>
 <li><a href="/datasets/sec-edgar/">SEC EDGAR Data | Filings, Financials &amp; Full-Text Search</a> · <a href="https://shop.opendata.best/products/sec-edgar-data">order on OpenData Shop</a></li>
 <li><a href="/datasets/finance-yahoo-com/">Stock Quotes &amp; Price History | Yahoo Finance by Ticker Symbol</a> · <a href="https://shop.opendata.best/products/yahoo-finance-stock-data">order on OpenData Shop</a></li>
 </ul>
@@ -261,7 +261,7 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/casinoplus-ph/">Casino Plus Sports Events Data</a></li>
 <li><a href="/datasets/draftkings-com/">DraftKings Odds and Player Props Data</a></li>
 <li><a href="/datasets/emirates-racing-com/">Emirates Racing Authority Horse Racing Data</a></li>
-<li><a href="/datasets/equibase-com/">Equibase Horse Racing Results | Races, Finishers and Payouts</a> · <a href="https://shop.opendata.best/products/equibase-horse-racing">order on OpenData Shop</a></li>
+<li><a href="/datasets/equibase-com/">Equibase Horse Racing Data</a></li>
 <li><a href="/datasets/fanduel-com/">FanDuel Odds and Player Props Data</a></li>
 <li><a href="/datasets/france-galop-com/">France Galop Horse Racing Data</a></li>
 <li><a href="/datasets/horse-racing/">Global Horse Racing Data</a></li>
@@ -279,7 +279,7 @@ title: AI Industry Replacement Analysis
 <li><a href="/datasets/paddypower-com/">Paddy Power Odds and Horse Racing Data</a></li>
 <li><a href="/datasets/pinnacle-com/">Pinnacle Odds Data</a></li>
 <li><a href="/datasets/player-props/">Player Props and DFS Projections</a></li>
-<li><a href="/datasets/powerball-com/">Powerball Lottery Results | Winning Numbers and Jackpots</a> · <a href="https://shop.opendata.best/products/powerball-lottery-results">order on OpenData Shop</a></li>
+<li><a href="/datasets/powerball-com/">Powerball Results</a></li>
 <li><a href="/datasets/prizepicks-com/">PrizePicks Player Props Data</a></li>
 <li><a href="/datasets/ps3838-com/">PS3838 Odds Data</a></li>
 <li><a href="/datasets/ptgaming-ph-com/">PT Gaming Casino Lobby Data</a></li>

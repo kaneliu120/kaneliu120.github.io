@@ -30,7 +30,7 @@
 <dl>
 <dt>Coverage</dt><dd>1688 Global wholesale product search, rankings, offer details and supplier profiles in English with USD pricing, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public 1688 Global wholesale product offer, with supplier details and prices where shown.</dd>
-<dt>Fields</dt><dd><code>offerId</code>, <code>title</code>, <code>sellerName</code>, <code>priceMin</code>, <code>priceText</code>, <code>priceCurrency</code>, <code>priceInCny</code>, <code>cnyToUsdRate</code>, <code>mainImage</code>, <code>galleryImages</code>, <code>imageCount</code>, <code>supplierLoginId</code>, <code>supplierMemberId</code>, <code>supplierTagAssetUrl</code> (168 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>offerId</code>, <code>title</code>, <code>priceMin</code>, <code>priceText</code>, <code>priceCurrency</code>, <code>priceInCny</code>, <code>mainImage</code>, <code>galleryImages</code>, <code>imageCount</code>, <code>supplierMemberId</code>, <code>supplierTagAssetUrl</code>, <code>sellingPoints</code>, <code>salesText</code> (168 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>Mode, Search keyword, Batch search keywords, Offer IDs, Product or shop URLs, Supplier member IDs; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/alibaba-1688-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/1688-product-search">Order dataset CSV on OpenData Shop →</a></p>
@@ -43,7 +43,7 @@
 <dl>
 <dt>Coverage</dt><dd>AliExpress products by keyword or id with prices, ratings, store and shipping, every SKU&#x27;s price and stock, and buyer reviews, in your ship-to country and currency.</dd>
 <dt>One row</dt><dd>For sourcing, dropshipping and price research.</dd>
-<dt>Fields</dt><dd><code>productId</code>, <code>title</code>, <code>url</code>, <code>price</code>, <code>originalPrice</code>, <code>currency</code>, <code>priceText</code>, <code>rating</code>, <code>soldText</code>, <code>soldCount</code>, <code>shipFrom</code>, <code>isChoice</code> (81 fields in total).</dd>
+<dt>Fields</dt><dd><code>productId</code>, <code>title</code>, <code>url</code>, <code>price</code>, <code>currency</code>, <code>priceText</code>, <code>rating</code>, <code>soldText</code>, <code>soldCount</code>, <code>shipFrom</code>, <code>isChoice</code> (81 fields in total); sample collected 2026-12-09.</dd>
 <dt>Inputs</dt><dd>Search keywords, Products, Categories, Images (search by image), Deals, Mode; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/aliexpress-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/aliexpress-search-list">Order dataset CSV on OpenData Shop →</a></p>
@@ -69,7 +69,7 @@
 <dl>
 <dt>Coverage</dt><dd>Amazon product search, ASIN details, offers, Best Sellers, New Releases and Movers across 23 marketplaces, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one product shown in public Amazon search results, with details to compare products and their search positions.</dd>
-<dt>Fields</dt><dd><code>market</code>, <code>marketName</code>, <code>marketHost</code>, <code>country</code>, <code>mode</code>, <code>kind</code>, <code>category</code>, <code>categoryTitle</code>, <code>categoryNodeId</code>, <code>categorySlug</code>, <code>absoluteRank</code>, <code>itemId</code>, <code>asin</code>, <code>title</code> (64 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>market</code>, <code>marketName</code>, <code>marketHost</code>, <code>country</code>, <code>mode</code>, <code>absoluteRank</code>, <code>itemId</code>, <code>asin</code>, <code>title</code>, <code>price</code>, <code>priceValue</code> (64 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Keywords, Detail URLs (for detail mode), ASINs, Collection mode, Market, Delivery postal / ZIP code; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/amazon-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/amazon-search-list">Order dataset CSV on OpenData Shop →</a></p>
@@ -82,7 +82,7 @@
 <dl>
 <dt>Coverage</dt><dd>ASOS fashion products, prices, size stock availability, categories and reviews across regional storefronts, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one product from public ASOS search results, with brands, colors and prices to compare.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>name</code>, <code>price</code>, <code>colour</code>, <code>colourWayId</code>, <code>brandName</code>, <code>hasVariantColours</code>, <code>hasMultiplePrices</code>, <code>groupId</code>, <code>productCode</code>, <code>productType</code>, <code>url</code>, <code>imageUrl</code>, <code>additionalImageUrls</code> (134 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>name</code>, <code>price</code>, <code>colour</code>, <code>colourWayId</code>, <code>brandName</code>, <code>hasVariantColours</code>, <code>hasMultiplePrices</code>, <code>productCode</code>, <code>productType</code>, <code>url</code>, <code>imageUrl</code>, <code>additionalImageUrls</code>, <code>videoUrl</code> (134 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>Mode, Search query, Product URL, Product URLs, Product ID, Colour way ID; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/asos-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/asos-price-list">Order dataset CSV on OpenData Shop →</a></p>
@@ -95,7 +95,7 @@
 <dl>
 <dt>Coverage</dt><dd>Best Buy US and Canada products by search or SKU with prices, discounts, ratings and specs, plus reviews, Q&amp;A, pickup availability and store locations.</dd>
 <dt>One row</dt><dd>Each row is one product from a public Best Buy search, read live when you order.</dd>
-<dt>Fields</dt><dd><code>sku</code>, <code>bsin</code>, <code>name</code>, <code>brand</code>, <code>modelNumber</code>, <code>productType</code>, <code>color</code>, <code>url</code>, <code>currency</code>, <code>price</code>, <code>regularPrice</code>, <code>savings</code> (100 fields in total).</dd>
+<dt>Fields</dt><dd><code>sku</code>, <code>bsin</code>, <code>name</code>, <code>brand</code>, <code>modelNumber</code>, <code>productType</code>, <code>color</code>, <code>url</code>, <code>currency</code>, <code>price</code>, <code>regularPrice</code>, <code>savings</code> (100 fields in total); sample collected 2026-12-09.</dd>
 <dt>Inputs</dt><dd>Search terms, Products, Categories, Deal lists, Store locations, Mode; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/bestbuy-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/bestbuy-search-list">Order dataset CSV on OpenData Shop →</a></p>
@@ -108,7 +108,7 @@
 <dl>
 <dt>Coverage</dt><dd>Cdiscount France products, prices, ratings, categories, marketplace sellers and optional offers, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Cdiscount product, with French prices and seller details to compare.</dd>
-<dt>Fields</dt><dd><code>sku</code>, <code>categoryId</code>, <code>url</code>, <code>title</code>, <code>price</code>, <code>currency</code>, <code>rating</code>, <code>reviewCount</code>, <code>mpos</code>, <code>offerId</code>, <code>sellerName</code>, <code>sellerId</code>, <code>sourceSurface</code>, <code>source</code> (104 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>sku</code>, <code>categoryId</code>, <code>url</code>, <code>title</code>, <code>price</code>, <code>currency</code>, <code>rating</code>, <code>reviewCount</code>, <code>mpos</code>, <code>offerId</code>, <code>browseCountry</code> (104 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>Mode, Keyword, Query (alias), Product URL, SKU, Category URL; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/cdiscount-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/cdiscount-price-list">Order dataset CSV on OpenData Shop →</a></p>
@@ -121,7 +121,7 @@
 <dl>
 <dt>Coverage</dt><dd>Costco products, prices, ratings, categories, reviews and warehouse locations across 8 markets, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one product from public Costco search results, with item numbers and prices to compare.</dd>
-<dt>Fields</dt><dd><code>itemId</code>, <code>sku</code>, <code>title</code>, <code>price</code>, <code>currency</code>, <code>rating</code>, <code>reviewCount</code>, <code>brand</code>, <code>availability</code>, <code>browseCountry</code>, <code>sourceSurface</code>, <code>url</code> (147 fields in total).</dd>
+<dt>Fields</dt><dd><code>itemId</code>, <code>sku</code>, <code>title</code>, <code>price</code>, <code>currency</code>, <code>rating</code>, <code>reviewCount</code>, <code>brand</code>, <code>browseCountry</code>, <code>url</code> (147 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Mode, Keyword, Product URL, Item ID, Category URL, Category slug; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/costco-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/costco-price-list">Order dataset CSV on OpenData Shop →</a></p>
@@ -134,7 +134,7 @@
 <dl>
 <dt>Coverage</dt><dd>Coupang Korea product offers, KRW prices, ratings, delivery badges, seller profiles and reviews, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one product shown in public Coupang South Korea search results, with prices and delivery details to compare.</dd>
-<dt>Fields</dt><dd><code>title</code>, <code>productId</code>, <code>url</code>, <code>price</code>, <code>currency</code>, <code>rating</code>, <code>reviewCount</code>, <code>imageUrl</code>, <code>deliveryPromise</code>, <code>isAd</code> (126 fields in total).</dd>
+<dt>Fields</dt><dd><code>title</code>, <code>productId</code>, <code>url</code>, <code>price</code>, <code>currency</code>, <code>rating</code>, <code>reviewCount</code>, <code>imageUrl</code>, <code>deliveryPromise</code>, <code>isAd</code> (126 fields in total); sample collected 2026-12-21.</dd>
 <dt>Inputs</dt><dd>Mode, Keyword, Product URL, Category URL, Brand shop URL, Campaign URL; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/coupang-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/coupang-price-list">Order dataset CSV on OpenData Shop →</a></p>
@@ -147,7 +147,7 @@
 <dl>
 <dt>Coverage</dt><dd>DealCatcher deals and coupons from its trending, newest and top lists, by search or by store: price, discount, code, expiry and store, with store profiles.</dd>
 <dt>One row</dt><dd>Each row is one deal or coupon from a public DealCatcher search, read live when you order.</dd>
-<dt>Fields</dt><dd><code>id</code>, <code>offerType</code>, <code>offerKind</code>, <code>title</code>, <code>couponCode</code>, <code>percentOff</code>, <code>price</code>, <code>originalPrice</code>, <code>freeShipping</code>, <code>sitewide</code>, <code>storeName</code>, <code>storeDomain</code> (81 fields in total).</dd>
+<dt>Fields</dt><dd><code>id</code>, <code>offerType</code>, <code>title</code>, <code>couponCode</code>, <code>percentOff</code>, <code>price</code>, <code>originalPrice</code>, <code>freeShipping</code>, <code>sitewide</code>, <code>storeName</code>, <code>storeDomain</code> (81 fields in total); sample collected 2026-12-09.</dd>
 <dt>Inputs</dt><dd>Deal feeds, Search terms, Categories, Stores, Links, Directories; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/dealcatcher-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/dealcatcher-deals">Order dataset CSV on OpenData Shop →</a></p>
@@ -173,7 +173,7 @@
 <dl>
 <dt>Coverage</dt><dd>Live eBay listings, prices, conditions, shipping and seller details across 17 country marketplaces, one row per listing.</dd>
 <dt>One row</dt><dd>Each row is one public eBay listing, with prices, condition and shipping details to compare.</dd>
-<dt>Fields</dt><dd><code>itemId</code>, <code>title</code>, <code>price</code>, <code>priceMax</code>, <code>priceIsRange</code>, <code>priceRaw</code>, <code>currency</code>, <code>condition</code>, <code>imageUrl</code>, <code>itemUrl</code>, <code>rating</code>, <code>reviewCount</code>, <code>shipping</code>, <code>shippingCost</code> (114 fields in total); sample collected 2026-11-25.</dd>
+<dt>Fields</dt><dd><code>itemId</code>, <code>title</code>, <code>price</code>, <code>priceIsRange</code>, <code>currency</code>, <code>condition</code>, <code>imageUrl</code>, <code>itemUrl</code>, <code>rating</code>, <code>reviewCount</code>, <code>shipping</code>, <code>shippingCost</code>, <code>shippingCurrency</code>, <code>freeShipping</code> (114 fields in total); sample collected 2026-11-25.</dd>
 <dt>Inputs</dt><dd>Collection mode, Search keyword, Seller username or store URL, Store slug, Multiple sellers or stores, Select a suggested seller; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/ebay-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/ebay-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -186,11 +186,11 @@
 <dl>
 <dt>Coverage</dt><dd>Etsy product listings, shops, categories, featured hubs and public reviews across ship-to markets, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Etsy listing, with prices, shop details and ratings to compare.</dd>
-<dt>Fields</dt><dd><code>title</code>, <code>name</code>, <code>listingId</code>, <code>url</code>, <code>price</code>, <code>salePrice</code>, <code>currency</code>, <code>reviewCount</code>, <code>imageUrl</code>, <code>shopUrl</code> (181 fields in total).</dd>
+<dt>Fields</dt><dd><code>title</code>, <code>name</code>, <code>listingId</code>, <code>url</code>, <code>price</code>, <code>salePrice</code>, <code>currency</code>, <code>reviewCount</code>, <code>imageUrl</code>, <code>shopUrl</code> (181 fields in total); sample pending (样本待补).</dd>
 <dt>Inputs</dt><dd>Mode, Search query, Search queries, Start URLs, Listing ID, Shop name; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/etsy-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/etsy-listings">Order dataset CSV on OpenData Shop →</a></p>
-<p class="ds-links"><a href="https://shop.opendata.best/products/etsy-listings">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/etsy-listings.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/etsy-scraper">Apify Actor <code>etsy-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-opendata-best-default/api/etsy-listings-shops-and-reviews">RapidAPI listing</a> · <a href="https://api.market/store/opendata-best/etsy-listings">API.market listing</a> · <a href="https://ai.opendata.best/s/etsy-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/etsy-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/etsy-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/etsy-com/">Wiki article</a></p>
+<p class="ds-links"><a href="https://shop.opendata.best/products/etsy-listings">Order as CSV or Excel on OpenData Shop</a> · <a href="https://apify.com/lentic_clockss/etsy-scraper">Apify Actor <code>etsy-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-opendata-best-default/api/etsy-listings-shops-and-reviews">RapidAPI listing</a> · <a href="https://api.market/store/opendata-best/etsy-listings">API.market listing</a> · <a href="https://ai.opendata.best/s/etsy-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/etsy-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/etsy-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/etsy-com/">Wiki article</a></p>
 <p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/etsy-com/mcp</code></p>
 </article>
 <article class="ds-card" id="goofish-listings">
@@ -199,7 +199,7 @@
 <dl>
 <dt>Coverage</dt><dd>Goofish (Xianyu) second-hand items by id or link with price, description, SKUs, images and want counts, channel feeds, and live listing counts for search keywords.</dd>
 <dt>One row</dt><dd>Each row is one listing from a Goofish (Xianyu) feed, read live when you order.</dd>
-<dt>Fields</dt><dd><code>itemId</code>, <code>title</code>, <code>price</code>, <code>priceText</code>, <code>originalPrice</code>, <code>currency</code>, <code>city</code>, <code>place</code>, <code>divisionCode</code>, <code>sellerNick</code>, <code>wantCount</code>, <code>popularityText</code> (130 fields in total).</dd>
+<dt>Fields</dt><dd><code>itemId</code>, <code>title</code>, <code>price</code>, <code>priceText</code>, <code>originalPrice</code>, <code>currency</code>, <code>city</code>, <code>place</code>, <code>divisionCode</code>, <code>wantCount</code>, <code>popularityText</code> (130 fields in total); sample collected 2026-12-09.</dd>
 <dt>Inputs</dt><dd>Channel feeds, Items, Sellers, Market size keywords, Catalogs, Mode; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/goofish-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/goofish-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -212,7 +212,7 @@
 <dl>
 <dt>Coverage</dt><dd>Home Depot Canada, Mexico and US products by search or id: price, rating, brand, model and availability, with optional reviews, customer questions and per-store stock rows.</dd>
 <dt>One row</dt><dd>Each row is one product from a public Home Depot search in the United States, Canada or Mexico, read live when you order.</dd>
-<dt>Fields</dt><dd><code>productId</code>, <code>name</code>, <code>brand</code>, <code>modelNumber</code>, <code>currency</code>, <code>price</code>, <code>onlineStockStatus</code>, <code>rating</code>, <code>reviewCount</code>, <code>url</code>, <code>market</code>, <code>searchQuery</code> (195 fields in total).</dd>
+<dt>Fields</dt><dd><code>productId</code>, <code>name</code>, <code>brand</code>, <code>modelNumber</code>, <code>currency</code>, <code>price</code>, <code>onlineStockStatus</code>, <code>rating</code>, <code>reviewCount</code>, <code>url</code>, <code>market</code> (195 fields in total); sample collected 2026-12-11.</dd>
 <dt>Inputs</dt><dd>Product links, Product ids, Searches, Category links, Category ids, Category tree; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/homedepot-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/homedepot-search-list">Order dataset CSV on OpenData Shop →</a></p>
@@ -225,7 +225,7 @@
 <dl>
 <dt>Coverage</dt><dd>IKEA products by search or item number in up to 20 countries: price, rating, measurements and stock, store stock and aisle locations, and store details.</dd>
 <dt>One row</dt><dd>Each row is one product from a public IKEA search, read live when you order.</dd>
-<dt>Fields</dt><dd><code>itemNo</code>, <code>name</code>, <code>description</code>, <code>color</code>, <code>currency</code>, <code>price</code>, <code>regularPrice</code>, <code>priceType</code>, <code>offer</code>, <code>badge</code>, <code>variantCount</code>, <code>rating</code> (229 fields in total).</dd>
+<dt>Fields</dt><dd><code>itemNo</code>, <code>name</code>, <code>description</code>, <code>color</code>, <code>currency</code>, <code>price</code>, <code>regularPrice</code>, <code>priceType</code>, <code>offer</code>, <code>badge</code>, <code>variantCount</code>, <code>rating</code> (229 fields in total); sample collected 2026-12-11.</dd>
 <dt>Inputs</dt><dd>Search words, Category links or IDs, Product links or item numbers, Store numbers, Catalogue sections, Mode; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/ikea-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/ikea-search-list">Order dataset CSV on OpenData Shop →</a></p>
@@ -264,7 +264,7 @@
 <dl>
 <dt>Coverage</dt><dd>Kickstarter projects by keyword, category or link: goal, pledged, backers, state, deadline, creator and location, with optional reward tiers, FAQs and creator updates.</dd>
 <dt>One row</dt><dd>Each row is one project from a public Kickstarter search, read live when you order.</dd>
-<dt>Fields</dt><dd><code>projectId</code>, <code>name</code>, <code>state</code>, <code>launchedAt</code>, <code>deadlineAt</code>, <code>backersCount</code>, <code>currency</code>, <code>goal</code>, <code>pledged</code>, <code>percentFunded</code>, <code>pledgedUsd</code>, <code>category</code> (134 fields in total).</dd>
+<dt>Fields</dt><dd><code>projectId</code>, <code>name</code>, <code>state</code>, <code>launchedAt</code>, <code>deadlineAt</code>, <code>backersCount</code>, <code>currency</code>, <code>goal</code>, <code>pledged</code>, <code>percentFunded</code>, <code>pledgedUsd</code>, <code>category</code> (134 fields in total); sample collected 2026-12-09.</dd>
 <dt>Inputs</dt><dd>Search terms, Categories, Project links, Mode, Narrow search terms to a category, Place; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/kickstarter-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/kickstarter-projects">Order dataset CSV on OpenData Shop →</a></p>
@@ -277,11 +277,11 @@
 <dl>
 <dt>Coverage</dt><dd>Lazada products, prices, ratings, reviews and seller catalogs across Singapore, Malaysia, Philippines, Thailand, Vietnam and Indonesia, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one product shown in Lazada search results, with prices and reviews to compare.</dd>
-<dt>Fields</dt><dd><code>market</code>, <code>title</code>, <code>price</code>, <code>originalPrice</code>, <code>discount</code>, <code>currencyCode</code>, <code>ratingScore</code> (110 fields in total).</dd>
+<dt>Fields</dt><dd><code>market</code>, <code>title</code>, <code>price</code>, <code>originalPrice</code>, <code>discount</code>, <code>currencyCode</code>, <code>ratingScore</code> (110 fields in total); sample pending (样本待补).</dd>
 <dt>Inputs</dt><dd>Keywords, Seller keys, Market, Markets (multi-market), Pages per keyword, Minimum items per page; row limit per input via <code>maxItems</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/lazada-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/lazada-search-list">Order dataset CSV on OpenData Shop →</a></p>
-<p class="ds-links"><a href="https://shop.opendata.best/products/lazada-search-list">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/lazada-search-list.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/lazada-ph-search-results-collector">Apify Actor <code>lazada-ph-search-results-collector</code></a> · <a href="https://rapidapi.com/opendata-best-opendata-best-default/api/lazada-southeast-asia-products-and-shops">RapidAPI listing</a> · <a href="https://api.market/store/opendata-best/lazada-sea">API.market listing</a> · <a href="https://ai.opendata.best/s/lazada-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/lazada-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/lazada-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/lazada-com/">Wiki article</a></p>
+<p class="ds-links"><a href="https://shop.opendata.best/products/lazada-search-list">Order as CSV or Excel on OpenData Shop</a> · <a href="https://apify.com/lentic_clockss/lazada-ph-search-results-collector">Apify Actor <code>lazada-ph-search-results-collector</code></a> · <a href="https://rapidapi.com/opendata-best-opendata-best-default/api/lazada-southeast-asia-products-and-shops">RapidAPI listing</a> · <a href="https://api.market/store/opendata-best/lazada-sea">API.market listing</a> · <a href="https://ai.opendata.best/s/lazada-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/lazada-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/lazada-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/lazada-com/">Wiki article</a></p>
 <p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/lazada-com/mcp</code></p>
 </article>
 <article class="ds-card" id="leboncoin-listings">
@@ -290,7 +290,7 @@
 <dl>
 <dt>Coverage</dt><dd>Leboncoin classified ads in France by search or ad link: price, category, attributes, city and department, photos and date. Private sellers&#x27; names and contacts are left out.</dd>
 <dt>One row</dt><dd>Each row is one ad from a public Leboncoin search in France, read live when you order.</dd>
-<dt>Fields</dt><dd><code>listId</code>, <code>title</code>, <code>categoryName</code>, <code>price</code>, <code>currency</code>, <code>city</code>, <code>zipcode</code>, <code>departmentName</code>, <code>regionName</code>, <code>sellerType</code>, <code>firstPublicationDate</code>, <code>imageCount</code> (95 fields in total).</dd>
+<dt>Fields</dt><dd><code>listId</code>, <code>title</code>, <code>categoryName</code>, <code>price</code>, <code>currency</code>, <code>city</code>, <code>zipcode</code>, <code>departmentName</code>, <code>regionName</code>, <code>sellerType</code>, <code>firstPublicationDate</code>, <code>imageCount</code> (95 fields in total); sample collected 2026-12-11.</dd>
 <dt>Inputs</dt><dd>Search words, Search links, Ad links, Sellers, Reference data, Mode; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/leboncoin-fr/">View full product specification →</a> · <a href="https://shop.opendata.best/products/leboncoin-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -303,7 +303,7 @@
 <dl>
 <dt>Coverage</dt><dd>Mercado Libre and Mercado Livre official stores, storefronts, seller profiles, landings and categories across 18 Latin American markets, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Mercado Libre product shown on your chosen page.</dd>
-<dt>Fields</dt><dd><code>siteId</code>, <code>countrySite</code>, <code>item_id</code>, <code>product_id</code>, <code>user_product_id</code>, <code>title</code>, <code>currency</code>, <code>price</code>, <code>previous_price</code>, <code>discount_label</code>, <code>installments_text</code>, <code>shipping_text</code>, <code>seller_text</code>, <code>rating_alt_text</code> (55 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>siteId</code>, <code>countrySite</code>, <code>item_id</code>, <code>title</code>, <code>currency</code>, <code>price</code>, <code>shipping_text</code>, <code>permalink</code>, <code>position</code>, <code>scrapedAt</code> (55 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>Mode, Country site, Store URL name, Seller nickname, Storefront identifier, Category slug; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/mercadolibre-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/mercadolibre-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -316,7 +316,7 @@
 <dl>
 <dt>Coverage</dt><dd>Mercari Japan listings, JPY prices, images, item details, seller profiles, categories and search facets, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Mercari Japan item, with prices and details to compare new and used goods.</dd>
-<dt>Fields</dt><dd><code>title</code>, <code>name</code>, <code>itemId</code>, <code>url</code>, <code>price</code>, <code>currency</code>, <code>listingType</code>, <code>brand</code>, <code>sellerName</code>, <code>imageUrl</code> (29 fields in total).</dd>
+<dt>Fields</dt><dd><code>title</code>, <code>name</code>, <code>itemId</code>, <code>url</code>, <code>price</code>, <code>currency</code>, <code>brand</code>, <code>sku</code>, <code>country</code>, <code>created</code> (29 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Mode, Search keyword, Search queries, Start URLs, Item ID, Seller / user ID; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/mercari-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/mercari-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -329,7 +329,7 @@
 <dl>
 <dt>Coverage</dt><dd>Nike products by search, style colour or link in the chosen storefront: price, discount, colours and sizes with stock, plus upcoming SNKRS launches.</dd>
 <dt>One row</dt><dd>Each row is one product from a public Nike.com search, read live when you order.</dd>
-<dt>Fields</dt><dd><code>styleColor</code>, <code>title</code>, <code>subtitle</code>, <code>colorDescription</code>, <code>color</code>, <code>currency</code>, <code>price</code>, <code>fullPrice</code>, <code>discountPercent</code>, <code>onSale</code>, <code>badge</code>, <code>promotion</code> (164 fields in total).</dd>
+<dt>Fields</dt><dd><code>styleColor</code>, <code>title</code>, <code>subtitle</code>, <code>colorDescription</code>, <code>color</code>, <code>currency</code>, <code>price</code>, <code>fullPrice</code>, <code>discountPercent</code>, <code>onSale</code>, <code>promotion</code> (164 fields in total); sample collected 2026-12-11.</dd>
 <dt>Inputs</dt><dd>Searches, Categories, Links, Style colours, SNKRS launch markets, Nike stores; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/nike-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/nike-search-list">Order dataset CSV on OpenData Shop →</a></p>
@@ -342,7 +342,7 @@
 <dl>
 <dt>Coverage</dt><dd>Public OLX Brazil ads, vehicle specs, property listings and official-store inventory with BRL prices and locations, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public OLX Brazil classified ad for your Search words.</dd>
-<dt>Fields</dt><dd><code>listId</code>, <code>subject</code>, <code>price</code>, <code>currency</code>, <code>city</code>, <code>uf</code>, <code>ddd</code>, <code>categoryName</code>, <code>seller</code>, <code>professionalAd</code>, <code>phoneExist</code>, <code>maskedPhone</code>, <code>url</code> (91 fields in total).</dd>
+<dt>Fields</dt><dd><code>listId</code>, <code>subject</code>, <code>price</code>, <code>currency</code>, <code>city</code>, <code>uf</code>, <code>ddd</code>, <code>categoryName</code>, <code>professionalAd</code>, <code>url</code> (91 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Search query, Search type, Detail URLs, Detail list IDs, Official-store slug, Category slug; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/olx-com-br/">View full product specification →</a> · <a href="https://shop.opendata.best/products/olx-brazil-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -355,11 +355,11 @@
 <dl>
 <dt>Coverage</dt><dd>Rakuten Ichiba Japan products, JPY prices, shop details, category rankings, taxonomy and reviews, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one product shown in public Rakuten Ichiba Japan search results, with its yen price and review count.</dd>
-<dt>Fields</dt><dd><code>title</code>, <code>name</code>, <code>itemId</code>, <code>url</code>, <code>price</code>, <code>currency</code>, <code>country</code>, <code>reviewCount</code>, <code>imageUrl</code>, <code>categoryId</code> (108 fields in total).</dd>
+<dt>Fields</dt><dd><code>title</code>, <code>name</code>, <code>itemId</code>, <code>url</code>, <code>price</code>, <code>currency</code>, <code>country</code>, <code>reviewCount</code>, <code>imageUrl</code> (108 fields in total); sample pending (样本待补).</dd>
 <dt>Inputs</dt><dd>Mode, Market, Search keyword, Search queries, Start URLs, Item URL; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/rakuten-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/rakuten-listings">Order dataset CSV on OpenData Shop →</a></p>
-<p class="ds-links"><a href="https://shop.opendata.best/products/rakuten-listings">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/rakuten-listings.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/rakuten-scraper">Apify Actor <code>rakuten-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-opendata-best-default/api/rakuten-japan-products-shops-and-rankings">RapidAPI listing</a> · <a href="https://api.market/store/opendata-best/rakuten-japan">API.market listing</a> · <a href="https://ai.opendata.best/s/rakuten-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/rakuten-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/rakuten-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/rakuten-com/">Wiki article</a></p>
+<p class="ds-links"><a href="https://shop.opendata.best/products/rakuten-listings">Order as CSV or Excel on OpenData Shop</a> · <a href="https://apify.com/lentic_clockss/rakuten-scraper">Apify Actor <code>rakuten-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-opendata-best-default/api/rakuten-japan-products-shops-and-rankings">RapidAPI listing</a> · <a href="https://api.market/store/opendata-best/rakuten-japan">API.market listing</a> · <a href="https://ai.opendata.best/s/rakuten-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/rakuten-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/rakuten-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/rakuten-com/">Wiki article</a></p>
 <p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/rakuten-com/mcp</code></p>
 </article>
 <article class="ds-card" id="shein-price-list">
@@ -368,7 +368,7 @@
 <dl>
 <dt>Coverage</dt><dd>SHEIN products, prices, images, sizes, colors, ratings and trending collections across regional storefronts, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one product shown in public SHEIN search results for your Search words.</dd>
-<dt>Fields</dt><dd><code>title</code>, <code>goodsId</code>, <code>url</code>, <code>productUrl</code>, <code>salePrice</code>, <code>currency</code>, <code>reviewCount</code>, <code>catId</code>, <code>id</code>, <code>productRelationId</code> (92 fields in total).</dd>
+<dt>Fields</dt><dd><code>title</code>, <code>goodsId</code>, <code>url</code>, <code>productUrl</code>, <code>salePrice</code>, <code>currency</code>, <code>catId</code>, <code>id</code>, <code>productRelationId</code>, <code>type</code> (92 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Mode, Search query, Keywords (batch), Keyword (alias), Product URL, Product URLs (batch); row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/shein-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/shein-price-list">Order dataset CSV on OpenData Shop →</a></p>
@@ -381,7 +381,7 @@
 <dl>
 <dt>Coverage</dt><dd>TikTok Shop products by keyword, category, product or shop in 10 storefronts: title, sale and original price, discount, rating, sold count, shop and link.</dd>
 <dt>One row</dt><dd>Each row is one public TikTok Shop product for the Search words and TikTok Shop country you choose.</dd>
-<dt>Fields</dt><dd><code>type</code>, <code>source</code>, <code>mode</code>, <code>region</code>, <code>currency</code>, <code>productId</code>, <code>title</code>, <code>url</code>, <code>image</code>, <code>salePrice</code>, <code>price</code>, <code>originPrice</code>, <code>discount</code>, <code>currencySymbol</code> (103 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>type</code>, <code>mode</code>, <code>region</code>, <code>currency</code>, <code>productId</code>, <code>title</code>, <code>url</code>, <code>image</code>, <code>salePrice</code>, <code>price</code>, <code>originPrice</code>, <code>discount</code>, <code>currencySymbol</code>, <code>rating</code> (103 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Collection mode, Search query, Keywords (batch), Keyword (alias), Category URL, Product URL; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/tiktok-shop-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/tiktok-shop-products">Order dataset CSV on OpenData Shop →</a></p>
@@ -394,11 +394,11 @@
 <dl>
 <dt>Coverage</dt><dd>Shopee search suggestions, discover-feed listings, products and shop profiles across 11 regional markets, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Shopee product related to your Product search words.</dd>
-<dt>Fields</dt><dd><code>title</code>, <code>price</code>, <code>currency</code>, <code>country</code>, <code>location</code>, <code>item_id</code>, <code>product_id</code>, <code>shop_id</code>, <code>product_url</code>, <code>source_url</code> (143 fields in total).</dd>
+<dt>Fields</dt><dd><code>title</code>, <code>price</code>, <code>currency</code>, <code>country</code>, <code>location</code>, <code>item_id</code>, <code>product_id</code>, <code>shop_id</code>, <code>product_url</code>, <code>source_url</code> (143 fields in total); sample pending (样本待补).</dd>
 <dt>Inputs</dt><dd>Fetch mode, Keyword, Keywords, Shopee product URL, Shopee shop URL, Item ID.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/shopee-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/shopee-search-list">Order dataset CSV on OpenData Shop →</a></p>
-<p class="ds-links"><a href="https://shop.opendata.best/products/shopee-search-list">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/shopee-search-list.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/shopee-search-scraper">Apify Actor <code>shopee-search-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-opendata-best-default/api/shopee-regional-products-suggestions-and-shops">RapidAPI listing</a> · <a href="https://api.market/store/opendata-best/shopee-products">API.market listing</a> · <a href="https://ai.opendata.best/s/shopee-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/shopee-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/shopee-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/shopee-com/">Wiki article</a></p>
+<p class="ds-links"><a href="https://shop.opendata.best/products/shopee-search-list">Order as CSV or Excel on OpenData Shop</a> · <a href="https://apify.com/lentic_clockss/shopee-search-scraper">Apify Actor <code>shopee-search-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-opendata-best-default/api/shopee-regional-products-suggestions-and-shops">RapidAPI listing</a> · <a href="https://api.market/store/opendata-best/shopee-products">API.market listing</a> · <a href="https://ai.opendata.best/s/shopee-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/shopee-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/shopee-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/shopee-com/">Wiki article</a></p>
 <p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/shopee-com/mcp</code></p>
 </article>
 <article class="ds-card" id="shopify-search-list">
@@ -407,7 +407,7 @@
 <dl>
 <dt>Coverage</dt><dd>Products of any Shopify store by link, plus product search across Shopify stores: price range, variants, stock, store and rating, by product id too.</dd>
 <dt>One row</dt><dd>Each row is one product from the public Shop catalog of Shopify stores, read live when you order.</dd>
-<dt>Fields</dt><dd><code>title</code>, <code>sellerName</code>, <code>storeDomain</code>, <code>currency</code>, <code>minPrice</code>, <code>maxPrice</code>, <code>variantsTotal</code>, <code>url</code>, <code>handle</code>, <code>searchQuery</code> (284 fields in total).</dd>
+<dt>Fields</dt><dd><code>title</code>, <code>storeDomain</code>, <code>currency</code>, <code>minPrice</code>, <code>maxPrice</code>, <code>variantsTotal</code>, <code>url</code>, <code>handle</code>, <code>id</code>, <code>description</code> (284 fields in total); sample collected 2026-12-11.</dd>
 <dt>Inputs</dt><dd>Searches, Links, Product ids, Shops, Shop app lists, Questions to a store; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/shopify-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/shopify-search-list">Order dataset CSV on OpenData Shop →</a></p>
@@ -420,7 +420,7 @@
 <dl>
 <dt>Coverage</dt><dd>Taobao products from world.taobao.com by category, product or shop: price, sales, seller and shop ratings, in the market and currency you choose.</dd>
 <dt>One row</dt><dd>Each row is one product from a public Taobao category page on the overseas site, read live when you order.</dd>
-<dt>Fields</dt><dd><code>itemId</code>, <code>title</code>, <code>priceCurrency</code>, <code>price</code>, <code>promotionLabel</code>, <code>priceHkd</code>, <code>priceTwd</code>, <code>shopName</code>, <code>descriptionScore</code>, <code>url</code>, <code>categoryId</code>, <code>categoryQuery</code> (99 fields in total).</dd>
+<dt>Fields</dt><dd><code>itemId</code>, <code>title</code>, <code>priceCurrency</code>, <code>price</code>, <code>promotionLabel</code>, <code>priceHkd</code>, <code>priceTwd</code>, <code>shopName</code>, <code>descriptionScore</code>, <code>url</code>, <code>categoryId</code> (99 fields in total); sample collected 2026-12-11.</dd>
 <dt>Inputs</dt><dd>Category IDs, Category links, Product keys, Product links, Shop IDs, Shop links; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/taobao-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/taobao-category-list">Order dataset CSV on OpenData Shop →</a></p>
@@ -433,11 +433,11 @@
 <dl>
 <dt>Coverage</dt><dd>Target.com US product search, prices, availability, reviews, questions, store locations and weekly ad promotions, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one product shown in public Target search results for the Product to search for you enter.</dd>
-<dt>Fields</dt><dd><code>title</code>, <code>storeId</code>, <code>tcin</code>, <code>dpci</code>, <code>url</code>, <code>productUrl</code>, <code>price</code>, <code>currency</code>, <code>brand</code>, <code>rating</code> (158 fields in total).</dd>
+<dt>Fields</dt><dd><code>title</code>, <code>storeId</code>, <code>tcin</code>, <code>dpci</code>, <code>url</code>, <code>productUrl</code>, <code>price</code>, <code>currency</code>, <code>brand</code>, <code>rating</code> (158 fields in total); sample pending (样本待补).</dd>
 <dt>Inputs</dt><dd>Keyword, Product URL, Category/Brand URL, TCIN, TCINs, Category ID; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/target-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/target-price-list">Order dataset CSV on OpenData Shop →</a></p>
-<p class="ds-links"><a href="https://shop.opendata.best/products/target-price-list">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/target-price-list.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/target-scraper">Apify Actor <code>target-scraper</code></a> · <a href="https://ai.opendata.best/s/target-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://agensi.opendata.best/s/target-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/target-com/">Wiki article</a></p>
+<p class="ds-links"><a href="https://shop.opendata.best/products/target-price-list">Order as CSV or Excel on OpenData Shop</a> · <a href="https://apify.com/lentic_clockss/target-scraper">Apify Actor <code>target-scraper</code></a> · <a href="https://ai.opendata.best/s/target-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://agensi.opendata.best/s/target-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/target-com/">Wiki article</a></p>
 <p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/target-com/mcp</code></p>
 </article>
 <article class="ds-card" id="temu-price-list">
@@ -446,11 +446,11 @@
 <dl>
 <dt>Coverage</dt><dd>Temu product listings, prices, ratings, sold counts, images and SKU variants across regional storefronts, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Temu product link found through web search for the Product to search for and Temu country site you choose.</dd>
-<dt>Fields</dt><dd><code>title</code>, <code>goodsId</code>, <code>url</code>, <code>productUrl</code>, <code>salePrice</code>, <code>currency</code>, <code>id</code>, <code>retailPrice</code>, <code>ratingValue</code>, <code>mode</code> (76 fields in total).</dd>
+<dt>Fields</dt><dd><code>title</code>, <code>goodsId</code>, <code>url</code>, <code>productUrl</code>, <code>salePrice</code>, <code>currency</code>, <code>id</code>, <code>retailPrice</code>, <code>ratingValue</code>, <code>mode</code> (76 fields in total); sample pending (样本待补).</dd>
 <dt>Inputs</dt><dd>Mode, Product URL, Goods IDs (batch), Goods ID, Keywords (batch), Search query; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/temu-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/temu-price-list">Order dataset CSV on OpenData Shop →</a></p>
-<p class="ds-links"><a href="https://shop.opendata.best/products/temu-price-list">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/temu-price-list.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/temu-scraper">Apify Actor <code>temu-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-opendata-best-default/api/temu-regional-products-prices-and-variants">RapidAPI listing</a> · <a href="https://api.market/store/opendata-best/temu-products">API.market listing</a> · <a href="https://ai.opendata.best/s/temu-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://agensi.opendata.best/s/temu-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/temu-com/">Wiki article</a></p>
+<p class="ds-links"><a href="https://shop.opendata.best/products/temu-price-list">Order as CSV or Excel on OpenData Shop</a> · <a href="https://apify.com/lentic_clockss/temu-scraper">Apify Actor <code>temu-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-opendata-best-default/api/temu-regional-products-prices-and-variants">RapidAPI listing</a> · <a href="https://api.market/store/opendata-best/temu-products">API.market listing</a> · <a href="https://ai.opendata.best/s/temu-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://agensi.opendata.best/s/temu-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/temu-com/">Wiki article</a></p>
 <p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/temu-com/mcp</code></p>
 </article>
 <article class="ds-card" id="vinted-listings">
@@ -459,7 +459,7 @@
 <dl>
 <dt>Coverage</dt><dd>Vinted second-hand items by search or link in 8 European markets: price, brand, size, condition, photos and favourites. Private sellers&#x27; contacts are masked.</dd>
 <dt>One row</dt><dd>Each row is one second-hand item from a public Vinted catalog search, read live when you order.</dd>
-<dt>Fields</dt><dd><code>itemId</code>, <code>title</code>, <code>brand</code>, <code>size</code>, <code>condition</code>, <code>price</code>, <code>currency</code>, <code>serviceFee</code>, <code>totalPrice</code>, <code>favouriteCount</code>, <code>sellerIsBusiness</code>, <code>market</code> (145 fields in total).</dd>
+<dt>Fields</dt><dd><code>itemId</code>, <code>title</code>, <code>brand</code>, <code>size</code>, <code>condition</code>, <code>price</code>, <code>currency</code>, <code>serviceFee</code>, <code>totalPrice</code>, <code>favouriteCount</code>, <code>sellerIsBusiness</code>, <code>market</code> (145 fields in total); sample collected 2026-12-11.</dd>
 <dt>Inputs</dt><dd>Search words, Catalog or brand links, Item links, Filter options, Search inside a filter, Sitemap sections; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/vinted-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/vinted-listings">Order dataset CSV on OpenData Shop →</a></p>
@@ -472,7 +472,7 @@
 <dl>
 <dt>Coverage</dt><dd>Walmart products, prices, offers, variants, categories and reviews for the US, Canada and Mexico, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one product shown in public Walmart search results for your Search words.</dd>
-<dt>Fields</dt><dd><code>name</code>, <code>usItemId</code>, <code>productUrl</code>, <code>canonicalUrl</code>, <code>price</code>, <code>priceString</code>, <code>currency</code>, <code>brand</code>, <code>sellerName</code>, <code>averageRating</code> (130 fields in total).</dd>
+<dt>Fields</dt><dd><code>name</code>, <code>usItemId</code>, <code>productUrl</code>, <code>canonicalUrl</code>, <code>price</code>, <code>currency</code>, <code>averageRating</code>, <code>type</code>, <code>mode</code>, <code>offerId</code> (130 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Mode, Keywords, Keyword, Product URLs, US Item IDs, Seller storefront URLs; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/walmart-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/walmart-price-list">Order dataset CSV on OpenData Shop →</a></p>
@@ -485,7 +485,7 @@
 <dl>
 <dt>Coverage</dt><dd>Watsons products, guest prices, reviews, categories, brands and physical store directories across 9 APAC and Turkey markets, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one product shown in public Watsons search results for your Search words.</dd>
-<dt>Fields</dt><dd><code>title</code>, <code>name</code>, <code>url</code>, <code>price</code>, <code>currency</code>, <code>brand</code>, <code>averageRating</code>, <code>reviewCount</code>, <code>siteId</code>, <code>uid</code> (117 fields in total).</dd>
+<dt>Fields</dt><dd><code>title</code>, <code>name</code>, <code>url</code>, <code>price</code>, <code>currency</code>, <code>brand</code>, <code>averageRating</code>, <code>reviewCount</code>, <code>siteId</code>, <code>uid</code> (117 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Mode, Keyword, Search queries, Start URLs, Category code, Product code; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/watsons-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/watsons-price-list">Order dataset CSV on OpenData Shop →</a></p>
@@ -498,7 +498,7 @@
 <dl>
 <dt>Coverage</dt><dd>Whatnot live-shopping product search with prices, auction or buy-it-now format and seller, full listings by id, and live show details with viewers and start time.</dd>
 <dt>One row</dt><dd>Each row is one listing from a public Whatnot product search, read live when you order.</dd>
-<dt>Fields</dt><dd><code>listingId</code>, <code>title</code>, <code>status</code>, <code>transactionType</code>, <code>price</code>, <code>currency</code>, <code>quantity</code>, <code>isLive</code>, <code>imageCount</code>, <code>sellerRating</code>, <code>sellerReviewCount</code>, <code>url</code> (212 fields in total).</dd>
+<dt>Fields</dt><dd><code>listingId</code>, <code>title</code>, <code>status</code>, <code>transactionType</code>, <code>price</code>, <code>currency</code>, <code>quantity</code>, <code>isLive</code>, <code>imageCount</code>, <code>sellerRating</code>, <code>url</code> (212 fields in total); sample collected 2026-12-11.</dd>
 <dt>Inputs</dt><dd>Searches, Links, Listing ids, Sellers, Shows, Show categories; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/whatnot-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/whatnot-listings">Order dataset CSV on OpenData Shop →</a></p>

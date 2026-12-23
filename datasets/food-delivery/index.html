@@ -30,7 +30,7 @@
 <dl>
 <dt>Coverage</dt><dd>Deliveroo restaurant listings, menu items, prices, delivery times and reviews across 11 markets, one row per entity.</dd>
 <dt>One row</dt><dd>Each row describes a Deliveroo restaurant or menu dish, with dish prices to compare.</dd>
-<dt>Fields</dt><dd><code>itemType</code>, <code>drnId</code>, <code>uuid</code>, <code>title</code>, <code>name</code>, <code>uname</code>, <code>menuId</code>, <code>brandDrnId</code>, <code>url</code>, <code>currencyCode</code>, <code>currencySymbol</code>, <code>menuDisabled</code>, <code>deliversToCustomerLocation</code>, <code>fulfillmentType</code> (146 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>itemType</code>, <code>drnId</code>, <code>uuid</code>, <code>title</code>, <code>name</code>, <code>uname</code>, <code>menuId</code>, <code>brandDrnId</code>, <code>url</code>, <code>currencyCode</code>, <code>currencySymbol</code>, <code>menuDisabled</code>, <code>fulfillmentType</code>, <code>branchType</code> (146 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>Mode, Start URLs, Menu URL, Search queries, Search query, Restaurant slug; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/deliveroo-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/deliveroo-menus">Order dataset CSV on OpenData Shop →</a></p>
@@ -43,7 +43,7 @@
 <dl>
 <dt>Coverage</dt><dd>DoorDash restaurant listings, store details, menus, reviews and retail products across the US, Canada, Australia and New Zealand, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public DoorDash restaurant, with ratings and delivery details to compare.</dd>
-<dt>Fields</dt><dd><code>name</code>, <code>storeId</code>, <code>url</code>, <code>address</code>, <code>regionId</code>, <code>priceRange</code>, <code>aggregateRating</code>, <code>image</code>, <code>cuisines</code>, <code>geo</code> (172 fields in total).</dd>
+<dt>Fields</dt><dd><code>name</code>, <code>storeId</code>, <code>url</code>, <code>priceRange</code>, <code>aggregateRating</code>, <code>image</code>, <code>geo</code>, <code>itemType</code>, <code>deliveryFee</code>, <code>etaText</code> (172 fields in total); sample collected 2026-12-15.</dd>
 <dt>Inputs</dt><dd>Mode, Start URLs, Store URL, Store ID, Search query, Cuisine slug; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/doordash-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/doordash-menus">Order dataset CSV on OpenData Shop →</a></p>
@@ -82,11 +82,11 @@
 <dl>
 <dt>Coverage</dt><dd>GrabFood restaurants, menus and GrabMart grocery products across eight Southeast Asian markets, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one GrabFood restaurant or GrabMart shop, with delivery details to compare.</dd>
-<dt>Fields</dt><dd><code>title</code>, <code>name</code>, <code>productId</code>, <code>url</code>, <code>price</code>, <code>id</code>, <code>merchantId</code>, <code>businessType</code>, <code>countryCode</code>, <code>itemType</code> (199 fields in total).</dd>
+<dt>Fields</dt><dd><code>title</code>, <code>name</code>, <code>productId</code>, <code>url</code>, <code>price</code>, <code>id</code>, <code>merchantId</code>, <code>businessType</code>, <code>countryCode</code>, <code>itemType</code> (199 fields in total); sample pending (样本待补).</dd>
 <dt>Inputs</dt><dd>Mode, Country, Keyword, Start URLs, Restaurant URL, Merchant ID; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/grab-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/grab-menus">Order dataset CSV on OpenData Shop →</a></p>
-<p class="ds-links"><a href="https://shop.opendata.best/products/grab-menus">Order as CSV or Excel on OpenData Shop</a> · <a href="https://shop.opendata.best/samples/grab-menus.csv">Free sample CSV</a> · <a href="https://apify.com/lentic_clockss/grab-scraper">Apify Actor <code>grab-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-food-delivery-data/api/grabfood-menus-and-grabmart-catalog">RapidAPI listing</a> · <a href="https://api.market/store/opendata-best/grab-food-mart">API.market listing</a> · <a href="https://ai.opendata.best/s/grab-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/grab-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/grab-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/grab-com/">Wiki article</a></p>
+<p class="ds-links"><a href="https://shop.opendata.best/products/grab-menus">Order as CSV or Excel on OpenData Shop</a> · <a href="https://apify.com/lentic_clockss/grab-scraper">Apify Actor <code>grab-scraper</code></a> · <a href="https://rapidapi.com/opendata-best-food-delivery-data/api/grabfood-menus-and-grabmart-catalog">RapidAPI listing</a> · <a href="https://api.market/store/opendata-best/grab-food-mart">API.market listing</a> · <a href="https://ai.opendata.best/s/grab-com/openapi.json">MCP gateway OpenAPI</a> · <a href="https://x402.opendata.best/s/grab-com/openapi.json">x402 OpenAPI</a> · <a href="https://agensi.opendata.best/s/grab-com/openapi.json">Agensi OpenAPI</a> · <a href="/wiki/actors/grab-com/">Wiki article</a></p>
 <p class="ds-mcp">MCP endpoint for this source: <code>https://ai.opendata.best/s/grab-com/mcp</code></p>
 </article>
 <article class="ds-card" id="ifood-menus">
@@ -95,7 +95,7 @@
 <dl>
 <dt>Coverage</dt><dd>Public iFood (Brazil) restaurants, grocery stores, menu items and reviews, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public iFood restaurant, with a name and reference number to compare places.</dd>
-<dt>Fields</dt><dd><code>itemType</code>, <code>merchantUuid</code>, <code>name</code>, <code>title</code>, <code>citySlug</code>, <code>country</code>, <code>source</code>, <code>imageUrl</code>, <code>intentionLabel</code>, <code>intentionType</code>, <code>displayLabel</code>, <code>url</code>, <code>slug</code>, <code>userRating</code> (132 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>itemType</code>, <code>merchantUuid</code>, <code>name</code>, <code>title</code>, <code>citySlug</code>, <code>country</code>, <code>imageUrl</code>, <code>intentionLabel</code>, <code>intentionType</code>, <code>displayLabel</code>, <code>url</code>, <code>slug</code>, <code>userRating</code>, <code>priceRange</code> (132 fields in total); sample collected 2026-12-01.</dd>
 <dt>Inputs</dt><dd>Mode, Start URLs, Merchant URL, City slug, Search term, Category / search vertical; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/ifood-com-br/">View full product specification →</a> · <a href="https://shop.opendata.best/products/ifood-menus">Order dataset CSV on OpenData Shop →</a></p>
@@ -108,7 +108,7 @@
 <dl>
 <dt>Coverage</dt><dd>PedidosYa restaurant listings, ratings, delivery fees, categories and menu prices across 15 Latin American markets, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public PedidosYa restaurant, with ratings and delivery details to compare.</dd>
-<dt>Fields</dt><dd><code>itemType</code>, <code>market</code>, <code>partnerId</code>, <code>vendorCode</code>, <code>id</code>, <code>name</code>, <code>title</code>, <code>url</code>, <code>logo</code>, <code>foodImage</code>, <code>citySlug</code>, <code>rating</code>, <code>ratingCount</code>, <code>deliveryPrice</code> (108 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>itemType</code>, <code>market</code>, <code>partnerId</code>, <code>vendorCode</code>, <code>id</code>, <code>name</code>, <code>title</code>, <code>url</code>, <code>logo</code>, <code>foodImage</code>, <code>citySlug</code>, <code>rating</code>, <code>ratingCount</code>, <code>deliveryPrice</code> (108 fields in total); sample collected 2026-12-01.</dd>
 <dt>Inputs</dt><dd>Mode, Market, Start URLs, Restaurant URL, Partner / vendor id, Vendor slug; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/pedidosya-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/pedidosya-menus">Order dataset CSV on OpenData Shop →</a></p>
@@ -121,7 +121,7 @@
 <dl>
 <dt>Coverage</dt><dd>Rappi restaurants, menu items, grocery stores, products and brand locations across nine Latin American markets, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one Rappi store matching your Search words, Rappi country site and City choices.</dd>
-<dt>Fields</dt><dd><code>type</code>, <code>country</code>, <code>storeId</code>, <code>brandId</code>, <code>name</code>, <code>slug</code>, <code>url</code>, <code>logo</code>, <code>image</code>, <code>rating</code>, <code>reviewAmount</code>, <code>eta</code>, <code>deliveryCost</code>, <code>hasFreeShipping</code> (101 fields in total); sample collected 2026-11-27.</dd>
+<dt>Fields</dt><dd><code>type</code>, <code>country</code>, <code>storeId</code>, <code>name</code>, <code>slug</code>, <code>url</code>, <code>image</code>, <code>rating</code>, <code>reviewAmount</code>, <code>eta</code>, <code>deliveryCost</code>, <code>hasFreeShipping</code>, <code>promotionText</code>, <code>status</code> (101 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Mode, Start URLs, Store URL, Store ID, Search query, City slug; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/rappi-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/rappi-menus">Order dataset CSV on OpenData Shop →</a></p>
@@ -134,7 +134,7 @@
 <dl>
 <dt>Coverage</dt><dd>Talabat restaurants, merchant profiles, menu items, promotions and delivery areas across nine Middle East markets, one row per entity.</dd>
 <dt>One row</dt><dd>Each row describes a Talabat restaurant or one of its dishes for the Talabat delivery area page you paste.</dd>
-<dt>Fields</dt><dd><code>title</code>, <code>name</code>, <code>productId</code>, <code>url</code>, <code>price</code>, <code>country</code>, <code>areaId</code>, <code>branchId</code>, <code>itemType</code>, <code>vendorCode</code> (62 fields in total).</dd>
+<dt>Fields</dt><dd><code>title</code>, <code>name</code>, <code>productId</code>, <code>url</code>, <code>price</code>, <code>country</code>, <code>areaId</code>, <code>branchId</code>, <code>itemType</code>, <code>vendorCode</code> (62 fields in total); sample collected 2026-11-27.</dd>
 <dt>Inputs</dt><dd>Mode, Country, Area ID, Area slug, Search query, Search queries; row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/talabat-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/talabat-menus">Order dataset CSV on OpenData Shop →</a></p>
@@ -147,7 +147,7 @@
 <dl>
 <dt>Coverage</dt><dd>Uber Eats restaurant listings, full menus, item prices, ratings and delivery search results across global markets, one row per entity.</dd>
 <dt>One row</dt><dd>Each row is one public Uber Eats store that delivers to your chosen location.</dd>
-<dt>Fields</dt><dd><code>itemType</code>, <code>source</code>, <code>locale</code>, <code>domain</code>, <code>uuid</code>, <code>storeUuid</code>, <code>slug</code>, <code>title</code>, <code>name</code>, <code>url</code>, <code>phoneNumber</code>, <code>latitude</code>, <code>longitude</code>, <code>streetAddress</code> (60 fields in total); sample collected 2026-11-26.</dd>
+<dt>Fields</dt><dd><code>itemType</code>, <code>locale</code>, <code>domain</code>, <code>uuid</code>, <code>storeUuid</code>, <code>slug</code>, <code>title</code>, <code>name</code>, <code>url</code>, <code>latitude</code>, <code>longitude</code>, <code>streetAddress</code>, <code>city</code>, <code>region</code> (60 fields in total); sample collected 2026-11-26.</dd>
 <dt>Inputs</dt><dd>Mode, Start URLs, Search query, City slug, Cuisine slug, Category slug (alias); row limit per input via <code>maxResults</code>.</dd>
 </dl>
 <p class="ds-cta"><a href="/datasets/ubereats-com/">View full product specification →</a> · <a href="https://shop.opendata.best/products/ubereats-menus">Order dataset CSV on OpenData Shop →</a></p>

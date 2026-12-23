@@ -446,7 +446,7 @@ def zh_block(m):
     if m["contentsZh"]: zh.append("<ul>" + "".join(f"<li><strong>{E(c['title'])}：</strong>{E(c['body'])}</li>" for c in m["contentsZh"]) + "</ul>")
     if m["usageZh"]: zh.append("<p><strong>用法：</strong>" + E(" ".join(m["usageZh"])) + "</p>")
     zh.append("<p><strong>获取渠道：</strong>" + "、".join(CHN[k] for k in CHN if (k == "shop" and m["p"]) or k in ch) + "。")
-    zh.append("" if m["sampleKind"] else "样本待补：这个来源还没有公开样本。")
+    zh.append("" if m["sampleKind"] else "这个来源还没有公开样本。")
     zh.append("</p><p>" + E(not_aff_zh(s)) + "</p></div>")
     return "".join(zh)
 def page(m):
@@ -502,7 +502,7 @@ def page(m):
     elif m["sampleHeader"]:
         facts.append(("Columns", f"{len(m['outputs'])} documented output fields; the free preview has {len(m['sampleHeader'])} columns" + (f" collected {E(m['collectedOn'])}" if m["collectedOn"] else "")))
     else:
-        facts.append(("Columns", f"{len(m['outputs'])} documented output fields; sample pending (样本待补)"))
+        facts.append(("Columns", f"{len(m['outputs'])} documented output fields; no sample yet" if m["outputs"] else "No field list and no sample yet"))
     facts.append(("Channels", ", ".join(E(CHN[k].replace(" 网店", "").replace(" 按次付费", "").replace(" 服务器", " server")) for k in CHN if (k == "shop" and p) or k in ch)))
     if p: facts.append(("Order size", f"{p.get('minRows', 1):,} to {p.get('maxRows', 20000):,} rows per order on the shop (default {p.get('defaultRows', 200):,})"))
     B.append('<section class="ds-facts"><dl>' + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in facts) + "</dl></section>")
@@ -548,7 +548,8 @@ def page(m):
     else:
         B.append('<section id="inputs"><h2>Input parameters</h2><p>This source takes no parameters: each call returns the current rows.</p></section>')
     osrc = "the dataset schema" if (m["r"].get("datasetFields")) else ("the live gateway row schema" if (m["r"].get("openapi") and any((m["r"]["openapi"].get(k) or {}).get("rowFields") for k in ("ai", "x402", "agensi"))) else "the sample header")
-    B.append(f'<section id="outputs"><h2>Output fields</h2><p>{len(m["outputs"])} fields from {osrc}. Optional fields stay empty when the source does not publish them; nothing is estimated.</p>{outputs_html(m)}</section>')
+    if not m["outputs"]: B.append('<section id="outputs"><h2>Output fields</h2><p>We have not published a field list for this source yet.</p></section>')
+    else: B.append(f'<section id="outputs"><h2>Output fields</h2><p>{len(m["outputs"])} fields from {osrc}. Optional fields stay empty when the source does not publish them; nothing is estimated.</p>{outputs_html(m)}</section>')
     if m["sampleKind"] == "shop":
         B.append(f'<section id="sample"><h2>Sample preview</h2><p>{sample_text(m)}</p>{sample_html(m)}' + (f"<p>{E(m['sampleNote'])}</p>" if m["sampleNote"] else "") + "</section>")
     elif m["sampleKind"] == "preview":
@@ -557,7 +558,7 @@ def page(m):
     elif "Utility" in (m["actorTitle"] or "") or m["vertical"] == "data-tools":
         B.append('<section id="sample"><h2>Sample preview</h2><p>This tool works on data you supply, so there is no fixed sample file. Run it with your own input to see the output fields above.</p></section>')
     else:
-        B.append('<section id="sample"><h2>Sample preview</h2><p><strong>Sample pending (样本待补).</strong> No public sample has been published for this source yet. The output fields above are the full row schema.</p></section>')
+        B.append('<section id="sample"><h2>Sample preview</h2><p><strong>No sample yet.</strong> ' + ("We have not published a sample file for this source. The output fields above show every column." if m["outputs"] else "We have not published a sample file or a field list for this source.") + "</p></section>")
     # AI
     ai = ['<section id="ai"><h2>Use it from Claude and Gemini</h2>']
     if "mcp" in ch:

@@ -78,7 +78,7 @@ for s in man["sites"]:
     if smp.get("kind") != "real":
         seen["pending"] += 1
         if shown: bad.append(f"{slug}: rows shown, but the shop has no collected sample for {h}")
-        if "Sample pending" not in said: bad.append(f"{slug}: does not say that the sample is pending")
+        if "No sample yet" not in said: bad.append(f"{slug}: does not say that there is no sample")
         continue
     if smp["collectedOn"] not in said: bad.append(f"{slug}: collection date {smp['collectedOn']} missing")
     if h in PEOPLE:
@@ -98,6 +98,7 @@ for d, sub, files in os.walk(repo):
     for n in files:
         if not n.endswith((".html", ".md", ".txt", ".xml", ".json")): continue
         t = open(os.path.join(d, n), encoding="utf-8", errors="replace").read(); rel = os.path.relpath(os.path.join(d, n), repo)
+        if "样本待补" in t: bad.append(f"{rel}: shows the Chinese placeholder for a missing sample")
         for h in set(re.findall(r"shop\.opendata\.best/samples/([a-z0-9-]+)\.csv", t)) & dead: bad.append(f"{rel}: links the sample of {h}, which has no collected rows")
         for h in set(re.findall(r"shop\.opendata\.best/products/([a-z0-9-]+)", t)) & gone: bad.append(f"{rel}: links the product {h}, which the shop no longer has")
 

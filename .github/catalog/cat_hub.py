@@ -88,7 +88,7 @@ def card(s):
         f = ", ".join(f"<code>{E(k)}</code>" for k in m["keyFields"][:14])
         extra = f" ({len(m['outputs'])} fields in total)" if m.get("outputs") else ""
         if m["nSampleCols"]: when = f"; {'sample' if m['sampleKind'] == 'shop' else 'preview'} collected {E(m['collectedOn'])}" if m.get("collectedOn") else ""
-        else: when = "; sample pending (样本待补)"
+        else: when = "; no sample yet"
         rows.append(f"<dt>Fields</dt><dd>{f}{extra}{when}.</dd>")
     ins = [i for i in m.get("inputsBrief", []) if i["name"] not in ("maxResults", "maxItems")]
     limit = next((i["name"] for i in m.get("inputsBrief", []) if i["name"] in ("maxResults", "maxItems")), None)
@@ -173,7 +173,7 @@ B.append(f"""<section class="ds-channels"><h2>Eight ways to get the same data</h
 </tbody></table>
 <p>Automation: the <a href="https://github.com/kaneliu120/n8n-nodes-opendata-actors">OpenData n8n community nodes</a>, Apify's official <a href="https://docs.apify.com/platform/integrations/n8n">n8n</a> and <a href="https://docs.apify.com/platform/integrations/make">Make</a> integrations, and <a href="https://www.clay.com/integrations/data-provider/apify">Clay's Apify integration</a> can run any Actor below. MCP server source: <a href="https://github.com/kaneliu120/opendata-best-mcp">opendata-best-mcp</a> and <a href="https://github.com/kaneliu120/opendata-x402-mcp">opendata-x402-mcp</a>.</p>
 <p>Counts in brackets are the sources in this catalog on each channel, checked {TODAY}. Earlier free sample CSVs are also on Hugging Face as one dataset, with personal contact columns removed: <a href="https://huggingface.co/datasets/kane120/opendata-best-public-samples">kane120/opendata-best-public-samples</a>.</p></section>""")
-B.append('<section class="ds-rules"><h2>Rules that apply to every source</h2><ul><li>Data comes from publicly visible pages; no logins, private profiles or paywalled content.</li><li>One row is one entity, such as a listing, product, company, job or event.</li><li>Billing counts delivered rows. A confirmed empty result, an input error, a source failure or a timeout creates no billable rows. Apify runs can also carry a small start fee, shown on each Actor page.</li><li>Free samples and previews are real rows collected on the date shown next to each source. Sources without a public sample yet say so (sample pending).</li><li>Names describe the data; no source is an official API of the website it reads, and none is affiliated with or endorsed by it.</li></ul></section>')
+B.append('<section class="ds-rules"><h2>Rules that apply to every source</h2><ul><li>Data comes from publicly visible pages; no logins, private profiles or paywalled content.</li><li>One row is one entity, such as a listing, product, company, job or event.</li><li>Billing counts delivered rows. A confirmed empty result, an input error, a source failure or a timeout creates no billable rows. Apify runs can also carry a small start fee, shown on each Actor page.</li><li>Free samples and previews are real rows collected on the date shown next to each source. Sources without a public sample yet say so (no sample yet).</li><li>Names describe the data; no source is an official API of the website it reads, and none is affiliated with or endorsed by it.</li></ul></section>')
 B.append('<section class="ds-verticals"><h2>Browse by category</h2><ul class="ds-vlist">' + "".join(f'<li><a href="/datasets/{v}/">{E(VERT[v][0])}</a><br><small>{E(VERT[v][1])}</small></li>' for v in ORDER if by_v[v]) + "</ul></section>")
 rows = []
 for v in ORDER:

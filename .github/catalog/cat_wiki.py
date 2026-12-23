@@ -160,7 +160,7 @@ def actor_page(s):
     if m["nSampleCols"]:
         sample = f"{m['nSampleRows']} row{'' if m['nSampleRows'] == 1 else 's'} × {m['nSampleCols']} columns" + (" (free gateway preview)" if m["sampleKind"] == "preview" else "") + (f", collected {m['collectedOn']}" if m["collectedOn"] else "")
     else:
-        sample = "No fixed sample (works on your input)" if s["vertical"] == "data-tools" else "Sample pending (样本待补)"
+        sample = "No fixed sample (works on your input)" if s["vertical"] == "data-tools" else "No sample yet"
     prices = [f"{c}: {re.sub(r'<[^>]+>', '', t).split(';')[0]}" for c, t in m["prices"]]
     box = infobox(s["name"], [("Worker ID", f"<code>{E(slug)}</code>"), ("Apify Actor", a(ch["apify"]["url"], f"lentic_clockss/{ch['apify']['actorName']}") if "apify" in ch else "Not on the Apify Store"),
         ("Actor title", E(m["actorTitle"]) if "apify" in ch else None), ("Category", f'<a href="/datasets/{s["vertical"]}/">{E(vl)}</a>'), ("Data source", E(s["host"] or "Pages and data you supply")),

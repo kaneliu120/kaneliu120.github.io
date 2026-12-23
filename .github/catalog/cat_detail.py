@@ -333,7 +333,8 @@ def prompts(m):
     collect = (f"Use the OpenData MCP server to collect {src} data. Request: {req}. Return up to 20 rows "
                f"(one row per entity) as a table with these columns: {kf}. Tell me how many rows were delivered and what they cost before showing them.")
     tasks = " ".join(m["usage"][:3]) or "Summarise the main patterns in the data."
-    analyse = (f"I attached a CSV export of {src} ({m['fileCols'] or len(m['outputs'])} columns, one row per entity). {tasks} "
+    ncols = m['fileCols'] or len(m['outputs'])
+    analyse = (f"I attached a CSV export of {src} ({f'{ncols} columns, ' if ncols else ''}one row per entity). {tasks} "
                f"Use only the values in the file and point out empty columns instead of guessing." + (f" Note: {m['sampleNote']}" if m["sampleNote"] else ""))
     return collect, analyse
 CLAUDE_CODE = f"claude mcp add --transport http opendata {MCP_URL}\n# then run /mcp in Claude Code and choose Authenticate\n\n# or with an API key\nclaude mcp add --transport http opendata {MCP_URL} --header \"Authorization: {KEY}\""

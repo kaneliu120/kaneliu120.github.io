@@ -2,10 +2,12 @@
 """Generate /datasets/<slug>/ specification pages for every source on an API channel or with an existing page.
 usage: cat_detail.py <pack2.json> <manifest2.json> <github.io repo> <out-dir for models.json>"""
 import json, sys, os, re, html, csv, io
+from samplefilter import clean
 PACK, MAN, GIO, OUTD = sys.argv[1:5]
 P = {r["slug"]: r for r in json.load(open(PACK))}
 man = json.load(open(MAN))
-TODAY = os.environ.get("OD_TODAY", "2026-12-12")
+TODAY = os.environ.get("OD_TODAY", "2026-12-12")  # channel links and prices were checked on this date
+SAMPLES = os.environ.get("OD_SAMPLES", TODAY)  # the shop samples and texts were read on this date
 HERE = os.path.dirname(os.path.abspath(__file__))
 N8N_CAT = set(re.findall(r'^\t"([a-z0-9-]+)": \{', open(os.path.join(HERE, "OpenDataCatalog.catalog.ts")).read(), re.M))
 WIKI_ALL = "https://kaneliu120.github.io/wiki/apify-actors/"
@@ -230,14 +232,19 @@ def build(s):
     m["examples"] = ex[:3]
     # outputs: dataset schema, else the gateway row schema, else the sample header
     df = r.get("datasetFields") or {}
+    # rows come from the shop's own sample file only; a source without a shop product shows its dated gateway preview
+    sh = (pk or {}).get("shopSample") or {}
     rows = p and pk and pk.get("sampleRows") or []
-    m["sampleKind"] = "shop" if rows else None
-    if not rows and r.get("preview"):
+    m["shopSample"] = sh; m["people"] = bool(sh.get("people"))
+    m["sampleKind"] = "shop" if sh.get("fileRows") else None
+    if not p and r.get("preview"):
         pv = r["preview"]; hdr = []
         for row in pv["rows"]:
             for k in row:
                 if k not in hdr: hdr.append(k)
         rows = [hdr] + [[cell(row.get(k)) for k in hdr] for row in pv["rows"]]
+        if s.get("shopProductGone"):
+            h2, r2, _, _ = clean(hdr, rows[1:]); rows = [h2] + r2
         m["sampleKind"] = "preview"; m["previewUrl"] = pv["url"]; m["previewOn"] = (pv.get("capturedAt") or "")[:10]
     m["sampleHeader"] = rows[0] if rows else []; m["sampleData"] = rows[1:6] if rows else []
     rf = oad.get("rowFields") or {}
@@ -246,7 +253,7 @@ def build(s):
     elif rf:
         m["outputs"] = [(k, tstr(v.get("type")), v.get("title") or "", plain(v.get("description")), v.get("enum")) for k, v in rf.items()]
     else:
-        keys = list(m["sampleHeader"])
+        keys = list(sh.get("cols") or m["sampleHeader"])
         if not keys:
             for blk in re.findall(r"```json\n(.*?)```", m["outex"], re.S):
                 try:
@@ -254,7 +261,9 @@ def build(s):
                     if isinstance(o, dict): keys = list(o.keys()); break
                 except Exception: pass
         m["outputs"] = [(k, "", "", "", None) for k in keys]
-    m["keyFields"] = (p.get("keyFields") if p else None) or [o[0] for o in m["outputs"][:10]]
+    names = [o[0] for o in m["outputs"]]
+    m["keyFields"] = [k for k in (p or {}).get("keyFields") or [] if sh.get("fileRows") or k in names] or names[:10]
+    m["fileCols"] = sh.get("fileCols") or len(m["sampleHeader"]); m["fileRows"] = sh.get("fileRows") or len(m["sampleData"])
     m["collectedOn"] = (pk or {}).get("sampleCollectedOn") if m["sampleKind"] == "shop" else m.get("previewOn")
     # channels: only addresses that answered HTTP 200 when the data was collected
     links = []
@@ -324,7 +333,7 @@ def prompts(m):
     collect = (f"Use the OpenData MCP server to collect {src} data. Request: {req}. Return up to 20 rows "
                f"(one row per entity) as a table with these columns: {kf}. Tell me how many rows were delivered and what they cost before showing them.")
     tasks = " ".join(m["usage"][:3]) or "Summarise the main patterns in the data."
-    analyse = (f"I attached a CSV export of {src} ({len(m['sampleHeader']) or len(m['outputs'])} columns, one row per entity). {tasks} "
+    analyse = (f"I attached a CSV export of {src} ({m['fileCols'] or len(m['outputs'])} columns, one row per entity). {tasks} "
                f"Use only the values in the file and point out empty columns instead of guessing." + (f" Note: {m['sampleNote']}" if m["sampleNote"] else ""))
     return collect, analyse
 CLAUDE_CODE = f"claude mcp add --transport http opendata {MCP_URL}\n# then run /mcp in Claude Code and choose Authenticate\n\n# or with an API key\nclaude mcp add --transport http opendata {MCP_URL} --header \"Authorization: {KEY}\""
@@ -367,7 +376,7 @@ HEAD = """<!doctype html>
 <main class="ds-detail">
 """
 FOOT = """</main>
-<footer class="ds-footer"><p>{aff} Maintained by Kane Liu (<a href="https://github.com/kaneliu120">GitHub</a>, <a href="https://www.linkedin.com/in/boliu2024/">LinkedIn</a>). Updated {today} from the live channel gateways, the shop catalog and the collector's published schemas; every link on this page returned HTTP 200 when it was generated, and every pay-per-call endpoint returned its unpaid answer (402 or 401).</p></footer>
+<footer class="ds-footer"><p>{aff} Maintained by Kane Liu (<a href="https://github.com/kaneliu120">GitHub</a>, <a href="https://www.linkedin.com/in/boliu2024/">LinkedIn</a>). Updated {today} from the live channel gateways, the shop catalog and the collector's published schemas; every link on this page returned HTTP 200 when it was generated, and every pay-per-call endpoint returned its unpaid answer (402 or 401).{samples}</p></footer>
 </div>
 </body>
 </html>
@@ -393,8 +402,21 @@ def inputs_html(m):
         rows.append(f"<tr><td><code>{E(k)}</code>{' <strong>required</strong>' if rq else ''}</td><td>{E(v.get('title'))}</td><td>{E(tstr(v.get('type')))}{(' / ' + E(v.get('editor'))) if v.get('editor') else ''}</td>"
                     f"<td>{'<br>'.join(dflt) or '—'}{('<br>' + '<br>'.join(allowed)) if allowed else ''}</td><td>{E(plain(v.get('description')))}</td></tr>")
     return '<div class="ds-scroll"><table class="ds-table ds-params"><thead><tr><th>Parameter</th><th>Title</th><th>Type</th><th>Default and allowed values</th><th>What it does</th></tr></thead><tbody>' + "".join(rows) + "</tbody></table></div>"
+EXAMPLE_NOTE = "The Example columns below only show what a value looks like. They are not collected data; collected rows are in the sample preview."
+def nof(n, word): return f"{n:,} {word}" + ("" if n == 1 else "s")
+def sample_text(m):
+    """What the shown rows are, in numbers that match the shop's file."""
+    sh, n = m["shopSample"], len(m["sampleData"]); when = f", collected {E(m['collectedOn'])}" if m["collectedOn"] else ""
+    dl = f' <a href="{E(m["p"]["sampleCsvUrl"])}">Download the full sample CSV</a>.'
+    if m["people"]:
+        return f"The free sample file has {nof(m['fileRows'], 'row')} and {nof(m['fileCols'], 'column')}{when}. Each row describes one person, so no rows are copied to this page.{dl}"
+    left = [f"{sh['hidden']} with contact details, personal details or raw text" if sh.get("hidden") else "", f"{sh['empty']} that {'is' if sh['empty'] == 1 else 'are'} empty in {'this row' if n == 1 else 'these rows'}" if sh.get("empty") else ""]
+    left = " and ".join(x for x in left if x)
+    which = f"{'The only row' if n == 1 else f'All {n} rows'} of the free sample file" if n == m["fileRows"] else f"The first {n} of {m['fileRows']:,} rows in the free sample file"
+    return (f"{which}{when}, shown one column per line. {len(m['sampleHeader'])} of {nof(m['fileCols'], 'column')} are shown" + (f"; not shown: {left}" if left else "") +
+            f". Email addresses and phone numbers inside texts are masked.{dl}")
 def outputs_html(m):
-    hs = set(m["sampleHeader"])
+    hs = set(m["shopSample"].get("cols") or m["sampleHeader"])
     rows = "".join(f"<tr><td><code>{E(k)}</code></td><td>{E(t) or '—'}</td><td>{E(ti)}</td><td>{E(d)}{(' Values: ' + ', '.join(f'<code>{E(x)}</code>' for x in en[:20])) if en else ''}</td><td>{'yes' if k in hs else ''}</td></tr>" for k, t, ti, d, en in m["outputs"])
     return '<div class="ds-scroll"><table class="ds-table ds-params"><thead><tr><th>Field</th><th>Type</th><th>Title</th><th>Description</th><th>In sample</th></tr></thead><tbody>' + rows + "</tbody></table></div>"
 def sample_html(m):
@@ -424,7 +446,7 @@ def zh_block(m):
     if m["contentsZh"]: zh.append("<ul>" + "".join(f"<li><strong>{E(c['title'])}：</strong>{E(c['body'])}</li>" for c in m["contentsZh"]) + "</ul>")
     if m["usageZh"]: zh.append("<p><strong>用法：</strong>" + E(" ".join(m["usageZh"])) + "</p>")
     zh.append("<p><strong>获取渠道：</strong>" + "、".join(CHN[k] for k in CHN if (k == "shop" and m["p"]) or k in ch) + "。")
-    zh.append("" if m["sampleHeader"] else "样本待补：这个来源还没有公开样本。")
+    zh.append("" if m["sampleKind"] else "样本待补：这个来源还没有公开样本。")
     zh.append("</p><p>" + E(not_aff_zh(s)) + "</p></div>")
     return "".join(zh)
 def page(m):
@@ -434,7 +456,7 @@ def page(m):
     ds = {"@type": "Dataset", "@id": url + "#dataset", "name": m["title"], "alternateName": [x for x in [m["titleZh"]] if x],
           "description": short(plain(m["lead"]) + " " + plain(m["blurb"]) + " " + not_aff(s), 4900), "url": url,
           "creator": {"@type": "Organization", "name": "OpenData Shop", "url": SHOP}, "keywords": [vl, m["host"] or src_name(m), "web data", "API"],
-          "variableMeasured": m["keyFields"][:15], "isAccessibleForFree": False, "dateModified": TODAY}
+          "variableMeasured": m["keyFields"][:15], "isAccessibleForFree": False, "dateModified": SAMPLES if p else TODAY}
     if p:
         ds["sameAs"] = p["url"]
         if p.get("sampleCsvUrl"): ds["distribution"] = [{"@type": "DataDownload", "name": "Free sample CSV", "encodingFormat": "text/csv", "contentUrl": p["sampleCsvUrl"]}]
@@ -475,8 +497,10 @@ def page(m):
     if m["modes"]: facts.append(("Collection modes", ", ".join(inline(x) for x in m["modes"])))
     if m["markets"]: facts.append((f"Markets ({len(m['markets'])})", E(", ".join(m["markets"][:60]))))
     facts.append(("Row contract", "1 row = 1 entity. " + E(first_sentence(m["blurb"] or cov))))
-    if m["sampleHeader"]:
-        facts.append(("Columns", f"{len(m['outputs'])} documented output fields; the free {'sample' if m['sampleKind'] == 'shop' else 'preview'} has {len(m['sampleHeader'])} columns" + (f" collected {E(m['collectedOn'])}" if m["collectedOn"] else "")))
+    if m["sampleKind"] == "shop":
+        facts.append(("Columns", f"{len(m['outputs'])} documented output fields; the free sample file has {nof(m['fileCols'], 'column')} and {nof(m['fileRows'], 'row')}" + (f", collected {E(m['collectedOn'])}" if m["collectedOn"] else "")))
+    elif m["sampleHeader"]:
+        facts.append(("Columns", f"{len(m['outputs'])} documented output fields; the free preview has {len(m['sampleHeader'])} columns" + (f" collected {E(m['collectedOn'])}" if m["collectedOn"] else "")))
     else:
         facts.append(("Columns", f"{len(m['outputs'])} documented output fields; sample pending (样本待补)"))
     facts.append(("Channels", ", ".join(E(CHN[k].replace(" 网店", "").replace(" 按次付费", "").replace(" 服务器", " server")) for k in CHN if (k == "shop" and p) or k in ch)))
@@ -494,7 +518,9 @@ def page(m):
         ov.append("<h3>Endpoints</h3><ul>" + "".join(f"<li><code>{E(n)}</code>: {E(sm or d)}</li>" for n, sm, d in m["endpoints"]) + "</ul>")
     if m["contents"]: ov.append("<h3>What the file contains</h3><ul>" + "".join(f"<li><strong>{E(c['title'])}.</strong> {E(c['body'])}</li>" for c in m["contents"]) + "</ul>")
     if m["whatDoes"]: ov.append(f"<h3>{E(m['whatDoesH'])}</h3>" + md_html(clean_md(m["whatDoes"]), 4))
-    if m["whatData"]: ov.append(f"<h3>{E(m['whatDataH'])}</h3>" + md_html(clean_md(m["whatData"]), 4))
+    if m["whatData"]:
+        wd = md_html(clean_md(m["whatData"]), 4)
+        ov.append(f"<h3>{E(m['whatDataH'])}</h3>" + (f"<p>{EXAMPLE_NOTE}</p>" if "<th>Example</th>" in wd else "") + wd)
     if m["howTo"]: ov.append(f"<h3>{E(m['howToH'])}</h3>" + md_html(clean_md(m["howTo"]), 4))
     if m["usage"]: ov.append("<h3>What you can do with it</h3><ul>" + "".join(f"<li>{E(x)}</li>" for x in m["usage"]) + "</ul>")
     if m["why"]: ov.append(f"<h3>{E(m['whyH'])}</h3>" + md_html(clean_md(m["why"]), 4))
@@ -524,9 +550,7 @@ def page(m):
     osrc = "the dataset schema" if (m["r"].get("datasetFields")) else ("the live gateway row schema" if (m["r"].get("openapi") and any((m["r"]["openapi"].get(k) or {}).get("rowFields") for k in ("ai", "x402", "agensi"))) else "the sample header")
     B.append(f'<section id="outputs"><h2>Output fields</h2><p>{len(m["outputs"])} fields from {osrc}. Optional fields stay empty when the source does not publish them; nothing is estimated.</p>{outputs_html(m)}</section>')
     if m["sampleKind"] == "shop":
-        dl = f' <a href="{E(p["sampleCsvUrl"])}">Download the full sample CSV</a>.' if p.get("sampleCsvUrl") else ""
-        B.append(f'<section id="sample"><h2>Sample preview</h2><p>{len(m["sampleData"])} rows of the free sample' + (f", collected {E(m['collectedOn'])}" if m["collectedOn"] else "") +
-                 f', shown one column per line. Columns that name or contact individual people were removed and email addresses masked before publishing.{dl}</p>{sample_html(m)}' + (f"<p>{E(m['sampleNote'])}</p>" if m["sampleNote"] else "") + "</section>")
+        B.append(f'<section id="sample"><h2>Sample preview</h2><p>{sample_text(m)}</p>{sample_html(m)}' + (f"<p>{E(m['sampleNote'])}</p>" if m["sampleNote"] else "") + "</section>")
     elif m["sampleKind"] == "preview":
         B.append(f'<section id="sample"><h2>Sample preview</h2><p>{len(m["sampleData"])} real rows from the free preview of the x402 gateway' + (f", captured {E(m['collectedOn'])}" if m["collectedOn"] else "") +
                  f', shown one column per line. Open the <a href="{E(m["previewUrl"])}">preview endpoint</a> to see the current rows as JSON (free, no payment).</p>{sample_html(m)}</section>')
@@ -583,7 +607,7 @@ def page(m):
     rel = [x for x in by_v[m["vertical"]] if x["slug"] != m["slug"]]
     B.append(f'<section id="related"><h2>Related {E(vl.lower())} sources</h2><ul class="ds-related">' + "".join(f'<li><a href="/datasets/{x["slug"]}/">{E(x["title"])}</a></li>' for x in rel) +
              f'</ul><p><a href="/datasets/{m["vertical"]}/#{E(m["anchor"])}">Back to the {E(vl)} category</a> · <a href="/datasets/">All sources</a> · <a href="/wiki/actors/{m["slug"]}/">Wiki article</a> · <a href="/wiki/apify-actors/">All Apify Actors</a> · <a href="/wiki/ai-gateway-apis/">MCP, x402 and Agensi directory</a></p></section>')
-    B.append(FOOT.format(today=TODAY, aff=E(not_aff(s))))
+    B.append(FOOT.format(today=TODAY, aff=E(not_aff(s)), samples="" if not p else f" Sample file read from the shop on {SAMPLES}." if m["sampleKind"] else f" The shop had no sample file for this product on {SAMPLES}."))
     return "\n".join(B)
 
 # ---------- write ----------
@@ -599,7 +623,7 @@ def summ(sl, m):
     ins = [x for x in m["inputs"] if x[0] not in ("proxyConfiguration", "cursor")]
     return {k: m[k] for k in ("vertical", "anchor", "title", "titleZh", "host", "lead", "blurb", "modes", "markets", "outputs", "keyFields", "examples", "mcpPrice", "x402Price", "apifyRow", "apifyStart", "collectedOn", "actorId", "actorTitle", "sampleKind", "inputSource")} | {
         "nInputs": len(m["inputs"]), "required": [k for k, v, rq in m["inputs"] if rq], "inputsBrief": [{"name": k, "title": v.get("title"), "required": rq} for k, v, rq in ins],
-        "nSampleCols": len(m["sampleHeader"]), "nSampleRows": len(m["sampleData"]), "inCatalogNode": sl in N8N_CAT, "actorDesc": (m["r"].get("actor") or {}).get("description"),
+        "nSampleCols": m["fileCols"], "nSampleRows": m["fileRows"], "inCatalogNode": sl in N8N_CAT, "actorDesc": (m["r"].get("actor") or {}).get("description"),
         "previewUrl": m.get("previewUrl"), "prices": price_lines(m), "notAffiliated": not_aff(m["s"])}
 json.dump({sl: summ(sl, m) for sl, m in MODELS.items()}, open(f"{OUTD}/models.json", "w"), ensure_ascii=False)
 print(json.dumps({"pages": len(sizes), "maxBytes": max(sizes.values()), "minBytes": min(sizes.values()), "urls": len(URLS),

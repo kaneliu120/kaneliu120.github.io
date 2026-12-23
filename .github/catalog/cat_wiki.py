@@ -158,7 +158,7 @@ def actor_page(s):
     nch = len(live) + (1 if p0 else 0)
     outs = m["outputs"]
     if m["nSampleCols"]:
-        sample = f"{m['nSampleRows']} rows × {m['nSampleCols']} columns" + (" (free gateway preview)" if m["sampleKind"] == "preview" else "") + (f", collected {m['collectedOn']}" if m["collectedOn"] else "")
+        sample = f"{m['nSampleRows']} row{'' if m['nSampleRows'] == 1 else 's'} × {m['nSampleCols']} columns" + (" (free gateway preview)" if m["sampleKind"] == "preview" else "") + (f", collected {m['collectedOn']}" if m["collectedOn"] else "")
     else:
         sample = "No fixed sample (works on your input)" if s["vertical"] == "data-tools" else "Sample pending (样本待补)"
     prices = [f"{c}: {re.sub(r'<[^>]+>', '', t).split(';')[0]}" for c, t in m["prices"]]

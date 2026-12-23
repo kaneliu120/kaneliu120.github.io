@@ -1,5 +1,6 @@
 """What may be copied from a shop sample onto a public catalog page: no contact details, no private people."""
 import json, re
+from shopcolumns import drop_keys, stripped
 
 # columns that name or contact a person, or hold ids and links that lead to one
 DENY = re.compile(
@@ -18,6 +19,14 @@ DATEISH = re.compile(r"^\d{4}[-./ ]\d{1,2}[-./ ]\d{1,2}|^\d{1,2}[-./ ]\d{1,2}[-.
 
 # products whose rows describe individual people: the page links to the shop file and copies no rows
 PEOPLE = {"realtor-agents", "taskrabbit-taskers", "allovoisins-providers", "propwire-property-records"}
+
+# a private person sells or hosts: the page shows the town, not the place
+PRIVATE = {"sellerType": "private", "sellerTypeLabel": "private seller", "listedBy": "private owner", "sellerIsBusiness": "false", "professionalAd": "false",
+           "ownerIsShop": "false", "privateSeller": "true", "isPrivateOwner": "true", "byOwner": "true", "privateOffer": "true"}
+MAYBE_PRIVATE = {"airbnb-stays-snapshot", "bringatrailer-auction-results"}  # these files do not say who sells
+PLACE = {"district", "cityLabel", "street", "streetAddress", "mapAddress"}
+POSITION = re.compile(r"-?\d{1,3}\.\d{3,}")
+POSITION_COL = re.compile(r"^(lat|lng|lon|latitude|longitude|geo|geometry|location|coordinates|address)$|(Lat|Lng|Lon|Latitude|Longitude)$")
 
 
 def denied(col):
@@ -39,6 +48,16 @@ def mask(text):
     return t
 
 
+def private_seller(handle, headers, rows):
+    if handle in MAYBE_PRIVATE: return True
+    return any((r[i] if i < len(r) else "").strip().lower() == PRIVATE[h] for i, h in enumerate(headers) if h in PRIVATE for r in rows)
+
+
+def coarse(col, v):
+    """coordinates to about one kilometre"""
+    return POSITION.sub(lambda m: f"{float(m.group(0)):.2f}", v) if POSITION_COL.search(col) else v
+
+
 def blank(v):
     if v in ("", "[]", "{}", "null"): return True
     if v[:1] not in "[{": return False
@@ -51,12 +70,19 @@ def blank(v):
     return not filled(o)
 
 
-def clean(headers, rows):
+def show(col, v, private):
+    return coarse(col, mask(v)) if private else mask(v)
+
+
+def clean(headers, rows, handle=None):
     """-> (headers, rows, n_hidden, n_empty): columns that are safe to show and have a value in the shown rows."""
     keep, hidden, empty = [], 0, 0
+    private = private_seller(handle, headers, rows)
+    rows = [[json.dumps(drop_keys(json.loads(v)), ensure_ascii=False, separators=(",", ":")) if '"leadAbsences"' in v and v[:1] in "[{" else v for v in r] for r in rows]
     for i, h in enumerate(headers):
         vals = [(r[i] if i < len(r) else "").strip() for r in rows]
-        if denied(h) or any(v[:1] in "[{" and JSON_DENY.search(v) for v in vals if v):
+        if stripped(h): continue
+        if denied(h) or (private and h in PLACE and any(vals)) or any(v[:1] in "[{" and JSON_DENY.search(v) for v in vals if v):
             hidden += 1
         elif all(blank(v) for v in vals):
             empty += 1
@@ -64,4 +90,4 @@ def clean(headers, rows):
             hidden += 1
         else:
             keep.append(i)
-    return [headers[i] for i in keep], [[mask(r[i] if i < len(r) else "") for i in keep] for r in rows], hidden, empty
+    return [headers[i] for i in keep], [[show(headers[i], r[i] if i < len(r) else "", private) for i in keep] for r in rows], hidden, empty

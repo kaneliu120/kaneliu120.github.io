@@ -2,7 +2,7 @@
 """Generate /datasets/<slug>/ specification pages for every source on an API channel or with an existing page.
 usage: cat_detail.py <pack2.json> <manifest2.json> <github.io repo> <out-dir for models.json>"""
 import json, sys, os, re, html, csv, io
-from samplefilter import clean
+from samplefilter import POSITION_COL, clean
 PACK, MAN, GIO, OUTD = sys.argv[1:5]
 P = {r["slug"]: r for r in json.load(open(PACK))}
 man = json.load(open(MAN))
@@ -246,7 +246,7 @@ def build(s):
         if s.get("shopProductGone"):
             h2, r2, _, _ = clean(hdr, rows[1:]); rows = [h2] + r2
         m["sampleKind"] = "preview"; m["previewUrl"] = pv["url"]; m["previewOn"] = (pv.get("capturedAt") or "")[:10]
-    m["sampleHeader"] = rows[0] if rows else []; m["sampleData"] = rows[1:6] if rows else []
+    m["sampleHeader"] = rows[0] if rows else []; m["roundedHere"] = bool(sh.get("private")) and any(POSITION_COL.search(c) and re.search(r"\d\.\d", v) for x in rows[1:6] for c, v in zip(rows[0], x)); m["sampleData"] = rows[1:6] if rows else []
     rf = oad.get("rowFields") or {}
     if df:
         m["outputs"] = [(k, tstr(v.get("type")), v.get("title") or "", plain(v.get("description")), v.get("enum")) for k, v in df.items()]
@@ -415,7 +415,7 @@ def sample_text(m):
     left = " and ".join(x for x in left if x)
     which = f"{'The only row' if n == 1 else f'All {n} rows'} of the free sample file" if n == m["fileRows"] else f"The first {n} of {m['fileRows']:,} rows in the free sample file"
     return (f"{which}{when}, shown one column per line. {len(m['sampleHeader'])} of {nof(m['fileCols'], 'column')} are shown" + (f"; not shown: {left}" if left else "") +
-            f". Email addresses and phone numbers inside texts are masked.{dl}")
+            f". Email addresses and phone numbers inside texts are masked" + (", and coordinates are rounded because private people offer these items" if m["roundedHere"] else "") + f".{dl}")
 def outputs_html(m):
     hs = set(m["shopSample"].get("cols") or m["sampleHeader"])
     rows = "".join(f"<tr><td><code>{E(k)}</code></td><td>{E(t) or '—'}</td><td>{E(ti)}</td><td>{E(d)}{(' Values: ' + ', '.join(f'<code>{E(x)}</code>' for x in en[:20])) if en else ''}</td><td>{'yes' if k in hs else ''}</td></tr>" for k, t, ti, d, en in m["outputs"])

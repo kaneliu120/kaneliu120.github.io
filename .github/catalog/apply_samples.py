@@ -6,11 +6,13 @@ usage: apply_samples.py <pack in> <manifest in> <shop-samples.json> <shop text d
 
 - real sample: the first rows of the file the shop serves, with the date the shop states;
 - no real sample: no rows, no sample link, no "free sample" wording;
+- columns the shop never delivers (shopcolumns.py): no column, no explanation;
 - product page gone (404/410): the shop product is removed from the source.
 The note under the rows is the shop's current one. REFRESH lists products whose whole text comes from the shop again.
 """
 import json, os, sys
-from samplefilter import PEOPLE, clean, denied
+from samplefilter import PEOPLE, clean, denied, private_seller
+from shopcolumns import clean_md, clean_product, clean_record, stripped
 
 SHOWN = 5
 REFRESH = {"stubhub-tickets"}
@@ -24,17 +26,18 @@ view = {}
 for h, r in S.items():
     if r["productStatus"] in (404, 410):
         stats["gone"].append(h); view[h] = None; continue
-    v = {"from": "shop", "rows": [], "collectedOn": None, "cols": [], "fileCols": 0, "fileRows": 0, "hidden": 0, "empty": 0, "people": h in PEOPLE, "link": r["kind"] == "real", "shown": []}
+    v = {"from": "shop", "rows": [], "collectedOn": None, "cols": [], "fileCols": 0, "fileRows": 0, "hidden": 0, "empty": 0, "people": h in PEOPLE, "private": False, "link": r["kind"] == "real", "shown": []}
     if r["kind"] == "real":
-        hdr, rows, hid, emp = clean(r["headers"], r["rows"][:SHOWN])
-        v.update(collectedOn=r["collectedOn"], cols=r["headers"], fileCols=len(r["headers"]), fileRows=len(r["rows"]), hidden=hid, empty=emp, shown=hdr)
+        hdr, rows, hid, emp = clean(r["headers"], r["rows"][:SHOWN], h)
+        cols = [c for c in r["headers"] if not stripped(c)]
+        v.update(collectedOn=r["collectedOn"], cols=cols, private=private_seller(h, r["headers"], r["rows"][:SHOWN]), fileCols=len(cols), fileRows=len(r["rows"]), hidden=hid, empty=emp, shown=hdr)
         if v["people"]: stats["people"] += 1
         else: v["rows"] = [hdr] + rows; stats["real"] += 1
     else: stats["none"].append(h)
     view[h] = v
 def key_fields(old, v):
     """the names listed before that the file really has, filled up in file order; without a file the page checks them against the output fields"""
-    if not v["shown"]: return [k for k in old if not denied(k)]
+    if not v["shown"]: return [k for k in old if not denied(k) and not stripped(k)]
     out = [k for k in old if k in v["shown"]]
     return (out + [k for k in v["shown"] if k not in out])[:max(10, len(out))]
 for s in man["sites"]:
@@ -51,19 +54,22 @@ for s in man["sites"]:
             p.update(titleEn=en["title"], titleZh=zh["title"], blurbEn=en["blurb"]); p.pop("seoDescription", None)
         keep.append(p)
     s["products"] = keep
+    if s.get("longDescription"): s["longDescription"] = clean_md(s["longDescription"])
 if "withShopProduct" in (man.get("counts") or {}): man["counts"]["withShopProduct"] = sum(1 for s in man["sites"] if s["products"])
 for r in pack:
+    clean_record(r)
     keep = []
     for q in r.get("products") or []:
         h = q["handle"]; v = view.get(h)
         if v is None: continue
-        q["sampleRows"] = v["rows"]; q["sampleCollectedOn"] = v["collectedOn"]; q["shopSample"] = {k: v[k] for k in ("from", "cols", "fileCols", "fileRows", "hidden", "empty", "people")}
+        q["sampleRows"] = v["rows"]; q["sampleCollectedOn"] = v["collectedOn"]; q["shopSample"] = {k: v[k] for k in ("from", "cols", "fileCols", "fileRows", "hidden", "empty", "people", "private")}
         en = text("product-copy", "en", h)
         if h in REFRESH:
             q["copyEn"], q["copyZh"], q["seoEn"] = en, text("product-copy", "zh", h), text("seo-texts", "en", h); stats["refreshed"].append(h)
         elif en and (q.get("copyEn") or {}).get("pageCopy"):
             new = (en.get("pageCopy") or {}).get("sampleNote")
             if q["copyEn"]["pageCopy"].get("sampleNote") != new: q["copyEn"]["pageCopy"]["sampleNote"] = new; stats["notesChanged"] += 1
+        clean_product(q)
         keep.append(q)
     r["products"] = keep
 json.dump(pack, open(pack_out, "w"), ensure_ascii=False); json.dump(man, open(man_out, "w"), ensure_ascii=False)

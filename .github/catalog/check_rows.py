@@ -8,12 +8,13 @@ shop serves (shop-samples.json, written by shop_samples.py) or, for a source wit
 the dated gateway preview in the pack. Exit code 1 lists every page that does not match.
 """
 import html, json, os, re, sys
-from samplefilter import PEOPLE, denied, mask
+from samplefilter import PEOPLE, PLACE, denied, mask, private_seller, show
+from shopcolumns import drop_keys
 
 repo, man_in, smp_in, pack_in = sys.argv[1:5]
 man = json.load(open(man_in)); S = json.load(open(smp_in))["samples"]
 preview = {r["slug"]: r.get("preview") for r in json.load(open(pack_in))}
-bad, seen = [], {"shop": 0, "preview": 0, "people": 0, "pending": 0}
+bad, seen = [], {"shop": 0, "preview": 0, "people": 0, "pending": 0, "privateSellers": 0}
 rows_checked = values_checked = 0
 
 
@@ -31,12 +32,15 @@ def table(section):
     return [x[0] for x in lines], [[x[i + 1] for x in lines] for i in range(n)]
 
 
-def same(shown, raw, norm):
-    want = squeeze(norm(raw))
+def delivered(v):
+    return json.dumps(drop_keys(json.loads(v)), ensure_ascii=False, separators=(",", ":")) if '"leadAbsences"' in v and v[:1] in "[{" else v
+
+
+def same(shown, want):
     return shown == want or (shown.endswith("…") and len(shown) == 140 and want.startswith(shown[:-1]))
 
 
-def compare(slug, cols, shown, header, raw, norm=mask):
+def compare(slug, cols, shown, header, raw, norm=lambda c, v: mask(v)):
     """row i on the page must be row i of the source, value by value"""
     global rows_checked, values_checked
     if len(shown) > len(raw): bad.append(f"{slug}: {len(shown)} rows shown, the source has {len(raw)}"); return
@@ -48,7 +52,7 @@ def compare(slug, cols, shown, header, raw, norm=mask):
         for c, k, v in zip(cols, pos, row):
             values_checked += 1
             r = raw[i][k] if k < len(raw[i]) else ""
-            if not same(v, r, norm): bad.append(f"{slug}: row {i + 1} {c!r} shows {v[:60]!r}, the source has {squeeze(r)[:60]!r}"); return
+            if not same(v, squeeze(norm(c, r))): bad.append(f"{slug}: row {i + 1} {c!r} shows {v[:60]!r}, the source has {squeeze(r)[:60]!r}"); return
 
 
 for s in man["sites"]:
@@ -72,7 +76,7 @@ for s in man["sites"]:
         if not shown: bad.append(f"{slug}: the preview has rows, the page shows none")
         if (pv.get("capturedAt") or "")[:10] not in said: bad.append(f"{slug}: capture date missing")
         raw = [[cell(r.get(k)) for k in head] for r in pv["rows"]]
-        compare(slug, cols, shown, head, raw, mask if s.get("shopProductGone") else str)
+        compare(slug, cols, shown, head, raw, (lambda c, v: mask(v)) if s.get("shopProductGone") else lambda c, v: v)
         continue
     h = p["handle"]; smp = S.get(h) or {}
     if smp.get("kind") != "real":
@@ -89,7 +93,13 @@ for s in man["sites"]:
     if not shown: bad.append(f"{slug}: the shop has a sample, the page shows no rows")
     for c in cols:
         if denied(c): bad.append(f"{slug}: column {c!r} can name or contact a person")
-    compare(slug, cols, shown, smp["headers"], smp["rows"])
+    private = private_seller(h, smp["headers"], smp["rows"][:len(shown)])
+    if private:
+        seen["privateSellers"] += 1
+        for i, c in enumerate(cols):
+            if c in PLACE: bad.append(f"{slug}: {c!r} shows where a private seller is")
+            if re.search(r"lat|lng|lon|geo|coord|address|locat", c, re.I) and any(re.search(r"\d{1,3}\.\d{3,}", x[i]) for x in shown): bad.append(f"{slug}: {c!r} has exact coordinates of a private seller")
+    compare(slug, cols, shown, smp["headers"], smp["rows"], lambda c, v: show(c, delivered(v), private))
 
 # a sample link anywhere in the repository needs a collected sample behind it, a product link needs a live product
 dead = {h for h, r in S.items() if r["kind"] != "real"}; gone = {h for h, r in S.items() if r["productStatus"] in (404, 410)}
@@ -98,6 +108,7 @@ for d, sub, files in os.walk(repo):
     for n in files:
         if not n.endswith((".html", ".md", ".txt", ".xml", ".json")): continue
         t = open(os.path.join(d, n), encoding="utf-8", errors="replace").read(); rel = os.path.relpath(os.path.join(d, n), repo)
+        if "leadAbsences" in t: bad.append(f"{rel}: mentions a column the shop never delivers")
         if "样本待补" in t: bad.append(f"{rel}: shows the Chinese placeholder for a missing sample")
         for h in set(re.findall(r"shop\.opendata\.best/samples/([a-z0-9-]+)\.csv", t)) & dead: bad.append(f"{rel}: links the sample of {h}, which has no collected rows")
         for h in set(re.findall(r"shop\.opendata\.best/products/([a-z0-9-]+)", t)) & gone: bad.append(f"{rel}: links the product {h}, which the shop no longer has")
